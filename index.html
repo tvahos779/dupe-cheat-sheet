@@ -4888,12 +4888,12 @@
     });
     addStagedCard('E-Bikes',{
       id:'hunt-20261012-lectric-xpeak2',name:'Lectric XPeak2 High-Step Off-Road eBike',
-      dupe:'$1,299',priceLabel:'Verified new low',retail:'Previous $1,835 · list $1,499',comparisonLabel:'Previous / list',
-      promo:'NEW LOW · 4 FREE ACCESSORIES WORTH $336',
-      note:'NEW · Lectric eBikes. Includes rear rack, fenders, Elite headlight, and suspension seat post. UL 2849 certified; 750W hub (1310W peak), 85Nm, 720Wh; 4.9 stars from 855 reviews; in stock, free shipping, and 1-year warranty.',
-      imgLocal:'assets/hunt-20261012-lectric-xpeak2.png',imgLabel:'OFFICIAL PRODUCT PHOTO',imgAlt:'Black Lectric XPeak2 high-step off-road electric bicycle with fat tires',
+      dupe:'$1,399',priceLabel:'Deal',retail:'$1,933',comparisonLabel:'Was',
+      promo:'BEST DEAL OF THE YEAR · SAVE $534',
+      note:'NEW · Lectric eBikes. UL 2849 certified; 750W hub (1310W peak), 85Nm, 720Wh battery, torque sensor; 4.9 stars; in stock.',
+      imgLocal:'assets/img_6bf5493edf429f24.png',imgLabel:'OFFICIAL PRODUCT PHOTO',imgAlt:'Black Lectric XPeak2 high-step fat-tire e-bike, side profile',
       url:'https://lectricebikes.com/products/xpeak-high-step-ebike',urlLabel:'Shop on Lectric eBikes ↗',
-      new:true,forceNewBadge:true,verified:'Oct 12, 2026',dealBadge:'VERIFIED NEW LOW',availabilityBadge:'NEW · IN STOCK · FREE SHIPPING'
+      new:true,forceNewBadge:true,verified:'Dec 5, 2026',dealBadge:'SAVE $534',availabilityBadge:'NEW · IN STOCK'
     });
     addStagedCard('Headphones',{
       id:'hunt-20261012-bowers-wilkins-pi6',name:'Bowers & Wilkins Pi6 ANC Wireless Earbuds, Storm Grey',
@@ -13548,6 +13548,50 @@
       turnoverRetired:{sneakerDeals:dec5RetiredSneakers,ufc:dec5RetiredUfc},
       dedupeGuardsHonored:['Nike LeBron XXIII ‘For The Record’ $89.98','AJ1 Retro High OG ‘Self-Expression’ $89.98','AJ1 Retro Low OG ‘Banned’ $89.98','AJ1 Retro Low OG ‘Laser’ $99.98','Fear of God ESSENTIALS Gray 90s Polo $57','Versace Eros EDT 3.4oz $58.19','DHgate PRX-style automatic watch $80 (SKU 1085599841) — not re-staged; Dec 3 image failure still applies']
     };
+
+    // === Sheet-issue fix sweep — December 5, 2026 ===
+    // (1) Lectric XPeak2 (E-Bikes): deal re-verified live Dec 5, 2026 at
+    // lectricebikes.com — $1,399 (was $1,933, save $534), in stock. The
+    // Oct 27 E-Bikes freshness turnover filtered this card out of the
+    // catalog, so it is re-staged here with the Dec 5 price and the
+    // replacement PDP hero photo (the original bundled photo 404s).
+    // The unconfirmed "4 FREE ACCESSORIES WORTH $336" claim is removed;
+    // the note keeps only the verified specs.
+    if(!DATA.categories.some(cat=>cat.items.some(item=>item.id==='hunt-20261012-lectric-xpeak2'))){
+      addStagedCard('E-Bikes',{
+        id:'hunt-20261012-lectric-xpeak2',name:'Lectric XPeak2 High-Step Off-Road eBike',
+        dupe:'$1,399',priceLabel:'Deal',retail:'$1,933',comparisonLabel:'Was',
+        promo:'BEST DEAL OF THE YEAR · SAVE $534',
+        note:'NEW · Lectric eBikes. UL 2849 certified; 750W hub (1310W peak), 85Nm, 720Wh battery, torque sensor; 4.9 stars; in stock.',
+        imgLocal:'assets/img_6bf5493edf429f24.png',imgLabel:'OFFICIAL PRODUCT PHOTO',imgAlt:'Black Lectric XPeak2 high-step fat-tire e-bike, side profile',
+        url:'https://lectricebikes.com/products/xpeak-high-step-ebike',urlLabel:'Shop on Lectric eBikes ↗',
+        new:true,forceNewBadge:true,verified:'Dec 5, 2026',dealBadge:'SAVE $534',availabilityBadge:'NEW · IN STOCK'
+      });
+    }
+    updateEveryCard(item=>item.id==='hunt-20261012-lectric-xpeak2',{
+      dupe:'$1,399',priceLabel:'Deal',retail:'$1,933',comparisonLabel:'Was',
+      promo:'BEST DEAL OF THE YEAR · SAVE $534',
+      note:'NEW · Lectric eBikes. UL 2849 certified; 750W hub (1310W peak), 85Nm, 720Wh battery, torque sensor; 4.9 stars; in stock.',
+      imgLocal:'assets/img_6bf5493edf429f24.png',imgAlt:'Black Lectric XPeak2 high-step fat-tire e-bike, side profile',
+      verified:'Dec 5, 2026',dealBadge:'SAVE $534',availabilityBadge:'NEW · IN STOCK'
+    });
+    // (2) Retirements — broken bundled photo (404) and the deal no
+    // longer verifies live: adidas Handball Spezial (Dick's PDP now
+    // $119.99 flat; the Oct 10 clearance is gone), Paco Rabanne 1
+    // Million EDT (Jomashop $79.99, out of stock; the $69.74 FRAG20
+    // price cannot be verified), Paco Rabanne Invictus Victory Elixir
+    // (Jomashop link returns Not Found; the $92.99 FRAG20 price cannot
+    // be verified).
+    ['hunt-20261010-adidas-handball-spezial','deal-20261008-one-million-edt','morning-20261007-paco-rabanne-invictus-victory-elixir'].forEach(retireCardById);
+    // (3) Cooler Master MasterHUB (Cool Tech): the WOOTSTREAM code
+    // clause expired Dec 4 — the note now reads as the plain $49.99
+    // deal (list $270, 81% off), verified Nov 29, 2026, single-unit
+    // price, with no code or expiry mention. Price, link and image
+    // unchanged.
+    updateEveryCard(item=>item.id==='hunt-20261129-coolermaster-masterhub',{
+      note:'NEW · Sold by Woot. Novelty-tech standout — modular stream deck at one-fifth of list. $49.99 (list $270, 81% off), verified Nov 29, 2026. Single-unit price.',
+      verified:'Nov 29, 2026'
+    });
 
     const freshRotation=document.getElementById('fresh-rotation');
     const freshRotationGrid=document.getElementById('fresh-rotation-grid');
