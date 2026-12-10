@@ -1748,6 +1748,28 @@
       .card .prices .dupe{font-size:18px}
       .card .prices .retail{font-size:12px}
     }
+
+    /* Local Food Deals Dec 10-11 refresh — support for category-block /
+       badge thu-fri-method-unverified / weekly-grid structure */
+    #local-food-deals{margin:0 0 28px;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+    #local-food-deals>h2{margin:0;padding:18px 20px 14px;font-size:clamp(22px,3vw,30px);line-height:1.1;letter-spacing:-.03em}
+    #local-food-deals .dont-miss-strip{padding:11px 20px;background:var(--ink);color:var(--bg)}
+    #local-food-deals .dont-miss-strip strong{color:var(--bg);font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+    #local-food-deals .category-block>h4{margin:0;padding:10px 20px;background:color-mix(in srgb,var(--accent-soft) 68%,var(--panel));border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;letter-spacing:-.01em}
+    #local-food-deals .deal-card{font-size:13px;line-height:1.55;color:var(--muted)}
+    #local-food-deals .deal-card a{color:var(--ink);font-weight:700;text-decoration-line:underline;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--accent) 56%,var(--line));text-underline-offset:3px}
+    #local-food-deals .deal-card code{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);padding:1px 5px;border-radius:4px}
+    #local-food-deals .deal-card .badge.thu,#local-food-deals .deal-card .badge.fri{background:var(--ink);color:var(--bg);margin-right:2px;vertical-align:1px}
+    #local-food-deals .deal-card .badge.method{background:var(--badge-info-soft);color:var(--badge-info);vertical-align:1px}
+    #local-food-deals .deal-card .badge.unverified{background:var(--badge-last-soft);color:var(--badge-last);white-space:normal;vertical-align:1px}
+    #local-food-deals .weekly-grid{margin:0;padding:0;list-style:none}
+    #local-food-deals .weekly-grid li{padding:7px 20px;border-bottom:1px solid color-mix(in srgb,var(--line) 62%,transparent);color:var(--muted);font-size:10.5px;line-height:1.45}
+    #local-food-deals .weekly-grid li:last-child{border-bottom:0}
+    #local-food-deals .weekly-grid li strong{color:var(--ink)}
+    #local-food-deals .weekly-grid code{font-family:'IBM Plex Mono',monospace;font-size:9.5px;font-weight:700;color:var(--accent-ink)}
+    #local-food-deals .weekly-grid .badge{display:inline-flex;align-items:center;margin-left:4px;padding:1px 4px;border-radius:4px;background:var(--badge-info-soft);color:var(--badge-info);font-family:'IBM Plex Mono',monospace;font-size:7px;font-weight:700;letter-spacing:.04em;line-height:1.2;white-space:nowrap;vertical-align:1px}
+    #local-food-deals .weekly-grid .badge.unverified{background:var(--badge-last-soft);color:var(--badge-last)}
+    @media (max-width:760px){#local-food-deals{margin-bottom:24px}#local-food-deals>h2{padding:16px 14px 12px}#local-food-deals .dont-miss-strip{padding:10px 14px}#local-food-deals .category-block>h4{padding:9px 14px}#local-food-deals .weekly-grid li{padding:6px 14px}}
   </style>
 </head>
 <body>
@@ -1766,28 +1788,28 @@
     <section class="bud-lunch" aria-labelledby="bud-lunch-title">
       <figure class="bud-lunch-visual">
         <button type="button" class="bud-lunch-zoom" id="bud-lunch-zoom" aria-haspopup="dialog" aria-label="Enlarge the Bud's Lunch comic strip">
-          <img src="assets/img_2067175b3f53cf75.webp" alt="Dec 9 — Operation: Bug Picked a Side">
+          <img src="assets/img_fb951ac480bb3961.webp" alt="Dec 10 — Operation: Win Back the Bug">
           <span class="bud-lunch-zoom-hint" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Tap to zoom</span>
         </button>
       </figure>
       <div class="bud-lunch-copy">
-        <p class="bud-lunch-meta">Dec 9 — Operation: Bug Picked a Side</p>
+        <p class="bud-lunch-meta">Dec 10 — Operation: Win Back the Bug</p>
         <h2 id="bud-lunch-title">Bud’s Lunch</h2>
-        <p class="bud-lunch-caption">Dec 9 — Operation: Bug Picked a Side</p>
+        <p class="bud-lunch-caption">Dec 10 — Operation: Win Back the Bug</p>
       </div>
     </section>
     <!-- This Weekend banner is PINNED directly below Bud's Lunch — keep it here. The load script also enforces this order on every page load. -->
     <section class="weekend-banner" id="weekend-banner" aria-labelledby="weekend-banner-title" hidden>
       <div class="weekend-banner-head">
         <h2 id="weekend-banner-title">This Weekend</h2>
-        <span class="weekend-range">DEC 4–6 · CHICAGO AREA</span>
+        <span class="weekend-range">DEC 11–13 · CHICAGO AREA</span>
       </div>
       <ul class="weekend-list">
-        <li class="weekend-event" data-event-date="2026-12-04"><span class="weekend-day">FRI</span><span class="weekend-copy"><strong>DragonForce with Ensiferum &amp; Rhapsody of Fire</strong> · 7:30 PM · Riviera Theatre, Chicago</span><span class="weekend-price">from ~$75</span></li>
-        <li class="weekend-event" data-event-date="2026-12-04"><span class="weekend-day">FRI</span><span class="weekend-copy"><strong>Wilco: Winterlude 2026</strong> · 8:00 PM · The Chicago Theatre</span><span class="weekend-price">from ~$144</span></li>
-        <li class="weekend-event" data-event-date="2026-12-05"><span class="weekend-day">SAT</span><span class="weekend-copy"><strong>The Santa Switch</strong> · 1:00 PM · Raue Center, Crystal Lake</span><span class="weekend-price">$34 adult / $19 student</span></li>
-        <li class="weekend-event" data-event-date="2026-12-05"><span class="weekend-day">SAT</span><span class="weekend-copy"><strong>The Moth Mainstage: Tightrope</strong> · 7:30 PM · The Auditorium Theatre, Chicago</span><span class="weekend-price">from ~$66</span></li>
-        <li class="weekend-event" data-event-date="2026-12-06"><span class="weekend-day">SUN</span><span class="weekend-copy"><strong>Chicago Blackhawks vs. Edmonton Oilers</strong> · 6:00 PM · United Center</span><span class="weekend-price">from ~$62</span></li>
+        <li class="weekend-event" data-event-date="2026-12-11"><span class="weekend-day">FRI</span><span class="weekend-copy"><strong>The Nutcracker</strong> · 7:00 PM · Woodstock Opera House, Woodstock</span><span class="weekend-price">from $25</span></li>
+        <li class="weekend-event" data-event-date="2026-12-11"><span class="weekend-day">FRI</span><span class="weekend-copy"><strong>Elf in Concert with the Chicago Symphony Orchestra</strong> · 7:30 PM · Symphony Center, Chicago</span><span class="weekend-price">from $79</span></li>
+        <li class="weekend-event" data-event-date="2026-12-12"><span class="weekend-day">SAT</span><span class="weekend-copy"><strong>A Charlie Brown Christmas: Live at The Auditorium</strong> · 1:00 PM · Auditorium Theatre, Chicago</span><span class="weekend-price">from $56</span></li>
+        <li class="weekend-event" data-event-date="2026-12-12"><span class="weekend-day">SAT</span><span class="weekend-copy"><strong>Chicago Blackhawks vs. Utah Mammoth</strong> · 6:00 PM · United Center, Chicago</span><span class="weekend-price">from $73</span></li>
+        <li class="weekend-event" data-event-date="2026-12-13"><span class="weekend-day">SUN</span><span class="weekend-copy"><strong>Chicago Bulls vs. Houston Rockets</strong> · 5:00 PM · United Center, Chicago</span><span class="weekend-price">from $37</span></li>
       </ul>
     </section>
     <script>
@@ -1817,511 +1839,553 @@
         <li class="hot-ticket"><a href="https://seatgeek.com/chicago-bears-tickets/1-3-2027-chicago-illinois-soldier-field/nfl/18016516?quantity=1" target="_blank" rel="noopener noreferrer nofollow"><time class="ticket-date" datetime="2027-01-03T15:25">Sun Jan 3 · 3:25pm</time><strong class="ticket-name">Detroit Lions at Chicago Bears</strong><span class="ticket-venue">Soldier Field · Chicago</span><span class="ticket-price">~$435<br>AS OF DEC 9</span><span class="ticket-note"><span class="ticket-signal heat">HEAT</span>Regular-season finale, could decide the NFC North — Bears 10-2, Lions 9-3, one game apart. Ticketsdata Dec 9: $435, typical $937, −6% in 7 days, 1,326 left, ~296 sold in 7 days (fastest-moving home game). SeatGeek $410.</span></a></li>
       </ul>
     </section>
-<div class="local-food-deals-section dupe-cheat-sheet-section" id="local-food-deals">
-  <h2>Local Food Deals — Wed, Dec 9th thru Thu, Dec 10th</h2>
+<section id="local-food-deals" class="dupe-section">
+  <h2>Local Food Deals — Thu, Dec 10th thru Fri, Dec 11th</h2>
   <div class="dont-miss-strip">
-    <span class="dont-miss-label">Don't Miss</span>
-    <ul class="dont-miss-list">
-      <li><a href="#deal-dominos">Domino's — 50% off all menu-priced pizzas — LAST DAY today</a></li>
-      <li><a href="#deal-tacobell3">Taco Bell — $3 Naked Chicken Chalupa + medium drink — LAST DAY today</a></li>
-      <li><a href="#deal-7brew-fillatray">7 Brew — Fill-A-Tray: four medium drinks for $17 — TODAY ONLY</a></li>
-      <li><a href="#deal-einstein-dec9">Einstein Bros. Bagels — $7 Half Dozen bagels — TODAY ONLY</a></li>
-    </ul>
+    <strong>Don't Miss:</strong>
+    <a href="#deal-einstein-dec10">1. Einstein Bros. Bagels — $11 Baker's Dozen with shmear — TODAY ONLY</a> |
+    <a href="#deal-caseys-energy-dec10">2. Casey's — FREE 5-hour Energy — TODAY ONLY</a> |
+    <a href="#deal-portillos-shake">3. Portillo's — $1 regular shake with $5+ spend — NEW TODAY, thru Fri Dec 11</a> |
+    <a href="#deal-redlobster-feast">4. Red Lobster — NEW Feast Four Me $12.99 shrimp meal — NEW TODAY</a>
   </div>
-  <div class="day-group">
-    <h3 class="day-header">Wednesday, Dec 9, 2026</h3>
-  <div class="food-type-group">
-    <h4>Tacos &amp; Mexican</h4>
-    <div class="deal-card" id="deal-tacobell3">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.tacobell.com" target="_blank" rel="noopener">Taco Bell</a></strong> (Crystal Lake/Algonquin) — $3 Meal Deal: Naked Chicken Chalupa + medium drink, LAST DAY today Dec 9, app/online, no code. Luxe Cravings Boxes from $5.
-    </div>
-  </div>
-  <div class="food-type-group">
-    <h4>Pizza</h4>
-    <div class="deal-card" id="deal-dominos">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.dominos.com" target="_blank" rel="noopener">Domino's</a></strong> (Crystal Lake/Algonquin) — 50% off all menu-priced pizzas, order online, LAST DAY Dec 9. Online/app.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.papajohns.com" target="_blank" rel="noopener">Papa John's</a></strong> (Crystal Lake) — Lucky 777: unlimited medium 2-topping pizzas $7.77 each; 1-topping large carryout $9.99; Papa Pairings $6.99-$7.99 each. App/online.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.littlecaesars.com" target="_blank" rel="noopener">Little Caesars</a></strong> (Crystal Lake/Algonquin) — $9.99 More For Menu; two 1-topping pizzas $4.99 each, code <span class="promo-code">PIZZAPIZZA</span> [UNVERIFIED — reported Nov 22, not re-tested]; Large Cheesy Garlic Pepperoni $6.99, Hot-N-Ready 4-8pm. Online/app.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.pizzahut.com" target="_blank" rel="noopener">Pizza Hut</a></strong> (Crystal Lake) — $10 Large 3-Topping Pizza, website/app.
-    </div>
-  </div>
-  <div class="food-type-group">
-    <h4>Wings</h4>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a></strong> (Crystal Lake) — $16.99 Boneless Meal Deal: 20 boneless wings (up to 4 flavors) + large seasoned fries + 2 dips. Pickup or delivery, no code.
-    </div>
-  </div>
-  <div class="food-type-group">
-    <h4>Burgers &amp; Chicken</h4>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.jimmyjohns.com" target="_blank" rel="noopener">Jimmy John's</a></strong> (Crystal Lake/Algonquin) — Christmas Vacation Feast: Jelly of the Month Club Sandwich, Stuffing Flavored Jimmy Chips, Griswold Family Chaos Cookie + FREE collectible Cousin Eddie dickie (4 designs). Limited time, no end date announced. App/website/in-store.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.mcdonalds.com" target="_blank" rel="noopener">McDonald's</a></strong> (Crystal Lake/Algonquin) — Home Alone Meal continues; $8 Big Mac meal, app; $5 Meal Deal, app; $5 Sausage McMuffin with Egg Meal (limited time); McValue $5 McChicken Meal / $6 McDouble Meal; free Snack Wrap with first $1+ app purchase (new users); $2 breakfast sandwich once per week thru Dec 31, app, breakfast hours; FREE medium fries w/ $1+ app order, 1x/week thru Dec 31.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.burgerking.com" target="_blank" rel="noopener">Burger King</a></strong> (Crystal Lake/Algonquin) — Peanuts Holiday Menu: Snoopy Peanuts Pack and Peanuts King Jr. Meal with one of 8 toys; Holiday Chicken Fries also on the menu. Prices vary by location, while supplies last.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.arbys.com" target="_blank" rel="noopener">Arby's</a></strong> (Crystal Lake/Algonquin) — FREE 4pc mozzarella sticks with $1 purchase, Rewards, thru ~Dec 14; $1 any-size fries once a week thru December with $5+ order, Rewards; $7.99 Meat &amp; 3 Box; Deep Fried Turkey Gobbler from $7.39 / Deep Fried Turkey Club from $6.99 (seasonal).
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a></strong> (Crystal Lake/Algonquin) — $11.99 Holiday Box: Dave's Double or 10-pc nuggets + small fries + small drink + 1 of 4 collectible retro knit hats; Peppermint Frosty now on the menu. App, limited time.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.sonicdrivein.com" target="_blank" rel="noopener">Sonic</a></strong> (Algonquin) — $7 Big Meal Deal: SONIC Cheeseburger, Small Premium Chicken Bites, Medium Drink, Medium Fries or Tots. App, limited time. Also BOGO entree 1x/week thru Jan 3 + half-price drinks/slushes daily thru Jan 4, app [UNVERIFIED — reported Nov 29, not re-tested].
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.kfc.com" target="_blank" rel="noopener">KFC</a></strong> (Algonquin) — $3.49 KFC Go Bucket for a limited time; $25 Extra Crispy Festive Feast; FREE Snacker with $10+ online order, Rewards, ongoing; $19.99 Feed the Fam Meal Deal: 10pc dark meat bone-in chicken + large mashed potatoes &amp; gravy + 4 biscuits. App/KFC.com.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.chick-fil-a.com" target="_blank" rel="noopener">Chick-fil-A</a></strong> (Crystal Lake) — Chicken &amp; Waffles Sandwiches from $8.95, limited time; free 8-ct nuggets for new app accounts with first purchase. App.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.popeyes.com" target="_blank" rel="noopener">Popeyes</a></strong> (Crystal Lake) — $20 Build Your Own Bundle: pick any 3 proteins + 2 regular sides. App/Popeyes.com, no end date shown.
-    </div>
-  </div>
-  <div class="food-type-group">
-    <h4>Sandwiches &amp; Fast Food</h4>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.subway.com" target="_blank" rel="noopener">Subway</a></strong> (Crystal Lake/Algonquin) — Footlong for $6.99 with code <span class="promo-code">FL699</span> (Sub Club, thru 12/31/26); Footlong Meal $8.99 code <span class="promo-code">FLMEAL899</span>; BOGO 50% off footlong after 4pm weekdays / all-day weekends, Sub Club, thru Jan 4, 2027.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.potbelly.com" target="_blank" rel="noopener">Potbelly</a></strong> (Crystal Lake) — $7.99 Combo (Skinny Turkey/Ham/Chicken sandwich + chips + regular drink) or Pick Your Pair. In-store, every day.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.panerabread.com" target="_blank" rel="noopener">Panera</a></strong> (Crystal Lake) — Mix &amp; Match Value Menu $4.99 each (buy 2+, free side); Unlimited Sip Club 30-day free trial for new members. App.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.dunkindonuts.com" target="_blank" rel="noopener">Dunkin'</a></strong> (Crystal Lake/Algonquin) — $6 Meal Deal (Bacon/Egg &amp; Cheese or Egg &amp; Cheese sandwich + hash browns + medium hot/iced coffee or tea), app, ongoing.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.firehousesubs.com" target="_blank" rel="noopener">Firehouse Subs</a></strong> (Lake in the Hills) — Groupon: hot subs or Firehouse Captain's Club sandwiches for 2 from $11.99 (was $18.38). Buy on Groupon, redeem in-store. Also kids eat free with medium sub + drink + chips, in-restaurant, ongoing; daily medium sub special, ongoing.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong>Coco Rolls &amp; Cloud Tea</strong> (Crystal Lake; same offer at Cloud Tea, Algonquin) — $19.99 Wings Combo: 12-pc Korean wings + free fruit tea, every day. Carryout.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://crumblcookies.com" target="_blank" rel="noopener">Crumbl Cookies</a></strong> (Crystal Lake) — 6-pack regular cookies or 12 minis (Pink Sugar + Milk Chocolate Chip) for $12, Dec 4-31; 12 Days of Crumbl Rewards in-app Dec 4-16. In-store/app.
-    </div>
-    <div class="deal-card" id="deal-7brew-fillatray">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://7brew.com" target="_blank" rel="noopener">7 Brew</a></strong> (Crystal Lake/Algonquin) — Fill-A-Tray: four medium drinks for $17 — TODAY ONLY Dec 9 (7 Days of 7 Brew, Day 3).
-    </div>
-    <div class="deal-card" id="deal-einstein-dec9">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.einsteinbros.com" target="_blank" rel="noopener">Einstein Bros. Bagels</a></strong> (Lake in the Hills) — $7 Half Dozen bagels — TODAY ONLY Dec 9 (12 Days of Everything), Rewards members, in-app.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.caseys.com" target="_blank" rel="noopener">Casey's</a></strong> (Crystal Lake) — FREE Nature Valley, Wed Dec 9 (24 Days of Casey's Rewards, app, with in-store purchase).
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://order.firstwatch.com" target="_blank" rel="noopener">First Watch</a></strong> (Algonquin) — FREE coffee (hot, iced, or specialty) with your next purchase, dine-in or app/online; Algonquin location opened Dec 3, hours 7am-2:30pm daily. Ongoing.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.samsclub.com" target="_blank" rel="noopener">Sam's Club</a></strong> (Crystal Lake) — FREE cookie — find the hidden "Cookie" stuffed gingerbread man in-club, snap a pic, show Bakery. Members, 1 per member, thru Dec 24. In-club.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.eatminniebird.com" target="_blank" rel="noopener">Minnie Bird</a></strong> (Crystal Lake) — FREE soft-serve ice cream with any combo, wrap, slider, or sandwich (peppermint soft serve for December).
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://locations.tropicalsmoothiecafe.com/il/crystal-lake/5006-northwest-highway" target="_blank" rel="noopener">Tropical Smoothie Cafe</a></strong> (Crystal Lake) — $6 Acai Bowls, Tropic Rewards members, every day Nov 30–Dec 13.
-    </div>
-  </div>
-  <div class="food-type-group">
-    <h4>Grocery &amp; Meat Deals</h4>
-    <div class="deal-card" id="deal-steak">
-      <span class="badge badge-wed">WED</span>
-      <strong>Best local steak buys right now</strong> — NO sub-$6/lb packaged steak in the new Dec 9–15 ads. Best plays: Jewel-Osco (Algonquin) bone-in beef ribeye steak $8.99/lb (any size package, limit 4 steaks) or bone-in beef rib roast $7.99/lb (limit 1 with $25 purchase — buy the roast, slice ribeyes at home), Dec 9–15; Meijer (Algonquin) Certified Angus Beef chuck roast or steak BOGO 50% off, Dec 9–15 (slice chuck-eye steaks off the rib end at home, poor man's ribeye); Sam's Club (Crystal Lake) Member's Mark Choice Angus Boneless Bottom Round Steak $6.38/lb and whole bottom round $4.78/lb to cut at home. In-store.
-    </div>
-  </div>
-  <div class="food-type-group">
-    <h4>Delivery &amp; Shipped Food</h4>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.7-eleven.com" target="_blank" rel="noopener">7-Eleven</a></strong> (Crystal Lake/Algonquin) — $1 7-Select Snack Pies thru Jan 5; 711TREAT $7 off first 7NOW delivery order $11+ for new customers, thru Dec 31. Delivery.
-    </div>
-  </div>
-  <div class="food-type-group">
-    <h4>Seafood &amp; American</h4>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://crystallakebuffet.com" target="_blank" rel="noopener">Crystal Lake Buffet</a></strong> (Crystal Lake) — Groupon: $15 for $30 worth of buffet dining. Buy on Groupon, redeem in-store.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.groupon.com" target="_blank" rel="noopener">Kirin King Asian</a></strong> (Crystal Lake) — Groupon: $16.99 for a $20 credit; $25.99 for a $30 credit. Buy on Groupon, redeem in-store.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.groupon.com" target="_blank" rel="noopener">Addison's Steakhouse</a></strong> (McHenry) — Groupon: $15 for $30 worth of casual dining. Buy on Groupon, redeem in-store.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.groupon.com" target="_blank" rel="noopener">Salerno's Pizzeria &amp; R. Bar</a></strong> (McHenry) — Groupon: $15 for $30 worth of casual dining. Buy on Groupon, redeem in-store.
-    </div>
-    <div class="deal-card" id="deal-littlekingcrab">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.groupon.com" target="_blank" rel="noopener">Little King Crab</a></strong> (Crystal Lake) — Groupon: $30 food &amp; drink credit $18.00 with code <span class="promo-code">GIFT</span> — LIVE-TESTED Dec 7 ~7:00am (enter GIFT manually at checkout). $60 credit $36 and Dinner for Two $33.75 with GIFT. GIFT thru Dec 27. Buy on Groupon, redeem dine-in.
-    </div>
-  </div>
-  <div class="food-type-group dine-in-section">
-    <h4>Dine-In</h4>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.texasroadhouse.com" target="_blank" rel="noopener">Texas Roadhouse</a></strong> (Crystal Lake) — Select Early Dine entrees starting at $12.99, 3-5pm, dine-in.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.outback.com" target="_blank" rel="noopener">Outback Steakhouse</a></strong> (Crystal Lake) — Aussie 3-Course from $15.99 (soup/salad + 6oz sirloin or Bloomin' Burger + cheesecake), dine-in, limited time.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://bennigans.com" target="_blank" rel="noopener">Bennigan's</a></strong> (Elgin) — Holiday 2 for $40: appetizer to share + 2 entrees + dessert from a select menu, participating locations, holiday season. Dine-in.
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-wed">WED</span>
-      <strong><a class="food-place" href="https://www.olivegarden.com" target="_blank" rel="noopener">Olive Garden</a></strong> (McHenry) — Weekday Lunch Special: Soup + Salad + Breadsticks $9.99, Mon–Fri 11am–2:30pm. Dine-in.
-    </div>
-  </div>
-  </div>
-  <div class="day-group">
-    <h3 class="day-header">Thursday, Dec 10, 2026</h3>
-  <div class="food-type-group">
+
+  <h3 class="day-header">Thursday, Dec 10, 2026</h3>
+
+  <div class="category-block">
     <h4>Tacos &amp; Mexican</h4>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.tacobell.com" target="_blank" rel="noopener">Taco Bell</a></strong> (Crystal Lake/Algonquin) — Luxe Cravings Boxes from $5. App/online, no code.
+      <span class="badge thu">THU</span>
+      <a href="https://www.tacobell.com" target="_blank" rel="noopener">Taco Bell</a> (Crystal Lake/Algonquin) — Luxe Cravings Boxes from $5. <span class="badge method">App/online</span>, no code.
     </div>
   </div>
-  <div class="food-type-group">
+
+  <div class="category-block">
     <h4>Pizza</h4>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.dominos.com" target="_blank" rel="noopener">Domino's</a></strong> (Crystal Lake/Algonquin) — $6.99 Mix &amp; Match (2 or more menu items $6.99 each), online/app.
+      <span class="badge thu">THU</span>
+      <a href="https://www.dominos.com" target="_blank" rel="noopener">Domino's</a> (Crystal Lake/Algonquin) — $6.99 Mix &amp; Match: 2 or more menu items $6.99 each (medium 2-topping pizzas, bread, chicken, sandwiches, pastas, salads, desserts). <span class="badge method">Online/app</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.papajohns.com" target="_blank" rel="noopener">Papa John's</a></strong> (Crystal Lake) — Lucky 777: unlimited medium 2-topping pizzas $7.77 each; 1-topping large carryout $9.99; Papa Pairings $6.99-$7.99 each. App/online.
+      <span class="badge thu">THU</span>
+      <a href="https://www.papajohns.com" target="_blank" rel="noopener">Papa John's</a> (Crystal Lake) — Lucky 777: unlimited medium 2-topping pizzas $7.77 each; 1-topping large carryout $9.99; Papa Pairings $6.99-$7.99 each. <span class="badge method">App/online</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.littlecaesars.com" target="_blank" rel="noopener">Little Caesars</a></strong> (Crystal Lake/Algonquin) — $9.99 More For Menu; two 1-topping pizzas $4.99 each, code <span class="promo-code">PIZZAPIZZA</span> [UNVERIFIED — reported Nov 22, not re-tested]; Large Cheesy Garlic Pepperoni $6.99, Hot-N-Ready 4-8pm. Online/app.
+      <span class="badge thu">THU</span>
+      <a href="https://www.littlecaesars.com" target="_blank" rel="noopener">Little Caesars</a> (Crystal Lake/Algonquin) — $9.99 More For Menu (4 choices); two 1-topping pizzas $4.99 each, code <code>PIZZAPIZZA</code> <span class="badge unverified">[UNVERIFIED — reported Nov 22, not re-tested]</span>; Large Cheesy Garlic Pepperoni $6.99; Hot-N-Ready 4-8pm. <span class="badge method">Online/app</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.pizzahut.com" target="_blank" rel="noopener">Pizza Hut</a></strong> (Crystal Lake) — $10 Large 3-Topping Pizza, website/app.
+      <span class="badge thu">THU</span>
+      <a href="https://www.pizzahut.com" target="_blank" rel="noopener">Pizza Hut</a> (Crystal Lake) — $10 Large 3-Topping Pizza. <span class="badge method">Website/app</span>.
     </div>
   </div>
-  <div class="food-type-group">
+
+  <div class="category-block">
     <h4>Wings</h4>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a></strong> (Crystal Lake) — $16.99 Boneless Meal Deal: 20 boneless wings (up to 4 flavors) + large seasoned fries + 2 dips. Pickup or delivery, no code.
+      <span class="badge thu">THU</span>
+      <a href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> (Crystal Lake) — $16.99 Boneless Meal Deal: 20 boneless wings (up to 4 flavors) + large seasoned fries + 2 dips. Pickup or delivery, no code. <span class="badge method">Carryout</span>.
     </div>
   </div>
-  <div class="food-type-group">
+
+  <div class="category-block">
     <h4>Burgers &amp; Chicken</h4>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.jimmyjohns.com" target="_blank" rel="noopener">Jimmy John's</a></strong> (Crystal Lake/Algonquin) — Christmas Vacation Feast: Jelly of the Month Club Sandwich, Stuffing Flavored Jimmy Chips, Griswold Family Chaos Cookie + FREE collectible Cousin Eddie dickie (4 designs). Limited time, no end date announced. App/website/in-store.
+      <span class="badge thu">THU</span>
+      <a href="https://www.jimmyjohns.com" target="_blank" rel="noopener">Jimmy John's</a> (Crystal Lake/Algonquin) — Christmas Vacation Feast: Jelly of the Month Club Sandwich, Stuffing Flavored Jimmy Chips, Griswold Family Chaos Cookie + FREE collectible Cousin Eddie dickie (4 designs). Limited time, no end date announced. <span class="badge method">App/website/in-store</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.mcdonalds.com" target="_blank" rel="noopener">McDonald's</a></strong> (Crystal Lake/Algonquin) — Home Alone Meal continues; $8 Big Mac meal, app; $5 Meal Deal, app; $5 Sausage McMuffin with Egg Meal (limited time); McValue $5 McChicken Meal / $6 McDouble Meal; free Snack Wrap with first $1+ app purchase (new users); $2 breakfast sandwich once per week thru Dec 31, app, breakfast hours; FREE medium fries w/ $1+ app order, 1x/week thru Dec 31.
+      <span class="badge thu">THU</span>
+      <a href="https://www.mcdonalds.com" target="_blank" rel="noopener">McDonald's</a> (Crystal Lake/Algonquin) — Home Alone Meal continues; $8 Big Mac meal, app; $5 Meal Deal, app; $5 Sausage McMuffin with Egg Meal (limited time); McValue $5 McChicken Meal / $6 McDouble Meal; free Snack Wrap with first $1+ app purchase (new users); $2 breakfast sandwich once per week thru Dec 31, app, breakfast hours; FREE medium fries w/ $1+ app order, 1x/week thru Dec 31. <span class="badge method">App</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.burgerking.com" target="_blank" rel="noopener">Burger King</a></strong> (Crystal Lake/Algonquin) — Peanuts Holiday Menu: Snoopy Peanuts Pack and Peanuts King Jr. Meal with one of 8 toys; Holiday Chicken Fries also on the menu. Prices vary by location, while supplies last.
+      <span class="badge thu">THU</span>
+      <a href="https://www.burgerking.com" target="_blank" rel="noopener">Burger King</a> (Crystal Lake/Algonquin) — Peanuts Holiday Menu: Snoopy Peanuts Pack and Peanuts King Jr. Meal with one of 8 toys; Holiday Chicken Fries also on the menu. Prices vary by location, while supplies last. <span class="badge method">In-store/app</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.arbys.com" target="_blank" rel="noopener">Arby's</a></strong> (Crystal Lake/Algonquin) — FREE 4pc mozzarella sticks with $1 purchase, Rewards, thru ~Dec 14; $1 any-size fries once a week thru December with $5+ order, Rewards; $7.99 Meat &amp; 3 Box; Deep Fried Turkey Gobbler from $7.39 / Deep Fried Turkey Club from $6.99 (seasonal).
+      <span class="badge thu">THU</span>
+      <a href="https://www.arbys.com" target="_blank" rel="noopener">Arby's</a> (Crystal Lake/Algonquin) — NEW: Buy one sandwich, get one FREE — Loaded Rewards members, Dec 10–13. Second sandwich equal or lesser value; excludes Cheesesteak and limited-time sandwiches; not via 3rd-party delivery; limit 1. FREE 4pc mozzarella sticks with $1 purchase, Rewards, thru ~Dec 14; $1 any-size fries once a week thru December with $5+ order, Rewards; $7.99 Meat &amp; 3 Box; Deep Fried Turkey Gobbler from $7.39 / Deep Fried Turkey Club from $6.99 (seasonal). <span class="badge method">Rewards/app</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a></strong> (Crystal Lake/Algonquin) — $11.99 Holiday Box: Dave's Double or 10-pc nuggets + small fries + small drink + 1 of 4 collectible retro knit hats; Peppermint Frosty now on the menu. App, limited time.
+      <span class="badge thu">THU</span>
+      <a href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> (Crystal Lake/Algonquin) — $11.99 Holiday Box: Dave's Double or 10-pc nuggets + small fries + small drink + 1 of 4 collectible retro knit hats; Peppermint Frosty now on the menu. App, limited time. <span class="badge method">App</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.sonicdrivein.com" target="_blank" rel="noopener">Sonic</a></strong> (Algonquin) — $7 Big Meal Deal: SONIC Cheeseburger, Small Premium Chicken Bites, Medium Drink, Medium Fries or Tots. App, limited time. Also BOGO entree 1x/week thru Jan 3 + half-price drinks/slushes daily thru Jan 4, app [UNVERIFIED — reported Nov 29, not re-tested].
+      <span class="badge thu">THU</span>
+      <a href="https://www.sonicdrivein.com" target="_blank" rel="noopener">Sonic</a> (Algonquin) — $7 Big Meal Deal: SONIC Cheeseburger, Small Premium Chicken Bites, Medium Drink, Medium Fries or Tots. App, limited time. Also BOGO entree 1x/week thru Jan 3 + half-price drinks/slushes daily thru Jan 4, app <span class="badge unverified">[UNVERIFIED — reported Nov 29, not re-tested]</span>. <span class="badge method">App</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.kfc.com" target="_blank" rel="noopener">KFC</a></strong> (Algonquin) — $3.49 KFC Go Bucket for a limited time; $25 Extra Crispy Festive Feast; FREE Snacker with $10+ online order, Rewards, ongoing; $19.99 Feed the Fam Meal Deal: 10pc dark meat bone-in chicken + large mashed potatoes &amp; gravy + 4 biscuits. App/KFC.com.
+      <span class="badge thu">THU</span>
+      <a href="https://www.kfc.com" target="_blank" rel="noopener">KFC</a> (Algonquin) — $3.49 KFC Go Bucket for a limited time; $25 Extra Crispy Festive Feast; FREE Snacker with $10+ online order, Rewards, ongoing; $19.99 Feed the Fam Meal Deal: 10pc dark meat bone-in chicken + large mashed potatoes &amp; gravy + 4 biscuits. <span class="badge method">App/KFC.com</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.chick-fil-a.com" target="_blank" rel="noopener">Chick-fil-A</a></strong> (Crystal Lake) — Chicken &amp; Waffles Sandwiches from $8.95, limited time; free 8-ct nuggets for new app accounts with first purchase. App.
+      <span class="badge thu">THU</span>
+      <a href="https://www.chick-fil-a.com" target="_blank" rel="noopener">Chick-fil-A</a> (Crystal Lake) — Chicken &amp; Waffles Sandwiches from $8.95, limited time; free 8-ct nuggets for new app accounts with first purchase. <span class="badge method">App</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.popeyes.com" target="_blank" rel="noopener">Popeyes</a></strong> (Crystal Lake) — $20 Build Your Own Bundle: pick any 3 proteins + 2 regular sides. App/Popeyes.com, no end date shown.
+      <span class="badge thu">THU</span>
+      <a href="https://www.popeyes.com" target="_blank" rel="noopener">Popeyes</a> (Crystal Lake) — $20 Build Your Own Bundle: pick any 3 proteins + 2 regular sides. App/Popeyes.com, no end date shown. <span class="badge method">App/online</span>.
+    </div>
+    <div class="deal-card" id="deal-portillos-shake">
+      <span class="badge thu">THU</span>
+      <a href="https://www.portillos.com" target="_blank" rel="noopener">Portillo's</a> (Crystal Lake/Algonquin) — $1 regular shake for Perks members with a $5+ spend. Limit 1; excludes Cake Shakes. Dec 10-11. <span class="badge method">App/Perks</span>.
     </div>
   </div>
-  <div class="food-type-group">
+
+  <div class="category-block">
     <h4>Sandwiches &amp; Fast Food</h4>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.subway.com" target="_blank" rel="noopener">Subway</a></strong> (Crystal Lake/Algonquin) — Footlong for $6.99 with code <span class="promo-code">FL699</span> (Sub Club, thru 12/31/26); Footlong Meal $8.99 code <span class="promo-code">FLMEAL899</span>; BOGO 50% off footlong after 4pm weekdays / all-day weekends, Sub Club, thru Jan 4, 2027.
+      <span class="badge thu">THU</span>
+      <a href="https://www.subway.com" target="_blank" rel="noopener">Subway</a> (Crystal Lake/Algonquin) — Footlong for $6.99 with code <code>FL699</code> (Sub Club, thru 12/31/26); Footlong Meal $8.99 code <code>FLMEAL899</code>; BOGO 50% off footlong after 4pm weekdays / all-day weekends, Sub Club, thru Jan 4, 2027. <span class="badge method">App/online</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.potbelly.com" target="_blank" rel="noopener">Potbelly</a></strong> (Crystal Lake) — $7.99 Combo (Skinny Turkey/Ham/Chicken sandwich + chips + regular drink) or Pick Your Pair. In-store, every day.
+      <span class="badge thu">THU</span>
+      <a href="https://www.potbelly.com" target="_blank" rel="noopener">Potbelly</a> (Crystal Lake) — $7.99 Combo (Skinny Turkey/Ham/Chicken sandwich + chips + regular drink) or Pick Your Pair. In-store, every day. <span class="badge method">In-store</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.panerabread.com" target="_blank" rel="noopener">Panera</a></strong> (Crystal Lake) — Mix &amp; Match Value Menu $4.99 each (buy 2+, free side); Unlimited Sip Club 30-day free trial for new members. App.
+      <span class="badge thu">THU</span>
+      <a href="https://www.panerabread.com" target="_blank" rel="noopener">Panera</a> (Crystal Lake) — Mix &amp; Match Value Menu $4.99 each (buy 2+, free side); Unlimited Sip Club 30-day free trial for new members. <span class="badge method">App</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.dunkindonuts.com" target="_blank" rel="noopener">Dunkin'</a></strong> (Crystal Lake/Algonquin) — $6 Meal Deal (Bacon/Egg &amp; Cheese or Egg &amp; Cheese sandwich + hash browns + medium hot/iced coffee or tea), app, ongoing.
+      <span class="badge thu">THU</span>
+
+<a href="https://www.dunkindonuts.com" target="_blank" rel="noopener">Dunkin'</a> (Crystal Lake/Algonquin) — $6 Meal Deal (Bacon/Egg &amp; Cheese or Egg &amp; Cheese sandwich + hash browns + medium hot/iced coffee or tea). <span class="badge method">App</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.firehousesubs.com" target="_blank" rel="noopener">Firehouse Subs</a></strong> (Lake in the Hills) — Groupon: hot subs or Firehouse Captain's Club sandwiches for 2 from $11.99 (was $18.38). Buy on Groupon, redeem in-store. Also kids eat free with medium sub + drink + chips, in-restaurant, ongoing; daily medium sub special, ongoing.
+      <span class="badge thu">THU</span>
+      <a href="https://www.firehousesubs.com" target="_blank" rel="noopener">Firehouse Subs</a> (Lake in the Hills) — Groupon: hot subs or Firehouse Captain's Club sandwiches for 2 from $11.99 (was $18.38). Buy on Groupon, redeem in-store. Also kids eat free with medium sub + drink + chips, in-restaurant, ongoing; daily medium sub special, ongoing. <span class="badge method">In-store/Groupon</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong>Coco Rolls &amp; Cloud Tea</strong> (Crystal Lake; same offer at Cloud Tea, Algonquin) — $19.99 Wings Combo: 12-pc Korean wings + free fruit tea, every day. Carryout.
+      <span class="badge thu">THU</span>
+      Coco Rolls &amp; Cloud Tea (Crystal Lake; same offer at Cloud Tea, Algonquin) — $19.99 Wings Combo: 12-pc Korean wings + free fruit tea, every day. Carryout. <span class="badge method">Carryout</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://crumblcookies.com" target="_blank" rel="noopener">Crumbl Cookies</a></strong> (Crystal Lake) — 6-pack regular cookies or 12 minis (Pink Sugar + Milk Chocolate Chip) for $12, Dec 4-31; 12 Days of Crumbl Rewards in-app Dec 4-16. In-store/app.
+      <span class="badge thu">THU</span>
+      <a href="https://crumblcookies.com" target="_blank" rel="noopener">Crumbl Cookies</a> (Crystal Lake) — 6-pack regular cookies or 12 minis (Pink Sugar + Milk Chocolate Chip) for $12, Dec 4-31; 12 Days of Crumbl Rewards in-app Dec 4-16. <span class="badge method">In-store/app</span>.
     </div>
     <div class="deal-card" id="deal-einstein-dec10">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.einsteinbros.com" target="_blank" rel="noopener">Einstein Bros. Bagels</a></strong> (Lake in the Hills) — $11 Baker's Dozen with shmear — Thu Dec 10 ONLY (12 Days of Everything), Rewards members, in-app.
+      <span class="badge thu">THU</span>
+      <a href="https://www.einsteinbros.com" target="_blank" rel="noopener">Einstein Bros. Bagels</a> (Lake in the Hills) — $11 Baker's Dozen with shmear — TODAY ONLY Thu Dec 10 (12 Days of Everything), Rewards members. <span class="badge method">App/Rewards</span>.
+    </div>
+    <div class="deal-card" id="deal-caseys-energy-dec10">
+      <span class="badge thu">THU</span>
+      <a href="https://www.caseys.com" target="_blank" rel="noopener">Casey's</a> (Crystal Lake) — FREE 5-hour Energy, Thu Dec 10 (24 Days of Casey's Rewards, with in-store purchase). <span class="badge method">App/in-store</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.caseys.com" target="_blank" rel="noopener">Casey's</a></strong> (Crystal Lake) — FREE 5-hour Energy, Thu Dec 10 (24 Days of Casey's Rewards, app, with in-store purchase).
+      <span class="badge thu">THU</span>
+      <a href="https://order.firstwatch.com" target="_blank" rel="noopener">First Watch</a> (Algonquin) — FREE coffee (hot, iced, or specialty) with your next purchase, dine-in or app/online; Algonquin location opened Dec 3, hours 7am-2:30pm daily. Ongoing. <span class="badge method">Dine-in/app</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://order.firstwatch.com" target="_blank" rel="noopener">First Watch</a></strong> (Algonquin) — FREE coffee (hot, iced, or specialty) with your next purchase, dine-in or app/online; Algonquin location opened Dec 3, hours 7am-2:30pm daily. Ongoing.
+      <span class="badge thu">THU</span>
+      <a href="https://www.samsclub.com" target="_blank" rel="noopener">Sam's Club</a> (Crystal Lake) — FREE cookie — find the hidden 'Cookie' stuffed gingerbread man in-club, snap a pic, show Bakery. Members, 1 per member, thru Dec 24. <span class="badge method">In-club</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.samsclub.com" target="_blank" rel="noopener">Sam's Club</a></strong> (Crystal Lake) — FREE cookie — find the hidden "Cookie" stuffed gingerbread man in-club, snap a pic, show Bakery. Members, 1 per member, thru Dec 24. In-club.
+      <span class="badge thu">THU</span>
+      <a href="https://www.eatminniebird.com" target="_blank" rel="noopener">Minnie Bird</a> (Crystal Lake) — FREE soft-serve ice cream with any combo, wrap, slider, or sandwich (peppermint soft serve for December). <span class="badge method">In-store</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.eatminniebird.com" target="_blank" rel="noopener">Minnie Bird</a></strong> (Crystal Lake) — FREE soft-serve ice cream with any combo, wrap, slider, or sandwich (peppermint soft serve for December).
-    </div>
-    <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://locations.tropicalsmoothiecafe.com/il/crystal-lake/5006-northwest-highway" target="_blank" rel="noopener">Tropical Smoothie Cafe</a></strong> (Crystal Lake) — $6 Acai Bowls, Tropic Rewards members, every day Nov 30–Dec 13.
+      <span class="badge thu">THU</span>
+      <a href="https://locations.tropicalsmoothiecafe.com/il/crystal-lake/5006-northwest-highway" target="_blank" rel="noopener">Tropical Smoothie Cafe</a> (Crystal Lake) — $6 Acai Bowls, Tropic Rewards members, every day Nov 30-Dec 13. <span class="badge method">App/Rewards</span>.
     </div>
   </div>
-  <div class="food-type-group">
+
+  <div class="category-block">
     <h4>Grocery &amp; Meat Deals</h4>
-    <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong>Best local steak buys right now</strong> — NO sub-$6/lb packaged steak in the new Dec 9–15 ads. Best plays: Jewel-Osco (Algonquin) bone-in beef ribeye steak $8.99/lb (any size package, limit 4 steaks) or bone-in beef rib roast $7.99/lb (limit 1 with $25 purchase — buy the roast, slice ribeyes at home), Dec 9–15; Meijer (Algonquin) Certified Angus Beef chuck roast or steak BOGO 50% off, Dec 9–15 (slice chuck-eye steaks off the rib end at home, poor man's ribeye); Sam's Club (Crystal Lake) Member's Mark Choice Angus Boneless Bottom Round Steak $6.38/lb and whole bottom round $4.78/lb to cut at home. In-store.
+    <div class="deal-card text-card">
+      <span class="badge thu">THU</span>
+      Best local steak buys right now — NO sub-$6/lb packaged steak in the new Dec 9-15 ads. Best plays: Jewel-Osco (Algonquin) bone-in beef ribeye steak $8.99/lb (any size package, limit 4 steaks) or bone-in beef rib roast $7.99/lb (limit 1 with $25 purchase — buy the roast, slice ribeyes at home), Dec 9-15; Meijer (Algonquin) Certified Angus Beef chuck roast or steak BOGO 50% off, Dec 9-15 (slice chuck-eye steaks off the rib end at home, poor man's ribeye); Sam's Club (Crystal Lake) Member's Mark Choice Angus Boneless Bottom Round Steak $6.38/lb and whole bottom round $4.78/lb to cut at home. In-store.
     </div>
   </div>
-  <div class="food-type-group">
+
+  <div class="category-block">
     <h4>Delivery &amp; Shipped Food</h4>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.7-eleven.com" target="_blank" rel="noopener">7-Eleven</a></strong> (Crystal Lake/Algonquin) — $1 7-Select Snack Pies thru Jan 5; 711TREAT $7 off first 7NOW delivery order $11+ for new customers, thru Dec 31. Delivery.
+      <span class="badge thu">THU</span>
+      <a href="https://www.7-eleven.com" target="_blank" rel="noopener">7-Eleven</a> (Crystal Lake/Algonquin) — $1 7-Select Snack Pies thru Jan 5; <code>711TREAT</code> $7 off first 7NOW delivery order $11+ for new customers, thru Dec 31. <span class="badge method">Delivery</span>.
     </div>
   </div>
-  <div class="food-type-group">
+
+  <div class="category-block">
     <h4>Seafood &amp; American</h4>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://crystallakebuffet.com" target="_blank" rel="noopener">Crystal Lake Buffet</a></strong> (Crystal Lake) — Groupon: $15 for $30 worth of buffet dining. Buy on Groupon, redeem in-store.
+      <span class="badge thu">THU</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Crystal Lake Buffet</a> (Crystal Lake) — Groupon: $15 for $30 worth of buffet dining. Buy on Groupon, redeem in-store. <span class="badge method">Groupon</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.groupon.com" target="_blank" rel="noopener">Kirin King Asian</a></strong> (Crystal Lake) — Groupon: $16.99 for a $20 credit; $25.99 for a $30 credit. Buy on Groupon, redeem in-store.
+      <span class="badge thu">THU</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Kirin King Asian</a> (Crystal Lake) — Groupon: $16.99 for a $20 credit; $25.99 for a $30 credit. Buy on Groupon, redeem in-store. <span class="badge method">Groupon</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.groupon.com" target="_blank" rel="noopener">Addison's Steakhouse</a></strong> (McHenry) — Groupon: $15 for $30 worth of casual dining. Buy on Groupon, redeem in-store.
+      <span class="badge thu">THU</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Addison's Steakhouse</a> (McHenry) — Groupon: $15 for $30 worth of casual dining. Buy on Groupon, redeem in-store. <span class="badge method">Groupon</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.groupon.com" target="_blank" rel="noopener">Salerno's Pizzeria &amp; R. Bar</a></strong> (McHenry) — Groupon: $15 for $30 worth of casual dining. Buy on Groupon, redeem in-store.
+      <span class="badge thu">THU</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Salerno's Pizzeria &amp; R. Bar</a> (McHenry) — Groupon: $15 for $30 worth of casual dining. Buy on Groupon, redeem in-store. <span class="badge method">Groupon</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.groupon.com" target="_blank" rel="noopener">Little King Crab</a></strong> (Crystal Lake) — Groupon: $30 food &amp; drink credit $18.00 with code <span class="promo-code">GIFT</span> — LIVE-TESTED Dec 7 ~7:00am (enter GIFT manually at checkout). $60 credit $36 and Dinner for Two $33.75 with GIFT. GIFT thru Dec 27. Buy on Groupon, redeem dine-in.
+      <span class="badge thu">THU</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Little King Crab</a> (Crystal Lake) — Groupon: $30 food &amp; drink credit $18.00 with code <code>GIFT</code> — LIVE-TESTED Dec 7 ~7:00am (enter GIFT manually at checkout). $60 credit $36 and Dinner for Two $33.75 with GIFT. GIFT thru Dec 27. <span class="badge method">Groupon/Dine-in</span>.
+    </div>
+    <div class="deal-card" id="deal-redlobster-feast">
+      <span class="badge thu">THU</span>
+      <a href="https://www.redlobster.com" target="_blank" rel="noopener">Red Lobster</a> (West Dundee) — NEW Feast Four Me $12.99: Cheddar Bay Biscuits + your choice of two shrimp flavors + a side + Warm Brownie à la Mode, dine-in only, limited time. <span class="badge method">Dine-in</span>.
     </div>
   </div>
-  <div class="food-type-group dine-in-section">
+
+  <div class="category-block">
     <h4>Dine-In</h4>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.texasroadhouse.com" target="_blank" rel="noopener">Texas Roadhouse</a></strong> (Crystal Lake) — Select Early Dine entrees starting at $12.99, 3-5pm, dine-in.
+      <span class="badge thu">THU</span>
+      <a href="https://www.texasroadhouse.com" target="_blank" rel="noopener">Texas Roadhouse</a> (Crystal Lake) — Select Early Dine entrees starting at $12.99, 3-5pm. <span class="badge method">Dine-in</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.outback.com" target="_blank" rel="noopener">Outback Steakhouse</a></strong> (Crystal Lake) — Aussie 3-Course from $15.99 (soup/salad + 6oz sirloin or Bloomin' Burger + cheesecake), dine-in, limited time.
+      <span class="badge thu">THU</span>
+      <a href="https://www.outback.com" target="_blank" rel="noopener">Outback Steakhouse</a> (Crystal Lake) — Aussie 3-Course from $15.99 (soup/salad + 6oz sirloin or Bloomin' Burger + cheesecake), limited time. <span class="badge method">Dine-in</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://bennigans.com" target="_blank" rel="noopener">Bennigan's</a></strong> (Elgin) — Holiday 2 for $40: appetizer to share + 2 entrees + dessert from a select menu, participating locations, holiday season. Dine-in.
+      <span class="badge thu">THU</span>
+      <a href="https://bennigans.com" target="_blank" rel="noopener">Bennigan's</a> (Elgin) — Holiday 2 for $40: appetizer to share + 2 entrees + dessert from a select menu, participating locations, holiday season. <span class="badge method">Dine-in</span>.
     </div>
     <div class="deal-card">
-      <span class="badge badge-thu">THU</span>
-      <strong><a class="food-place" href="https://www.olivegarden.com" target="_blank" rel="noopener">Olive Garden</a></strong> (McHenry) — Weekday Lunch Special: Soup + Salad + Breadsticks $9.99, Mon–Fri 11am–2:30pm. Dine-in.
+      <span class="badge thu">THU</span>
+      <a href="https://www.olivegarden.com" target="_blank" rel="noopener">Olive Garden</a> (McHenry) — Weekday Lunch Special: Soup + Salad + Breadsticks $9.99, Mon-Fri 11am-2:30pm. <span class="badge method">Dine-in</span>.
     </div>
   </div>
+
+  <h3 class="day-header">Friday, Dec 11, 2026</h3>
+
+  <div class="category-block">
+    <h4>Tacos &amp; Mexican</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.tacobell.com" target="_blank" rel="noopener">Taco Bell</a> (Crystal Lake/Algonquin) — Luxe Cravings Boxes from $5. <span class="badge method">App/online</span>, no code.
+    </div>
   </div>
-  <div class="weekly-specials-grid">
+
+  <div class="category-block">
+    <h4>Pizza</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.dominos.com" target="_blank" rel="noopener">Domino's</a> (Crystal Lake/Algonquin) — $6.99 Mix &amp; Match: 2 or more menu items $6.99 each (medium 2-topping pizzas, bread, chicken, sandwiches, pastas, salads, desserts). <span class="badge method">Online/app</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.papajohns.com" target="_blank" rel="noopener">Papa John's</a> (Crystal Lake) — Lucky 777: unlimited medium 2-topping pizzas $7.77 each; 1-topping large carryout $9.99; Papa Pairings $6.99-$7.99 each. <span class="badge method">App/online</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.littlecaesars.com" target="_blank" rel="noopener">Little Caesars</a> (Crystal Lake/Algonquin) — $9.99 More For Menu (4 choices); two 1-topping pizzas $4.99 each, code <code>PIZZAPIZZA</code> <span class="badge unverified">[UNVERIFIED — reported Nov 22, not re-tested]</span>; Large Cheesy Garlic Pepperoni $6.99; Hot-N-Ready 4-8pm. <span class="badge method">Online/app</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.pizzahut.com" target="_blank" rel="noopener">Pizza Hut</a> (Crystal Lake) — $10 Large 3-Topping Pizza. <span class="badge method">Website/app</span>.
+    </div>
+  </div>
+
+  <div class="category-block">
+    <h4>Wings</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> (Crystal Lake) — $16.99 Boneless Meal Deal: 20 boneless wings (up to 4 flavors) + large seasoned fries + 2 dips. Pickup or delivery, no code. <span class="badge method">Carryout</span>.
+    </div>
+  </div>
+
+  <div class="category-block">
+    <h4>Burgers &amp; Chicken</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.jimmyjohns.com" target="_blank" rel="noopener">Jimmy John's</a> (Crystal Lake/Algonquin) — Christmas Vacation Feast: Jelly of the Month Club Sandwich, Stuffing Flavored Jimmy Chips, Griswold Family Chaos Cookie + FREE collectible Cousin Eddie dickie (4 designs). Limited time, no end date announced. <span class="badge method">App/website/in-store</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.mcdonalds.com" target="_blank" rel="noopener">McDonald's</a> (Crystal Lake/Algonquin) — Home Alone Meal continues; $8 Big Mac meal, app; $5 Meal Deal, app; $5 Sausage McMuffin with Egg Meal (limited time); McValue $5 McChicken Meal / $6 McDouble Meal; free Snack Wrap with first $1+ app purchase (new users); $2 breakfast sandwich once per week thru Dec 31, app, breakfast hours; FREE medium fries w/ $1+ app order, 1x/week thru Dec 31. <span class="badge method">App</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.burgerking.com" target="_blank" rel="noopener">Burger King</a> (Crystal Lake/Algonquin) — Peanuts Holiday Menu: Snoopy Peanuts Pack and Peanuts King Jr. Meal with one of 8 toys; Holiday Chicken Fries also on the menu. Prices vary by location, while supplies last. <span class="badge method">In-store/app</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.arbys.com" target="_blank" rel="noopener">Arby's</a> (Crystal Lake/Algonquin) — NEW: Buy one sandwich, get one FREE — Loaded Rewards members, Dec 10–13. Second sandwich equal or lesser value; excludes Cheesesteak and limited-time sandwiches; not via 3rd-party delivery; limit 1. FREE 4pc mozzarella sticks with $1 purchase, Rewards, thru ~Dec 14; $1 any-size fries once a week thru December with $5+ order, Rewards; $7.99 Meat &amp; 3 Box; Deep Fried Turkey Gobbler from $7.39 / Deep Fried Turkey Club from $6.99 (seasonal). <span class="badge method">Rewards/app</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> (Crystal Lake/Algonquin) — $11.99 Holiday Box: Dave's Double or 10-pc nuggets + small fries + small drink + 1 of 4 collectible retro knit hats; Peppermint Frosty now on the menu. App, limited time. <span class="badge method">App</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.sonicdrivein.com" target="_blank" rel="noopener">Sonic</a> (Algonquin) — $7 Big Meal Deal: SONIC Cheeseburger, Small Premium Chicken Bites, Medium Drink, Medium Fries or Tots. App, limited time. Also BOGO entree 1x/week thru Jan 3 + half-price drinks/slushes daily thru Jan 4, app <span class="badge unverified">[UNVERIFIED — reported Nov 29, not re-tested]</span>. <span class="badge method">App</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.kfc.com" target="_blank" rel="noopener">KFC</a> (Algonquin) — $3.49 KFC Go Bucket for a limited time; $25 Extra Crispy Festive Feast; FREE Snacker with $10+ online order, Rewards, ongoing; $19.99 Feed the Fam Meal Deal: 10pc dark meat bone-in chicken + large mashed potatoes &amp; gravy + 4 biscuits. <span class="badge method">App/KFC.com</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.chick-fil-a.com" target="_blank" rel="noopener">Chick-fil-A</a> (Crystal Lake) — Chicken &amp; Waffles Sandwiches from $8.95, limited time; free 8-ct nuggets for new app accounts with first purchase. <span class="badge method">App</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.popeyes.com" target="_blank" rel="noopener">Popeyes</a> (Crystal Lake) — $20 Build Your Own Bundle: pick any 3 proteins + 2 regular sides. App/Popeyes.com, no end date shown. <span class="badge method">App/online</span>.
+    </div>
+    <div class="deal-card" id="deal-portillos-shake-fri">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.portillos.com" target="_blank" rel="noopener">Portillo's</a> (Crystal Lake/Algonquin) — $1 regular shake for Perks members with a $5+ spend. Limit 1; excludes Cake Shakes. Dec 10-11. <span class="badge method">App/Perks</span>.
+    </div>
+  </div>
+
+  <div class="category-block">
+    <h4>Sandwiches &amp; Fast Food</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.subway.com" target="_blank" rel="noopener">Subway</a> (Crystal Lake/Algonquin) — Footlong for $6.99 with code <code>FL699</code> (Sub Club, thru 12/31/26); Footlong Meal $8.99 code <code>FLMEAL899</code>; BOGO 50% off footlong after 4pm weekdays / all-day weekends, Sub Club, thru Jan 4, 2027. <span class="badge method">App/online</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.potbelly.com" target="_blank" rel="noopener">Potbelly</a> (Crystal Lake) — $7.99 Combo (Skinny Turkey/Ham/Chicken sandwich + chips + regular drink) or Pick Your Pair. In-store, every day. <span class="badge method">In-store</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.panerabread.com" target="_blank" rel="noopener">Panera</a> (Crystal Lake) — Mix &amp; Match Value Menu $4.99 each (buy 2+, free side); Unlimited Sip Club 30-day free trial for new members. <span class="badge method">App</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.dunkindonuts.com" target="_blank" rel="noopener">Dunkin'</a> (Crystal Lake/Algonquin) — $6 Meal Deal (Bacon/Egg &amp; Cheese or Egg &amp; Cheese sandwich + hash browns + medium hot/iced coffee or tea). PLUS Free Donut Friday — free donut with any drink purchase, Fri Dec 11. <span class="badge method">App</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.firehousesubs.com" target="_blank" rel="noopener">Firehouse Subs</a> (Lake in the Hills) — Groupon: hot subs or Firehouse Captain's Club sandwiches for 2 from $11.99 (was $18.38). Buy on Groupon, redeem in-store. Also kids eat free with medium sub + drink + chips, in-restaurant, ongoing; daily medium sub special, ongoing. <span class="badge method">In-store/Groupon</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      Coco Rolls &amp; Cloud Tea (Crystal Lake; same offer at Cloud Tea, Algonquin) — $19.99 Wings Combo: 12-pc Korean wings + free fruit tea, every day. Carryout. <span class="badge method">Carryout</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://crumblcookies.com" target="_blank" rel="noopener">Crumbl Cookies</a> (Crystal Lake) — 6-pack regular cookies or 12 minis (Pink Sugar + Milk Chocolate Chip) for $12, Dec 4-31; 12 Days of Crumbl Rewards in-app Dec 4-16. <span class="badge method">In-store/app</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://order.firstwatch.com" target="_blank" rel="noopener">First Watch</a> (Algonquin) — FREE coffee (hot, iced, or specialty) with your next purchase, dine-in or app/online; Algonquin location opened Dec 3, hours 7am-2:30pm daily. Ongoing. <span class="badge method">Dine-in/app</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.samsclub.com" target="_blank" rel="noopener">Sam's Club</a> (Crystal Lake) — FREE cookie — find the hidden 'Cookie' stuffed gingerbread man in-club, snap a pic, show Bakery. Members, 1 per member, thru Dec 24. <span class="badge method">In-club</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.eatminniebird.com" target="_blank" rel="noopener">Minnie Bird</a> (Crystal Lake) — FREE soft-serve ice cream with any combo, wrap, slider, or sandwich (peppermint soft serve for December). <span class="badge method">In-store</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://locations.tropicalsmoothiecafe.com/il/crystal-lake/5006-northwest-highway" target="_blank" rel="noopener">Tropical Smoothie Cafe</a> (Crystal Lake) — $6 Acai Bowls, Tropic Rewards members, every day Nov 30-Dec 13. <span class="badge method">App/Rewards</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.redrobin.com" target="_blank" rel="noopener">Red Robin</a> (Algonquin) — Big Yummm meal options from $9.99: select burgers, wraps, chicken sandwiches, or pizza + side + drink; bottomless sides and beverages dine-in. Limited time, dine-in or delivery via app/online. <span class="badge method">Dine-in/app</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://7brew.com" target="_blank" rel="noopener">7 Brew</a> (Crystal Lake) — BOGO 7 Brew Energy — buy one 7 Brew Energy, get a second FREE (equal or lesser value; iced, Chiller, or cans; excludes Red Bull). FRI Dec 11 only (7 Days of 7 Brew, Day 5).
+    </div>
+  </div>
+
+  <div class="category-block">
+    <h4>Grocery &amp; Meat Deals</h4>
+    <div class="deal-card text-card">
+      <span class="badge fri">FRI</span>
+      Best local steak buys right now — NO sub-$6/lb packaged steak in the new Dec 9-15 ads. Best plays: Jewel-Osco (Algonquin) bone-in beef ribeye steak $8.99/lb (any size package, limit 4 steaks) or bone-in beef rib roast $7.99/lb (limit 1 with $25 purchase — buy the roast, slice ribeyes at home), Dec 9-15; Meijer (Algonquin) Certified Angus Beef chuck roast or steak BOGO 50% off, Dec 9-15 (slice chuck-eye steaks off the rib end at home, poor man's ribeye); Sam's Club (Crystal Lake) Member's Mark Choice Angus Boneless Bottom Round Steak $6.38/lb and whole bottom round $4.78/lb to cut at home. In-store.
+    </div>
+  </div>
+
+  <div class="category-block">
+    <h4>Delivery &amp; Shipped Food</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.7-eleven.com" target="_blank" rel="noopener">7-Eleven</a> (Crystal Lake/Algonquin) — $1 7-Select Snack Pies thru Jan 5; <code>711TREAT</code> $7 off first 7NOW delivery order $11+ for new customers, thru Dec 31. <span class="badge method">Delivery</span>.
+    </div>
+  </div>
+
+  <div class="category-block">
+    <h4>Seafood &amp; American</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Crystal Lake Buffet</a> (Crystal Lake) — Groupon: $15 for $30 worth of buffet dining. Buy on Groupon, redeem in-store. <span class="badge method">Groupon</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Kirin King Asian</a> (Crystal Lake) — Groupon: $16.99 for a $20 credit; $25.99 for a $30 credit. Buy on Groupon, redeem in-store. <span class="badge method">Groupon</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Addison's Steakhouse</a> (McHenry) — Groupon: $15 for $30 worth of casual dining. Buy on Groupon, redeem in-store. <span class="badge method">Groupon</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Salerno's Pizzeria &amp; R. Bar</a> (McHenry) — Groupon: $15 for $30 worth of casual dining. Buy on Groupon, redeem in-store. <span class="badge method">Groupon</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.groupon.com" target="_blank" rel="noopener">Little King Crab</a> (Crystal Lake) — Groupon: $30 food &amp; drink credit $18.00 with code <code>GIFT</code> — LIVE-TESTED Dec 7 ~7:00am (enter GIFT manually at checkout). $60 credit $36 and Dinner for Two $33.75 with GIFT. GIFT thru Dec 27. <span class="badge method">Groupon/Dine-in</span>.
+    </div>
+    <div class="deal-card" id="deal-redlobster-feast-fri">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.redlobster.com" target="_blank" rel="noopener">Red Lobster</a> (West Dundee) — NEW Feast Four Me $12.99: Cheddar Bay Biscuits + your choice of two shrimp flavors + a side + Warm Brownie à la Mode, dine-in only, limited time. <span class="badge method">Dine-in</span>.
+    </div>
+  </div>
+
+  <div class="category-block">
+    <h4>Dine-In</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.texasroadhouse.com" target="_blank" rel="noopener">Texas Roadhouse</a> (Crystal Lake) — Select Early Dine entrees starting at $12.99, 3-5pm. <span class="badge method">Dine-in</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.outback.com" target="_blank" rel="noopener">Outback Steakhouse</a> (Crystal Lake) — Aussie 3-Course from $15.99 (soup/salad + 6oz sirloin or Bloomin' Burger + cheesecake), limited time. <span class="badge method">Dine-in</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://bennigans.com" target="_blank" rel="noopener">Bennigan's</a> (Elgin) — Holiday 2 for $40: appetizer to share + 2 entrees + dessert from a select menu, participating locations, holiday season. <span class="badge method">Dine-in</span>.
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a href="https://www.olivegarden.com" target="_blank" rel="noopener">Olive Garden</a> (McHenry) — Weekday Lunch Special: Soup + Salad + Breadsticks $9.99, Mon-Fri 11am-2:30pm. <span class="badge method">Dine-in</span>.
+    </div>
+  </div>
+
+  <div class="weekly-specials-section">
     <h3>Weekly Specials</h3>
-    <h4>MON</h4>
-    <div><strong>Tommy's Red Hots</strong> (Crystal Lake) — 8-inch Italian beef + double sausage, fries &amp; drink $13.97 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Iron Horse</strong> (Algonquin) — $5 off pizza <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Chick &amp; The Pig</strong> (Algonquin) — $9 pulled pork sandwich meal <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Wings and Rings</strong> (Crystal Lake) — Kids Eat Free, 10 &amp; under, $10 min <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Bulldog Ale House</strong> (Algonquin) — 20% off all online orders (Sun-Thu) <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Cary Tracks</strong> (Cary) — Broasted Pork Chop Dinner after 4pm + Wing Special (prices not listed) <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Cottage</strong> (Crystal Lake) — Jumbo Shrimp $0.99 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Sticky Fingers</strong> (Carpentersville) — Monster Shrimp Monday: 1/2 lb shrimp + fries &amp; drink $15.99 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Rosati's Pizza</strong> (Algonquin) — Monday Night Football Bundle $25: 14" 2-ingredient thin crust pizza + 6 jumbo wings &amp; 2 liter, code FBMNF2026 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Popeyes</strong> (Crystal Lake) — FREE 6pc wings w/ $10+ purchase, thru Jan 4, 2027 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Wingstop</strong> (Crystal Lake) — 70¢ boneless wings, Club Wingstop members <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Buona</strong> (Algonquin) — $7.99 burger &amp; fries, Rewards members <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Outback</strong> (Crystal Lake) — FREE kids Joey meal w/ adult entree purchase, code JOEYFREE [UNVERIFIED — reported, not live-tested] <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Texas Roadhouse</strong> (Crystal Lake) — Kids Eat Free Mondays: one free kids meal per adult entree, 4pm to close, participating locations — call ahead <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Papa Saverio's</strong> (Lake in the Hills) — 30% off all pizzas <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <h4>TUE</h4>
-    <div><strong>Tommy's Red Hots</strong> (Crystal Lake) — footlong Polish, fries &amp; drink $14.49 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Iron Horse</strong> (Algonquin) — $2 tacos + $5 chips &amp; guac <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Nick's Pizza &amp; Pub</strong> (Crystal Lake) — $8 burger or chicken sandwich + fries <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Nick's Pizza &amp; Pub</strong> (Crystal Lake) — BOGO pizza, carryout <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Wings and Rings</strong> (Crystal Lake) — 40% off wings <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>The Chick &amp; The Pig</strong> (Algonquin) — $7 fried chicken breast sandwich meal <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Outback</strong> (Crystal Lake) — Tuesday Tails from $24.99 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Bulldog Ale House</strong> (Algonquin) — 20% off all online orders (Sun-Thu) <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Papa Saverio's</strong> (Lake in the Hills) — 50% off selected pastas <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — Tapas Tuesday: 1/2-off small plates <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Cary Tracks</strong> (Cary) — 5 sliders for $8 w/ drink purchase <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Casa Chapala's</strong> (Crystal Lake) — 99¢ tacos (cash) / $1.29 (card) + $5 specials <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Port Edward</strong> (Algonquin) — Happy Hour Tue-Fri 4-6pm: 1/2 off select appetizers <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Buffalo Wild Wings</strong> (Crystal Lake) — BOGO 50% off traditional wings <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Sticky Fingers</strong> (Carpentersville) — Chicken Tender Tuesday: 3 tenders + fries &amp; drink $8.99 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Fire Bar &amp; Grill</strong> (Crystal Lake) — $7 Fire Burgers <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Yolk's Corner</strong> (Algonquin) — $2 tacos (steak, chicken, al pastor), cantina after 3pm <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Pizza Hut</strong> (Crystal Lake) — $3 Personal Pan Pizza, limit 4, online <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Sonic</strong> (Algonquin) — 50% off cheeseburgers after 5pm, app/online <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Wingstop</strong> (Crystal Lake) — 70¢ boneless wings, Club Wingstop members <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Vine &amp; Plate</strong> (Crystal Lake) — Take Out Tuesday: 15% off your order, code TakeOut15 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Labemi's</strong> (Crystal Lake) — German Night: Pork Fürstein $24, Schnitzel $24, Bacon-Wrapped Pork Tenderloin $24, Beef Stroganoff $23 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Las Cazuelitas</strong> (Crystal Lake) — $1.99 tacos <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <h4>WED</h4>
-    <div><strong>Tommy's Red Hots</strong> (Crystal Lake) — 8-inch Italian sausage, fries &amp; drink $11.39 + Pasta Dinner (spaghetti or mostaccioli w/ meatballs or Italian sausage, garlic bread) $10.35 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Iron Horse</strong> (Algonquin) — $9.99 jumbo wings <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Nick's Pizza &amp; Pub</strong> (Crystal Lake) — $8 Italian beef + fries <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Wings and Rings</strong> (Crystal Lake) — $8.49 3pc tender basket <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>The Chick &amp; The Pig</strong> (Algonquin) — $10 burger meal <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Bonefish Grill</strong> (Algonquin) — Bang Wednesday: $7 Bang Bang Shrimp w/ any purchase <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Red Robin</strong> (Algonquin) — 50% off kids meals, code KIDSMEAL50 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Burger King</strong> (Crystal Lake/Algonquin) — $3.98 Whopper or Impossible Whopper, Royal Perks <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Wendy's</strong> (Crystal Lake/Algonquin) — FREE 6pc nuggets w/ $5+ app purchase <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Outback</strong> (Crystal Lake) — Walkabout Wednesday from $13.99 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>KFC</strong> (Algonquin) — Country Fried Steak Meal $4.99 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Bulldog Ale House</strong> (Algonquin) — 20% off all online orders (Sun-Thu) <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — Wino Wednesday: 1/2-off mussels <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Cary Tracks</strong> (Cary) — Ahi tuna salad or tacos (price not listed) <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Pizza Hut</strong> (Crystal Lake) — BOGO Boneless Wings, online/app <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Port Edward</strong> (Algonquin) — Happy Hour 4-6pm: 1/2 off select appetizers <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Sticky Fingers</strong> (Carpentersville) — Wicked Wing Wednesday: 60¢ bone-in &amp; boneless wings <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Papa Saverio's</strong> (Lake in the Hills) — 30% off all pizzas <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Labemi's</strong> (Crystal Lake) — German Night: Pork Fürstein $24, Schnitzel $24, Bacon-Wrapped Pork Tenderloin $24, Beef Stroganoff $23 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <h4>THU</h4>
-    <div><strong>Tommy's Red Hots</strong> (Crystal Lake) — 12-inch submarine, fries &amp; drink $14.49 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Iron Horse</strong> (Algonquin) — $10.99 nachos <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Chick &amp; The Pig</strong> (Algonquin) — $7 two char dogs meal <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Buffalo Wild Wings</strong> (Crystal Lake) — BOGO FREE boneless wings <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Wingstop</strong> (Crystal Lake) — 30 wings $30 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>The Cary Tracks</strong> (Cary) — full slab ribs after 4pm (price not listed) <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Bulldog Ale House</strong> (Algonquin) — 20% off all online orders (Sun-Thu) <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Nick's Pizza &amp; Pub</strong> (Crystal Lake) — any wrap + fries $8 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — $18 NY Strip &amp; bone-in pork chops <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Cottage</strong> (Crystal Lake) — $0.99 traditional or boneless wings, 6 minimum per sauce <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Port Edward</strong> (Algonquin) — Happy Hour 4-6pm: 1/2 off select appetizers <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Sticky Fingers</strong> (Carpentersville) — Tasty Thursdays: $10 Sticky Fries (chicken over fries) <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Casey's</strong> (Crystal Lake/Algonquin) — $12 any pan pizza, code PAN, app, Thursdays thru Dec 31 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <h4>FRI</h4>
-    <div><strong>Tommy's Red Hots</strong> (Crystal Lake) — jumbo shrimp dinner, fries &amp; drink $14.49 + meatball sub $13.46 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Iron Horse</strong> (Algonquin) — $19.99 all-you-can-eat fish fry <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Chick &amp; The Pig</strong> (Algonquin) — $10 chopped brisket sandwich meal <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Cottage</strong> (Crystal Lake) — fish fry: Fish &amp; Chips Cod $18, Broiled Cod $19, Perch Dinner $18, Haddock $21 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Wendy's</strong> (Crystal Lake/Algonquin) — FREE any-size fries w/ $5+ purchase <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Port Edward</strong> (Algonquin) — Fried Walleye $27 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Cary Tracks</strong> (Cary) — AYCE fish fry all day (price not listed) <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Sticky Fingers</strong> (Carpentersville) — Fish Fry Friday: catfish, fries &amp; drink $10 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Port Edward</strong> (Algonquin) — Happy Hour 4-6pm: 1/2 off select appetizers <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <h4>SAT</h4>
-    <div><strong>Tommy's Red Hots</strong> (Crystal Lake) — full-slab BBQ baby back ribs w/ fries &amp; garlic bread $20.70 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>The Chick &amp; The Pig</strong> (Algonquin) — $8 6pc jumbo wings meal <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Port Edward</strong> (Algonquin) — Prime Rib $35 / Lobster Tail $38 <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Cary Tracks</strong> (Cary) — broasted chicken all day, 4pc w/ fries &amp; coleslaw (price not listed) <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Sticky Fingers</strong> (Carpentersville) — Wing Bomb Saturday: 50¢ bone-in party wings, 11am-2am <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Casey's</strong> (Crystal Lake/Algonquin) — 40% off all pizzas, code TOUCHDOWN, app only, Saturdays thru Jan 2, 2027 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <h4>SUN</h4>
-    <div><strong>Tommy's Red Hots</strong> (Crystal Lake) — gyros platter w/ fries &amp; drink $13.19 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Iron Horse</strong> (Algonquin) — $7 build-your-own burger <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>The Chick &amp; The Pig</strong> (Algonquin) — $18 half slab ribs meal <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Wingstop</strong> (Crystal Lake) — 30 wings $30 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Bulldog Ale House</strong> (Algonquin) — 20% off all online orders (Sun-Thu) <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Bold American Fare</strong> (Algonquin) — AYCE crab legs &amp; peel-and-eat shrimp <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Tropical Smoothie Cafe</strong> (Crystal Lake) — $2 smoothie w/ food or Tropic Bowl purchase, code SCORE <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>MOD Pizza</strong> (Algonquin) — FREE kids meal w/ purchase of a MOD-size pizza or salad, code KEF2026, thru Dec 27, 2026 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>da Baffone Cucina Italiana</strong> (Crystal Lake) — Nonna's Family Style 7-Course Dinner $40/person (min 2), from 4pm <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <div><strong>Rosati's Pizza</strong> (Algonquin) — Sunday Gameday Bundle $35: 16" 2-topping thin crust pizza + 6 bone-in wings or 10 boneless wings, code FBMVP35 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Sticky Fingers</strong> (Carpentersville) — Lobster Tail Sunday: $15.99 small / $20.99 large, 2–9pm <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Fire Bar &amp; Grill</strong> (Crystal Lake) — half-off large thin-crust pizzas after 6pm <span class="weekly-badge dine-in">DINE-IN</span></div>
-    <h4>ANY DAY</h4>
-    <div><strong>Rosati's Pizza</strong> (Cary) — 10% off any order, code 10OFF; $3 off any 18", code 3OFF; $2 off any 16", code 2OFF; $1 off any 14", code 1OFF <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>McDonald's</strong> (Crystal Lake/Algonquin) — FREE medium fries with $1+ app order, 1x per week, thru Dec 31, 2026 <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>Minnie Bird</strong> (Crystal Lake) — FREE soft-serve ice cream with any combo, wrap, slider, or sandwich <span class="weekly-badge takeout">TAKEOUT</span></div>
-    <div><strong>IHOP</strong> (Crystal Lake) — 20% off first online order, code IHOP20, exp 12/31/26 <span class="weekly-badge takeout">TAKEOUT</span></div>
+    <ul class="weekly-grid">
+      <li><strong>MON:</strong> Tommy's Red Hots (Crystal Lake) — 8-inch Italian beef + double sausage, fries &amp; drink $13.97 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Iron Horse (Algonquin) — $5 off pizza <span class="badge method">DINE-IN</span></li>
+      <li><strong>MON:</strong> The Chick &amp; The Pig (Algonquin) — $9 pulled pork sandwich meal <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Wings and Rings (Crystal Lake) — Kids Eat Free, 10 &amp; under, $10 min <span class="badge method">DINE-IN</span></li>
+      <li><strong>MON:</strong> Bulldog Ale House (Algonquin) — 20% off all online orders (Sun-Thu) <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Bold American Fare (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="badge method">DINE-IN</span></li>
+      <li><strong>MON:</strong> The Cary Tracks (Cary) — Broasted Pork Chop Dinner after 4pm + Wing Special (prices not listed) <span class="badge method">DINE-IN</span></li>
+      <li><strong>MON:</strong> Cottage (Crystal Lake) — Jumbo Shrimp $0.99 <span class="badge method">DINE-IN</span></li>
+      <li><strong>MON:</strong> Sticky Fingers (Carpentersville) — Monster Shrimp Monday: 1/2 lb shrimp + fries &amp; drink $15.99 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Rosati's Pizza (Algonquin) — Monday Night Football Bundle $25: 14" 2-ingredient thin crust pizza + 6 jumbo wings &amp; 2 liter, code <code>FBMNF2026</code> <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Popeyes (Crystal Lake) — FREE 6pc wings w/ $10+ purchase, thru Jan 4, 2027 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Wingstop (Crystal Lake) — 70¢ boneless wings, Club Wingstop members <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Buona (Algonquin) — $7.99 burger &amp; fries, Rewards members <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Outback (Crystal Lake) — FREE kids Joey meal w/ adult entree purchase, code <code>JOEYFREE</code> <span class="badge unverified">[UNVERIFIED]</span> <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Texas Roadhouse (Crystal Lake) — Kids Eat Free Mondays: one free kids meal per adult entree, 4pm to close, participating locations — call ahead <span class="badge method">DINE-IN</span></li>
+      <li><strong>MON:</strong> Papa Saverio's (Lake in the Hills) — 30% off all pizzas <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Moretti's (Lake in the Hills) — Half-Price Burger + fries 50% off w/ beverage, dine-in, 1 per guest <span class="badge method">DINE-IN</span></li>
+      <li><strong>MON:</strong> Moretti's (Lake in the Hills) — $14.99 16" 1-topping pizza, take-out <span class="badge method">TAKEOUT</span></li>
+      <li><strong>MON:</strong> Moretti's (Lake in the Hills) — Happy Hour 3-6pm: $8 10" 1-topping pizza + half-price featured appetizers <span class="badge method">DINE-IN</span></li>
+
+      <li><strong>TUE:</strong> Tommy's Red Hots (Crystal Lake) — footlong Polish, fries &amp; drink $14.49 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Iron Horse (Algonquin) — $2 tacos + $5 chips &amp; guac <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Nick's Pizza &amp; Pub — $8 burger or chicken sandwich + fries <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Nick's Pizza &amp; Pub — BOGO pizza, carryout <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Wings and Rings (Crystal Lake) — 40% off wings <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> The Chick &amp; The Pig (Algonquin) — $7 fried chicken breast sandwich meal <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Outback (Crystal Lake) — Tuesday Tails from $24.99 <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Bulldog Ale House (Algonquin) — 20% off all online orders (Sun-Thu) <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Papa Saverio's (Lake in the Hills) — 50% off selected pastas <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Bold American Fare (Algonquin) — Tapas Tuesday: 1/2-off small plates <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Bold American Fare (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> The Cary Tracks (Cary) — 5 sliders for $8 w/ drink purchase <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Casa Chapala's (Crystal Lake) — 99¢ tacos (cash) / $1.29 (card) + $5 specials <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Port Edward (Algonquin) — Happy Hour Tue-Fri 4-6pm: 1/2 off select appetizers <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Buffalo Wild Wings (Crystal Lake) — BOGO 50% off traditional wings <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Sticky Fingers (Carpentersville) — Chicken Tender Tuesday: 3 tenders + fries &amp; drink $8.99 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Fire Bar &amp; Grill (Crystal Lake) — $7 Fire Burgers <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Yolk's Corner (Algonquin) — $2 tacos (steak, chicken, al pastor), cantina after 3pm <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Pizza Hut (Crystal Lake) — $3 Personal Pan Pizza, limit 4, online <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Sonic (Algonquin) — 50% off cheeseburgers after 5pm, app/online <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Wingstop (Crystal Lake) — 70¢ boneless wings, Club Wingstop members <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Vine &amp; Plate (Crystal Lake) — Take Out Tuesday: 15% off your order, code <code>TakeOut15</code> <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Labemi's (Crystal Lake) — German Night: Pork Fürstein $24, Schnitzel $24, Bacon-Wrapped Pork Tenderloin $24, Beef Stroganoff $23 <span class="badge method">DINE-IN</span></li>
+      <li><strong>TUE:</strong> Las Cazuelitas (Crystal Lake) — $1.99 tacos <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Moretti's (Lake in the Hills) — Half-Price Pizza: any thin-crust or deep-dish 50% off; dine-in w/ beverage or $10+ takeout <span class="badge method">TAKEOUT</span></li>
+      <li><strong>TUE:</strong> Moretti's (Lake in the Hills) — Happy Hour 3-6pm: $8 10" 1-topping pizza + half-price featured appetizers <span class="badge method">DINE-IN</span></li>
+
+      <li><strong>WED:</strong> Tommy's Red Hots (Crystal Lake) — 8-inch Italian sausage, fries &amp; drink $11.39 + Pasta Dinner (spaghetti or mostaccioli w/ meatballs or Italian sausage, garlic bread) $10.35 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Iron Horse (Algonquin) — $9.99 jumbo wings <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> Nick's Pizza &amp; Pub — $8 Italian beef + fries <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> Wings and Rings (Crystal Lake) — $8.49 3pc tender basket <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> The Chick &amp; The Pig (Algonquin) — $10 burger meal <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Bonefish Grill (Algonquin) — Bang Wednesday: $7 Bang Bang Shrimp w/ any purchase <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> Red Robin (Algonquin) — 50% off kids meals, code <code>KIDSMEAL50</code> <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Burger King (Crystal Lake/Algonquin) — $3.98 Whopper or Impossible Whopper, Royal Perks <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Wendy's (Crystal Lake/Algonquin) — FREE 6pc nuggets w/ $5+ app purchase <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Outback (Crystal Lake) — Walkabout Wednesday from $13.99 <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> KFC (Algonquin) — Country Fried Steak Meal $4.99 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Bulldog Ale House (Algonquin) — 20% off all online orders (Sun-Thu) <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Bold American Fare (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> Bold American Fare (Algonquin) — Wino Wednesday: 1/2-off mussels <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> The Cary Tracks (Cary) — Ahi tuna salad or tacos (price not listed) <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> Pizza Hut (Crystal Lake) — BOGO Boneless Wings, online/app <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Port Edward (Algonquin) — Happy Hour 4-6pm: 1/2 off select appetizers <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> Sticky Fingers (Carpentersville) — Wicked Wing Wednesday: 60¢ bone-in &amp; boneless wings <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Papa Saverio's (Lake in the Hills) — 30% off all pizzas <span class="badge method">TAKEOUT</span></li>
+      <li><strong>WED:</strong> Labemi's (Crystal Lake) — German Night: Pork Fürstein $24, Schnitzel $24, Bacon-Wrapped Pork Tenderloin $24, Beef Stroganoff $23 <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> Moretti's (Lake in the Hills) — Pasta Special $14.99: Fettuccine Alfredo or Vodka Penne w/ Sausage, incl. garlic bread + soup or salad <span class="badge method">DINE-IN</span></li>
+      <li><strong>WED:</strong> Moretti's (Lake in the Hills) — Happy Hour 3-6pm: $8 10" 1-topping pizza + half-price featured appetizers <span class="badge method">DINE-IN</span></li>
+
+      <li><strong>THU:</strong> Tommy's Red Hots (Crystal Lake) — 12-inch submarine, fries &amp; drink $14.49 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>THU:</strong> Iron Horse (Algonquin) — $10.99 nachos <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> The Chick &amp; The Pig (Algonquin) — $7 two char dogs meal <span class="badge method">TAKEOUT</span></li>
+      <li><strong>THU:</strong> Buffalo Wild Wings (Crystal Lake) — BOGO FREE boneless wings <span class="badge method">TAKEOUT</span></li>
+      <li><strong>THU:</strong> Wingstop (Crystal Lake) — 30 wings $30 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>THU:</strong> The Cary Tracks (Cary) — full slab ribs after 4pm (price not listed) <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> Bulldog Ale House (Algonquin) — 20% off all online orders (Sun-Thu) <span class="badge method">TAKEOUT</span></li>
+      <li><strong>THU:</strong> Nick's Pizza &amp; Pub — any wrap + fries $8 <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> Bold American Fare (Algonquin) — $18 NY Strip &amp; bone-in pork chops <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> Bold American Fare (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> Cottage (Crystal Lake) — $0.99 traditional or boneless wings, 6 minimum per sauce <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> Port Edward (Algonquin) — Happy Hour 4-6pm: 1/2 off select appetizers <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> Sticky Fingers (Carpentersville) — Tasty Thursdays: $10 Sticky Fries (chicken over fries) <span class="badge method">TAKEOUT</span></li>
+      <li><strong>THU:</strong> Casey's (Crystal Lake/Algonquin) — $12 any pan pizza, code <code>PAN</code>, app, Thursdays thru Dec 31 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>THU:</strong> Moretti's (Lake in the Hills) — Half-Price Deep Dish: one half-price deep-dish pizza per guest w/ beverage, dine-in <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> Moretti's (Lake in the Hills) — Happy Hour 3-6pm: $8 10" 1-topping pizza + half-price featured appetizers <span class="badge method">DINE-IN</span></li>
+      <li><strong>THU:</strong> Red Lobster (West Dundee) — Salmon New Orleans $23.99 <span class="badge method">DINE-IN</span></li>
+
+      <li><strong>FRI:</strong> Tommy's Red Hots (Crystal Lake) — jumbo shrimp dinner, fries &amp; drink $14.49 + meatball sub $13.46 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>FRI:</strong> Iron Horse (Algonquin) — $19.99 all-you-can-eat fish fry <span class="badge method">DINE-IN</span></li>
+      <li><strong>FRI:</strong> The Chick &amp; The Pig (Algonquin) — $10 chopped brisket sandwich meal <span class="badge method">TAKEOUT</span></li>
+      <li><strong>FRI:</strong> Cottage (Crystal Lake) — fish fry: Fish &amp; Chips Cod $18, Broiled Cod $19, Perch Dinner $18, Haddock $21 <span class="badge method">DINE-IN</span></li>
+      <li><strong>FRI:</strong> Wendy's (Crystal Lake/Algonquin) — FREE any-size fries w/ $5+ purchase <span class="badge method">TAKEOUT</span></li>
+      <li><strong>FRI:</strong> Port Edward (Algonquin) — Fried Walleye $27 <span class="badge method">DINE-IN</span></li>
+      <li><strong>FRI:</strong> The Cary Tracks (Cary) — AYCE fish fry all day (price not listed) <span class="badge method">DINE-IN</span></li>
+      <li><strong>FRI:</strong> Bold American Fare (Algonquin) — Early Bird: 20% off meal before 5:30pm <span class="badge method">DINE-IN</span></li>
+      <li><strong>FRI:</strong> Sticky Fingers (Carpentersville) — Fish Fry Friday: catfish, fries &amp; drink $10 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>FRI:</strong> Port Edward (Algonquin) — Happy Hour 4-6pm: 1/2 off select appetizers <span class="badge method">DINE-IN</span></li>
+      <li><strong>FRI:</strong> Moretti's (Lake in the Hills) — Happy Hour 3-6pm: $8 10" 1-topping pizza + half-price featured appetizers <span class="badge method">DINE-IN</span></li>
+      <li><strong>FRI:</strong> Red Lobster (West Dundee) — Fish &amp; Chips $15.99 <span class="badge method">DINE-IN</span></li>
+
+      <li><strong>SAT:</strong> Tommy's Red Hots (Crystal Lake) — full-slab BBQ baby back ribs w/ fries &amp; garlic bread $20.70 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SAT:</strong> The Chick &amp; The Pig (Algonquin) — $8 6pc jumbo wings meal <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SAT:</strong> Port Edward (Algonquin) — Prime Rib $35 / Lobster Tail $38 <span class="badge method">DINE-IN</span></li>
+      <li><strong>SAT:</strong> The Cary Tracks (Cary) — broasted chicken all day, 4pc w/ fries &amp; coleslaw (price not listed) <span class="badge method">DINE-IN</span></li>
+      <li><strong>SAT:</strong> Sticky Fingers (Carpentersville) — Wing Bomb Saturday: 50¢ bone-in party wings, 11am-2am <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SAT:</strong> Casey's (Crystal Lake/Algonquin) — 40% off all pizzas, code <code>TOUCHDOWN</code>, app only, Saturdays thru Jan 2, 2027 <span class="badge method">TAKEOUT</span></li>
+
+      <li><strong>SUN:</strong> Tommy's Red Hots (Crystal Lake) — gyros platter w/ fries &amp; drink $13.19 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SUN:</strong> Iron Horse (Algonquin) — $7 build-your-own burger <span class="badge method">DINE-IN</span></li>
+      <li><strong>SUN:</strong> The Chick &amp; The Pig (Algonquin) — $18 half slab ribs meal <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SUN:</strong> Wingstop (Crystal Lake) — 30 wings $30 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SUN:</strong> Bulldog Ale House (Algonquin) — 20% off all online orders (Sun-Thu) <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SUN:</strong> Bold American Fare (Algonquin) — AYCE crab legs &amp; peel-and-eat shrimp <span class="badge method">DINE-IN</span></li>
+      <li><strong>SUN:</strong> Tropical Smoothie Cafe (Crystal Lake) — $2 smoothie w/ food or Tropic Bowl purchase, code <code>SCORE</code> <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SUN:</strong> MOD Pizza (Algonquin) — FREE kids meal w/ purchase of a MOD-size pizza or salad, code <code>KEF2026</code>, thru Dec 27, 2026 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SUN:</strong> da Baffone Cucina Italiana (Crystal Lake) — Nonna's Family Style 7-Course Dinner $40/person (min 2), from 4pm <span class="badge method">DINE-IN</span></li>
+      <li><strong>SUN:</strong> Rosati's Pizza (Algonquin) — Sunday Gameday Bundle $35: 16" 2-topping thin crust pizza + 6 bone-in wings or 10 boneless wings, code <code>FBMVP35</code> <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SUN:</strong> Sticky Fingers (Carpentersville) — Lobster Tail Sunday: $15.99 small / $20.99 large, 2-9pm <span class="badge method">TAKEOUT</span></li>
+      <li><strong>SUN:</strong> Fire Bar &amp; Grill (Crystal Lake) — half-off large thin-crust pizzas after 6pm <span class="badge method">DINE-IN</span></li>
+      <li><strong>SUN:</strong> Moretti's (Lake in the Hills) — Football Sunday: 99¢ wings + $10 cheeseburger w/ fries + $19.99 4-item appetizer platter, dine-in, thru Feb 14 <span class="badge method">DINE-IN</span></li>
+
+      <li><strong>ANY:</strong> Rosati's Pizza (Cary) — 10% off any order, code <code>10OFF</code>; $3 off any 18", code <code>3OFF</code>; $2 off any 16", code <code>2OFF</code>; $1 off any 14", code <code>1OFF</code> <span class="badge method">TAKEOUT</span></li>
+      <li><strong>ANY:</strong> McDonald's (Crystal Lake/Algonquin) — FREE medium fries with $1+ app order, 1x per week, thru Dec 31, 2026 <span class="badge method">TAKEOUT</span></li>
+      <li><strong>ANY:</strong> Minnie Bird (Crystal Lake) — FREE soft-serve ice cream with any combo, wrap, slider, or sandwich <span class="badge method">TAKEOUT</span></li>
+      <li><strong>ANY:</strong> IHOP (Crystal Lake) — 20% off first online order, code <code>IHOP20</code>, exp 12/31/26 <span class="badge method">TAKEOUT</span></li>
+    </ul>
   </div>
-</div>
+</section>
 
     <section class="category limited-collabs" id="limited-collabs" aria-labelledby="limited-collabs-title">
       <div class="category-head">
@@ -3332,7 +3396,7 @@
     </section>
   </main>
   <div class="lightbox" id="bud-lunch-lightbox" role="dialog" aria-modal="true" aria-label="Bud's Lunch cartoon, full size" hidden>
-    <img src="assets/img_2067175b3f53cf75.webp" alt="Dec 9 — Operation: Bug Picked a Side" draggable="false">
+    <img src="assets/img_fb951ac480bb3961.webp" alt="Dec 10 — Operation: Win Back the Bug" draggable="false">
     <p class="lightbox-hint">Pinch or double-tap to zoom &middot; drag to pan</p>
     <button type="button" class="lightbox-close" aria-label="Close full-size view"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </div>
@@ -12776,7 +12840,7 @@
         dupe:'$249.99',priceLabel:'Deal',retail:'$399.99',comparisonLabel:'Reg',
         promo:'38% OFF · BEST BUY CYBER WEEK ENDS DEC 6 · SKU 6625986',
         note:'NEW · Sold by Best Buy. The Stanmore III home speaker in Brown at $249.99 (reg $399.99) for Cyber Week, ending Dec 6 — amp-style brass volume, bass and treble controls, Bluetooth plus 3.5mm and RCA inputs. Single-unit price.',
-        imgLocal:'assets/img_0fcfea7e32f1aa19.webp',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Marshall Stanmore III Bluetooth home speaker in brown with woven grille, gold Marshall script logo and brass top controls',
+        imgLocal:'assets/hunt-20261201-marshall-stanmore-iii.webp',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Marshall Stanmore III Bluetooth home speaker in brown with woven grille, gold Marshall script logo and brass top controls',
         url:'https://www.bestbuy.com/product/marshall-stanmore-iii-bluetooth-home-speaker-with-bass-treble-volume-controls-and-3-5-mm-auxiliary-rca-inputs-brown/CFCR4HKKW5/sku/6625986',urlLabel:'Shop on Best Buy ↗',
         new:true,forceNewBadge:true,stagedDate:'2026-12-01',verified:'Dec 1, 2026',dealBadge:'38% OFF',availabilityBadge:'NEW · CYBER WEEK'
       });
@@ -12821,7 +12885,7 @@
       skippedFailedGate:['Authentic Designer Deals: Fear of God ESSENTIALS Gray 90s Polo Sweatshirt — SSENSE PDP does not confirm $57 (current SSENSE sale roundup shows the Gray Signature 90s Polo at $67); skipped per the brief’s verify-or-skip rule, so no Designer turnover retirement either','Home Audio: Marshall Acton III $169.99 at Amazon — DealNews Cyber Monday window ended Dec 1 03:00 ET and its deal page showed ‘Expires in 7 hr’ on a 10-hour-old crawl; price not confirmable live at staging, skipped rather than staging a dead price','UFC (optional update): Ulti-Man ‘Who Will It Be’ hoodie — the Sep 27 $21.99 card is not in the rendered catalog, so there is no live card to update to $20.89; skipped per the brief’s condition'],
       retired:['Watches (issue-fix sweep, Dec 1): hunt-20261116-apple-watch-s12-costco · Apple Watch Series 12 GPS 42mm Light Gold S/M · $329.99 Costco sale thru Nov 30, 2026 has passed; Costco now $299.99 but Out of Stock for delivery (Slickdeals/MightDrop agree) — card removed, not re-priced; photo deleted; re-add on restock at the $299.99 signal','Sneaker Deals (turnover): hunt-20261112-nike-af1-vibram · Nike Air Force 1 ’07 LX Vibram $79.97 — stalest live Sneaker Deals card in the rendered catalog (staged Nov 12, 2026, 19 days old); photo deleted','Chicago Bears (turnover): standout-2026-09-27-bears-two-pack-polo · Fanatics Throwback Two-Pack Polo $30.99 — stalest live Bears card (staged Sep 27, 2026); photo deleted','UFC (turnover): am-hunt-20260930-ufc-womens-fightweek-hoodie · UFC Fusion by Venum Women’s Fight Week Hoodie $22.99 — stalest live UFC card (staged Sep 30, 2026); photo deleted','Home Audio (turnover): hunt-20261113-bose-soundlink-flex-2 · Bose SoundLink Flex (2nd Gen) $99.00 — stalest live Home Audio card (staged Nov 13, 2026, 18 days old); photo deleted'],
       turnoverSkipped:['Fitness/Recovery: only card is TriggerPoint Grid (Nov 27, 4 days old) — guards skip the retirement','Headphones: no new card staged (HD 600 already live), so no retirement','Authentic Designer Deals: no new card staged (FOG polo failed verification), so no retirement'],
-      imagesAdded:['assets/img_6f265a98934e37fd.webp','assets/hunt-20261201-aj1-low-og-pine-green.webp','assets/img_2ff6b339a47082db.jpg','assets/hunt-20261201-bears-pro-player-track-jacket.jpg','assets/img_390da90951ddf4a8.jpg','assets/img_0fcfea7e32f1aa19.webp','assets/img_496293a83b25bf81.jpg'],
+      imagesAdded:['assets/img_6f265a98934e37fd.webp','assets/hunt-20261201-aj1-low-og-pine-green.webp','assets/img_2ff6b339a47082db.jpg','assets/hunt-20261201-bears-pro-player-track-jacket.jpg','assets/img_390da90951ddf4a8.jpg','assets/hunt-20261201-marshall-stanmore-iii.webp','assets/img_496293a83b25bf81.jpg'],
       imagesDeleted:['assets/hunt-20261112-nike-af1-vibram.jpg','assets/standout-2026-09-27-bears-two-pack-polo.jpg','assets/morning-2026-09-30-ufc-fightweek-hoodie.jpg','assets/hunt-20261113-bose-soundlink-flex-2.jpg','assets/hunt-20261116-apple-watch-s12.jpg'],
       fileCount:'assets 282 -> 289 staged photos (7 added) -> 285 after the 4 turnover photo deletions -> 284 after the Dec 1 issue-fix sweep deleted the Apple Watch S12 photo; under the 300 cap'
     };
@@ -13270,7 +13334,7 @@
       imagesAdded:['assets/img_2c94838ae0c8f66f.jpg','assets/img_36d18c412b631135.jpg','assets/img_fc9b0fb40f67c4e5.webp','assets/img_d6dafadba82cc8b8.webp','assets/img_cd760b43391f1165.jpg','assets/img_f4cfcee6926fb59f.webp','assets/img_44708d095f369afb.webp'],
       imagesDeleted:['assets/hunt-20261106-citizen-aw1760-14x.jpg','assets/hunt-20261008-aspinall-badger.jpg','assets/hunt-20261115-jbl-tour-pro-3.webp','assets/hunt-20261110-entire-studios-heavy-hoodie.webp','assets/hunt-20261111-sam-edelman-bailee.jpg'],
       fileCount:'assets 286 -> 288 (7 photos added, 5 retired-card photos deleted; net +2, under the 300 cap)',
-      budLunch:'Dec 6 swap: assets/img_2067175b3f53cf75.webp replaced in place with Bears Game Day: The Jaguars Fetch Lunch (3-panel comic strip; sha256 132ef8ac14ca7ebb1f7884a206b2270c6d27b9bb331bc2842cca58537e456b1a — matches the supplied source file); meta line, caption and both alt texts (spot + lightbox, same src) updated to Dec 6 — Bears Game Day: The Jaguars Fetch Lunch'
+      budLunch:'Dec 6 swap: assets/img_fb951ac480bb3961.webp replaced in place with Bears Game Day: The Jaguars Fetch Lunch (3-panel comic strip; sha256 132ef8ac14ca7ebb1f7884a206b2270c6d27b9bb331bc2842cca58537e456b1a — matches the supplied source file); meta line, caption and both alt texts (spot + lightbox, same src) updated to Dec 6 — Bears Game Day: The Jaguars Fetch Lunch'
     };
 
     // === Morning hunt staging — Fri Dec 4, 2026 (staged only, not published — the 9:45am auto-publish owns release) ===
@@ -14236,7 +14300,7 @@
         dupe:'$118.00 with code FLASH',priceLabel:'Deal',retail:'$295.00',comparisonLabel:'Reg',
         promo:'60% OFF W/ CODE FLASH · EXPIRES DEC 9, 11:59 PM EST · FANATICS',
         note:'NEW · Sold by Fanatics. Why-buy TREND: star-QB player vest from the Off Season x NFL line at 60% off — $118.00 with code FLASH (reg $295.00), verified Dec 9, 2026. Code FLASH expires Dec 9, 11:59 PM EST. Sizes in stock: XS Men/S Women, S Men/M Women, M Men/L Women (other sizes sold out). Arrives by Mon Dec 14. Single-unit price.',
-        imgLocal:'assets/img_d8d440d56fab4b31.jpg',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Navy Caleb Williams Chicago Bears Off Season puffer vest, front with BEARS and number 18 and back with WILLIAMS 18',
+        imgLocal:'assets/hunt-20261209-bears-caleb-puffer-vest.jpg',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Navy Caleb Williams Chicago Bears Off Season puffer vest, front with BEARS and number 18 and back with WILLIAMS 18',
         url:'https://www.fanatics.com/nfl/chicago-bears/caleb-williams-chicago-bears-off-season-x-nfl-unisex-player-puffer-vest-navy/o-4638+t-03931314+p-353314622766+z-8-3092723988',urlLabel:'Shop on Fanatics ↗',
         new:true,forceNewBadge:true,stagedDate:'2026-12-09',verified:'Dec 9, 2026',dealBadge:'60% OFF',availabilityBadge:'NEW · CODE FLASH EXP DEC 9'
       });
@@ -14277,8 +14341,8 @@
       retired:['Chicago Bears (7b turnover): backfill-20261022-bears-champion-fullzip · Champion Powerblend Fleece Full-Zip Hoodie $59.99 (verified Oct 22, 2026, stalest live Bears card; the brief’s Caleb Williams Nike Game Jersey was already absent) — photo deleted, vest backfills'],
       removedAlreadyAbsent:['Sneaker Deals: AJ1 Retro Low OG Banned IW6276-001 $89.98 DTLR — already retired in an earlier pass (resale median below card price), photo already deleted; safeguard retire kept','EDC & Gear: Leatherman Charge+ TTI $99.98 — already retired in an earlier pass (leatherman.com $199.95, out of stock, discontinued), photo already deleted; safeguard retire kept'],
       verifyTawny:'Nike Dunk Low Tawny IM4415-200 left unchanged — no $91.97 shelf found for the exact colorway; recent Tawny listings still show $65.97 shelf (GIFTS note already on card)',
-      budLunch:'Dec 9 swap: assets/img_2067175b3f53cf75.webp replaced in place with Operation: Bug Picked a Side (3-panel strip; sha256 dd512ebc24a2df43009f7d60fa948e848d96a74a4c12886398c3da5604a70f98 — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated',
-      imagesAdded:['assets/img_d8d440d56fab4b31.jpg','assets/img_0c7a565c02d947a0.webp'],
+      budLunch:'Dec 9 swap: assets/img_fb951ac480bb3961.webp replaced in place (3-panel strip; sha256 dd512ebc24a2df43009f7d60fa948e848d96a74a4c12886398c3da5604a70f98 — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated',
+      imagesAdded:['assets/hunt-20261209-bears-caleb-puffer-vest.jpg','assets/img_0c7a565c02d947a0.webp'],
       imagesDeleted:['assets/backfill-20261022-bears-hoodie.jpg'],
       fileCount:'assets 289 -> 290 (2 photos added, 1 retirement photo deleted; Banned/TTi/jersey photos were already absent; Bud’s Lunch replaced in place; under the 300 cap)'
     };
@@ -14316,6 +14380,65 @@
       updated:['Apple Watch Ultra 2 (fresh-20261109-apple-watch-ultra-2) fields updated in place: $549.99 at Woot (was $799), SAVE $249, NEW · IN STOCK, verified Dec 9, 2026 — card rotated out of Fresh Finds Nov 29, not resurrected'],
       soldOutRemoved:['Nespresso Vertuo double-espresso 60-count Woot card — already retired Nov 1; definition and re-pricing patch removed so it cannot re-render; Coffee section otherwise untouched'],
       fileCount:'assets 290 -> 287 (3 retirement photos deleted; under the 290 trigger)'
+    };
+
+    // === Dec 10, 2026 morning hunt staging (staged only, not published —
+    // the 9:45am auto-publish owns release; no food edits) ===
+    // NEW CARD — Novelty Tech (the sheet has no Gaming section): EA SPORTS
+    // FC 27 PS5 at Best Buy, $29.99 (was $69.99, 57% off), today only
+    // Dec 10, ends tonight. PDP verified live Dec 10, 2026.
+    if(!DATA.categories.some(cat=>cat.items.some(item=>item.id==='hunt-20261210-ea-sports-fc-27-ps5'))){
+      addStagedCard('Novelty Tech',{
+        id:'hunt-20261210-ea-sports-fc-27-ps5',name:'EA SPORTS FC 27 — PlayStation 5',
+        dupe:'$29.99',priceLabel:'Deal',retail:'$69.99',comparisonLabel:'Was',
+        promo:'57% OFF · TODAY ONLY DEC 10 · BEST BUY DAILY GAMING DEAL · ENDS TONIGHT',
+        note:'NEW · Sold by Best Buy. Today-only Dec 10 daily gaming deal, ends tonight: PS5 at $29.99 (was $69.99, 57% off), verified live Dec 10, 2026. Same $29.99 on Xbox Series X and Switch 2; $27.99 on Switch. Single-unit price.',
+        imgLocal:'assets/img_2ef77796419c93eb.webp',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'EA SPORTS FC 27 PlayStation 5 game case cover art',
+        url:'https://www.bestbuy.com/product/ea-sports-fc-27-playstation-5/J7CYFSSHCC/sku/6686541',urlLabel:'Shop on Best Buy ↗',
+        new:true,forceNewBadge:true,stagedDate:'2026-12-10',verified:'Dec 10, 2026',dealBadge:'57% OFF',availabilityBadge:'NEW · TODAY ONLY DEC 10'
+      });
+    }
+    // REFRESH IN PLACE — Sneaker Deals: LeBron XXIII 'Hurt Feelings Write
+    // History' (IB9557-002) was already live from Dec 3, so no duplicate
+    // card; price/sizes re-verified and rationale refreshed Dec 10.
+    updateEveryCard(item=>item.id==='hunt-20261203-lebron-xxiii-hurt-feelings',{
+      dupe:'$89.98',priceLabel:'Deal',retail:'$235',comparisonLabel:'Was',verified:'Dec 10, 2026',dealBadge:'62% OFF',availabilityBadge:'SIZES 8–10.5 IN STOCK',
+      promo:'62% OFF · DTLR · SIZES 8–10.5 IN STOCK',
+      note:'Sold by DTLR. Full-length ZoomX flagship LeBron at under $90 — $89.98 (reg $235, 62% off), sizes 8–10.5 in stock, verified Dec 10, 2026. Beats Nike.com’s best stack ($134.23 with code GIFTS) by about $44; black is the more wearable rung. Single-unit price.'
+    });
+    // UPDATE IN PLACE — UFC: Charles Oliveira Outline Hoodie. Code
+    // UPPERCUT is dead; live code STRIKE (30% off, verified on the
+    // ufcstore.com homepage banner Dec 10) prices reg $79.99 at $55.99.
+    updateEveryCard(item=>item.id==='hunt-20261207-ufc-oliveira-outline-hoodie',{
+      dupe:'$55.99 with code STRIKE',retail:'$79.99',comparisonLabel:'Reg',verified:'Dec 10, 2026',dealBadge:'30% OFF',availabilityBadge:'CODE STRIKE [UNVERIFIED]',
+      promo:'30% OFF W/ CODE STRIKE · REG $79.99 · UFC STORE',
+      note:'Sold by the UFC Store. $55.99 with code STRIKE (30% off, verified live on the ufcstore.com homepage banner Dec 10, 2026; reg $79.99) [UNVERIFIED — not cart-tested on this hoodie]. Code UPPERCUT is dead. Single-unit price.'
+    });
+    // VERIFIED NO CHANGE — Novelty Tech: Google Nest Wifi Pro 6E already
+    // reads $89.99 (updated Dec 7), so it is left untouched.
+    // REMOVALS — deals dead: Marshall Stanmore III (live $399.99, the
+    // $249.99 deal is gone) and the Caleb Williams puffer vest (code FLASH
+    // expired Dec 9; live code DANCER prices it at $206.50, below the bar).
+    // Their photos are deleted with this pass.
+    ['hunt-20261201-marshall-stanmore-iii','hunt-20261209-bears-caleb-puffer-vest'].forEach(retireCardById);
+    // FRESHNESS TURNOVER — Novelty Tech received the only genuinely new
+    // card, but its stalest live cards are the Nest Wifi Pro (Dec 4, 6 days)
+    // and Razor MX650 (Dec 6, 4 days): none is 14+ days old, so no Novelty
+    // Tech retirement is owed. Sneaker Deals was a refresh only, so no
+    // Sneakers retirement is owed either.
+    DATA.categories=DATA.categories.filter(cat=>cat.items.length>0);
+    window.__dec10MorningHunt={
+      staged:'Dec 10, 2026 — morning hunt (staged only, not published — the 9:45am auto-publish owns release; no food edits)',
+      added:['Novelty Tech (no Gaming section on the sheet): hunt-20261210-ea-sports-fc-27-ps5 · EA SPORTS FC 27 PlayStation 5 · $29.99 at Best Buy (was $69.99, 57% off; today only Dec 10, ends tonight; same $29.99 on Xbox Series X and Switch 2, $27.99 on Switch) · NEW — exact Best Buy PS5 product photo'],
+      refreshedInPlace:['Sneaker Deals: hunt-20261203-lebron-xxiii-hurt-feelings · Nike LeBron XXIII Hurt Feelings Write History Black IB9557-002 was already live from Dec 3 — refreshed in place at $89.98 at DTLR (reg $235, 62% off; sizes 8–10.5), Dec 10 rationale (full-length ZoomX flagship under $90, beats Nike.com $134.23 with GIFTS by ~$44); no duplicate created'],
+      updatedInPlace:['UFC: hunt-20261207-ufc-oliveira-outline-hoodie · Charles Oliveira Outline Hoodie updated to $55.99 with code STRIKE (30% off reg $79.99; STRIKE verified on ufcstore.com banner Dec 10, not cart-tested [UNVERIFIED]); UPPERCUT dead'],
+      verifiedNoChange:['Novelty Tech: hunt-20261204-nest-wifi-pro-6e · Google Nest Wifi Pro 6E already reads $89.99 — left unchanged'],
+      retired:['Home Audio (deal dead): hunt-20261201-marshall-stanmore-iii · Marshall Stanmore III $249.99 at Best Buy — live price now $399.99; card and photo deleted','Chicago Bears (deal dead): hunt-20261209-bears-caleb-puffer-vest · Caleb Williams Off Season x NFL Puffer Vest $118 with code FLASH at Fanatics — FLASH expired Dec 9, live code DANCER prices it at $206.50; card and photo deleted'],
+      turnoverSkipped:['Novelty Tech: no retirement — stalest live cards are Nest Wifi Pro 6E (Dec 4, 6 days) and Razor MX650 (Dec 6, 4 days), both under the 14-day guard','Sneaker Deals: no retirement — Hurt Feelings was a refresh of a live card, not a new staging'],
+      notStaged:['Per brief DO NOT STAGE list — nothing from it was carded (LeBron XXIII For The Record, Pegasus Premium Red, Baracuta G9, Jasion EB5, Gibson Les Paul, Under Armour Valsetz, Hanayama Zelda Triforce, Jomashop Tissot Chemin / Citizen AW1837-11H). Ladies’ sections: no swap this run.'],
+      imagesAdded:['assets/img_2ef77796419c93eb.webp'],
+      imagesDeleted:['assets/hunt-20261201-marshall-stanmore-iii.webp','assets/hunt-20261209-bears-caleb-puffer-vest.jpg'],
+      fileCount:'assets 287 -> 286 (1 photo added, 2 retirement photos deleted; net -1, under the 300 cap)'
     };
 
     const freshRotation=document.getElementById('fresh-rotation');
