@@ -1774,6 +1774,7 @@
     #local-food-deals .weekly-grid li:last-child{border-bottom:0}
     #local-food-deals .weekly-grid li strong{color:var(--ink)}
     #local-food-deals .weekly-grid li a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+    #local-food-deals .weekly-grid li a.food-place{font-size:inherit;line-height:inherit}
     #local-food-deals .weekly-grid code{font-family:'IBM Plex Mono',monospace;font-size:9.5px;font-weight:700;color:var(--accent-ink)}
     #local-food-deals .weekly-grid .badge{display:inline-flex;align-items:center;margin-left:4px;padding:1px 4px;border-radius:4px;background:var(--badge-info-soft);color:var(--badge-info);font-family:'IBM Plex Mono',monospace;font-size:7px;font-weight:700;letter-spacing:.04em;line-height:1.2;white-space:nowrap;vertical-align:1px}
     #local-food-deals .weekly-grid .badge.unverified{background:var(--badge-last-soft);color:var(--badge-last)}
@@ -1796,27 +1797,28 @@
     <section class="bud-lunch" aria-labelledby="bud-lunch-title">
       <figure class="bud-lunch-visual">
         <button type="button" class="bud-lunch-zoom" id="bud-lunch-zoom" aria-haspopup="dialog" aria-label="Enlarge the Bud's Lunch comic strip">
-          <img src="assets/img_27fe7daf88914599.webp" alt="Dec 23 — Operation: Two Days — Brain's 3-panel strip feasting on the SOUNDCORE SPACE ONE, JBL TUNE 245NC and NIKE AVA ROVER cards, with a Zoe callout and Pinky tangled in Christmas lights">
+          <img src="assets/img_fc8b19c0ee7cd160.webp" alt="Dec 24 — Operation: Silent Night — Brain's Christmas Eve scheme over the Echo Link, Seiko SRPJ37K1, and Ridge Wallet ahead of tomorrow's Bears vs Packers game">
           <span class="bud-lunch-zoom-hint" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>Tap to zoom</span>
         </button>
       </figure>
       <div class="bud-lunch-copy">
-        <p class="bud-lunch-meta">Dec 23 — Operation: Two Days</p>
+        <p class="bud-lunch-meta">Dec 24 — Operation: Silent Night</p>
         <h2 id="bud-lunch-title">Bud’s Lunch</h2>
-        <p class="bud-lunch-caption">Dec 23 — Operation: Two Days</p>
+        <p class="bud-lunch-caption">Dec 24 — Operation: Silent Night — Brain's Christmas Eve scheme over the Echo Link, Seiko SRPJ37K1, and Ridge Wallet ahead of tomorrow's Bears vs Packers game.</p>
       </div>
     </section>
     <!-- This Weekend banner is PINNED directly below Bud's Lunch — keep it here. The load script also enforces this order on every page load. -->
     <section class="weekend-banner" id="weekend-banner" aria-labelledby="weekend-banner-title" hidden>
       <div class="weekend-banner-head">
         <h2 id="weekend-banner-title">This Weekend</h2>
-        <span class="weekend-range">DEC 18–20 · CHICAGO AREA</span>
+        <span class="weekend-range">DEC 25–27 · CHICAGO AREA</span>
       </div>
       <ul class="weekend-list">
-        <li class="weekend-event" data-event-date="2026-12-19"><span class="weekend-day">SAT</span><span class="weekend-copy"><strong>The Nutcracker (Engage Dance Theatre)</strong> · 12:00 PM (also 5:00 PM) · Raue Center, Crystal Lake</span><span class="weekend-price">$36 adult / $24 student</span></li>
-        <li class="weekend-event" data-event-date="2026-12-19"><span class="weekend-day">SAT</span><span class="weekend-copy"><strong>Pivot Gang x Saba: John Walt Day</strong> · 8:00 PM · Thalia Hall, Chicago</span><span class="weekend-price">from $39.96/ticket</span></li>
-        <li class="weekend-event" data-event-date="2026-12-20"><span class="weekend-day">SUN</span><span class="weekend-copy"><strong>PBR: Unleash the Beast</strong> · 1:45 PM · United Center, Chicago</span><span class="weekend-price">from ~$39/ticket</span></li>
-        <li class="weekend-event" data-event-date="2026-12-20"><span class="weekend-day">SUN</span><span class="weekend-copy"><strong>Jamie Lissow</strong> · 7:00 PM · Zanies Comedy Club, Chicago</span><span class="weekend-price">from $43.75/ticket</span></li>
+        <li class="weekend-event" data-event-date="2026-12-25"><span class="weekend-day">FRI</span><span class="weekend-copy"><strong>Maggie Daley Park Skating Ribbon</strong> · 2:00–4:00 PM · Maggie Daley Park, Chicago</span><span class="weekend-price">$21 online with rentals ($5 own skates)</span></li>
+        <li class="weekend-event" data-event-date="2026-12-26"><span class="weekend-day">SAT</span><span class="weekend-copy"><strong>Harlem Globetrotters: Rivalry Tour</strong> · 2:00 PM · Credit Union 1 Arena at UIC, Chicago</span><span class="weekend-price">from $51.05/ticket all-in</span></li>
+        <li class="weekend-event" data-event-date="2026-12-26"><span class="weekend-day">SAT</span><span class="weekend-copy"><strong>Chicago Bulls vs. Detroit Pistons</strong> · 7:00 PM · United Center, Chicago</span><span class="weekend-price">from $73.50/ticket all-in</span></li>
+        <li class="weekend-event" data-event-date="2026-12-27"><span class="weekend-day">SUN</span><span class="weekend-copy"><strong>Chicago Blackhawks vs. Philadelphia Flyers</strong> · 2:00 PM · United Center, Chicago</span><span class="weekend-price">from $59.40/ticket all-in (standing; seated from $113.75)</span></li>
+        <li class="weekend-event" data-event-date="2026-12-27"><span class="weekend-day">SUN</span><span class="weekend-copy"><strong>ZooLights</strong> · 4:30–9:00 PM · Lincoln Park Zoo, Chicago</span><span class="weekend-price">$7–$12 advance / $20 day-of</span></li>
       </ul>
     </section>
     <script>
@@ -1835,197 +1837,164 @@
     <section class="hot-tickets" id="hot-tickets" aria-labelledby="hot-tickets-title">
       <div class="hot-tickets-head">
         <h2 id="hot-tickets-title">Hot Tickets</h2>
-        <span class="hot-tickets-head-right"><a class="hot-tickets-all" href="tickets.html">See all tickets →</a><span class="hot-tickets-stamp">6 PICKS · CHECKED DEC 23</span></span>
+        <span class="hot-tickets-head-right"><a class="hot-tickets-all" href="tickets.html">See all tickets →</a><span class="hot-tickets-stamp">4 PICKS · CHECKED DEC 23</span></span>
       <ul class="hot-ticket-list">
-        <li class="hot-ticket"><a href="https://realwoodstock.com/event/ed-halls-woodstock-christmas-guitar-night/1403/" target="_blank" rel="noopener noreferrer nofollow"><time class="ticket-date" datetime="2026-12-23T19:30">Wed Dec 23 · 7:30pm · TONIGHT</time><strong class="ticket-name">Ed Hall's Woodstock Christmas Guitar Night</strong><span class="ticket-venue">Woodstock Opera House · Woodstock</span><span class="ticket-price">$40<br>FEES INCLUDED · AS OF DEC 23</span><span class="ticket-note"><span class="ticket-signal combo">LOCAL</span>TONIGHT in Woodstock: $40 including fees as of Dec 23, with Christie Lenee, Gareth Pearson and Muriel Anderson. Marquee upgrade +$15.</span></a></li>
         <li class="hot-ticket"><a href="https://www.etix.com/ticket/p/77310193/american-english-crystal-lake-raue-center-for-the-arts" target="_blank" rel="noopener noreferrer nofollow"><time class="ticket-date" datetime="2026-12-31T19:00">Thu Dec 31 · 7:00pm</time><strong class="ticket-name">American English — Beatles Tribute</strong><span class="ticket-venue">Raue Center · Crystal Lake</span><span class="ticket-price">from $59<br>AS OF DEC 23</span><span class="ticket-note"><span class="ticket-signal combo">LOCAL</span>New Year's Eve at the Raue: tickets from $59 as of Dec 23 (all-in incl. $4 box office fee; $8/order at checkout; members save 30%).</span></a></li>
-        <li class="hot-ticket"><a href="https://seatgeek.com/trans-siberian-orchestra-tickets/rosemont-illinois-allstate-arena-2026-12-23-2-45-pm/concert/18573496" target="_blank" rel="noopener noreferrer nofollow"><time class="ticket-date" datetime="2026-12-23T14:45">Wed Dec 23 · 2:45pm matinee · TODAY</time><strong class="ticket-name">Trans-Siberian Orchestra</strong><span class="ticket-venue">Allstate Arena · Rosemont</span><span class="ticket-price">from $43<br>AS OF DEC 23 · CHECK LISTING</span><span class="ticket-note"><span class="ticket-signal deal">DEAL</span>TODAY matinee from $43 as of the Dec 23 check — check the listing before you go (evening from $60). The cheap seat into the Christmas laser show.</span></a></li>
         <li class="hot-ticket"><a href="https://www.ticketdata.com/events/75566541" target="_blank" rel="noopener noreferrer nofollow"><time class="ticket-date" datetime="2026-12-25T12:00">Fri Dec 25 · 12:00pm</time><strong class="ticket-name">Green Bay Packers at Chicago Bears</strong><span class="ticket-venue">Soldier Field · Chicago</span><span class="ticket-price">~$506–$542<br>AS OF DEC 23</span><span class="ticket-note"><span class="ticket-signal heat">HEAT</span>Christmas Day revenge game, still the priciest home date: get-in about $506–$542 as of Dec 23.</span></a></li>
         <li class="hot-ticket"><a href="https://ticketsdata.com/market-pulse/nfl/chicago-bears" target="_blank" rel="noopener noreferrer nofollow"><time class="ticket-date" datetime="2027-01-03T15:25">Sun Jan 3 · 3:25pm</time><strong class="ticket-name">Detroit Lions at Chicago Bears</strong><span class="ticket-venue">Soldier Field · Chicago</span><span class="ticket-price">~$475–$594<br>AS OF DEC 23</span><span class="ticket-note"><span class="ticket-signal heat">HEAT</span>Regular-season finale with division stakes. Get-in about $475–$594 as of Dec 23 and firming.</span></a></li>
         <li class="hot-ticket"><a href="https://seatgeek.com/cities/chicago/sports" target="_blank" rel="noopener noreferrer nofollow"><time class="ticket-date" datetime="2026-12-26T19:00">Sat Dec 26 · 7:00pm</time><strong class="ticket-name">Detroit Pistons at Chicago Bulls</strong><span class="ticket-venue">United Center · Chicago</span><span class="ticket-price">from $68–$73<br>AS OF DEC 23</span><span class="ticket-note"><span class="ticket-signal deal">DEAL</span>Day-after-Christmas Bulls at the United Center from $68–$73 as of Dec 23 — the affordable Chicago seat this week.</span></a></li>
       </ul>
     </section>
 <section id="local-food-deals" class="dupe-section">
-  <h2>Local Food Deals — Wed, Dec 23rd thru Thu, Dec 24th</h2>
+  <h2>Local Food Deals — Thu, Dec 24th thru Fri, Dec 25th</h2>
+  <p style="margin:0;padding:0 20px 12px;font-size:13px;line-height:1.5;color:var(--muted)">Christmas Eve = early closes almost everywhere. Christmas Day = most places CLOSED — Fri list is only spots reported open; check hours in the app before you go.</p>
   <div class="dont-miss-strip">
     <strong>Don't Miss:</strong>
-    <a href="#deal-dennys-25-dec23">1. LAST DAY TODAY: Denny's 25% off $8+ (max $10), Wed only</a> |
-    <a href="#deal-bk-2sticks-dec23">2. TODAY ONLY: Burger King $2 French Toast Sticks / large hash browns, Wed only</a> |
-    <a href="#deal-whitecastle-20-dec23">3. TODAY ONLY: White Castle Algonquin 20% off mobile order, Wed only</a> |
-    <a href="#deal-jewel-ribroast-dec24">4. STEAK SLOT: Jewel-Osco Choice bone-in rib roast $7.99/lb thru Thu Dec 24, best local steak buy</a>
+    <a href="#deal-jewel-ribroast-dec24">1. LAST DAY THU — Jewel-Osco Choice bone-in rib roast $7.99/lb ends today</a> |
+    <a href="#deal-bk-cookies-dec24">2. TODAY ONLY THU — Burger King 2 cookies for $1, Royal Perks app</a> |
+    <a href="#deal-rosatis-12off-dec24">3. LAST DAY THU — Rosati's 12% off any pizza online/app ends today</a> |
+    <a href="#deal-kfc-bogo-bowl">4. KFC BOGO Famous Bowl / Mac &amp; Cheese Bowl combo, Rewards app thru Jan 3</a> |
+    <a href="#deal-pizzahut-tripletreat">5. Pizza Hut Triple Treat Box from $21.99 thru Dec 27 — order Thu, closed Christmas Day</a>
   </div>
 
-<h3 class="day-header">Wednesday, Dec 23, 2026</h3>
+<h3 class="day-header">Thursday, Dec 24, 2026 — Christmas Eve <span style="font-size:.62em;font-weight:400;letter-spacing:0">(early closes)</span></h3>
   <div class="category-block">
-    <h4>Grocery &amp; Steak</h4>
+    <h4>Groceries &amp; Steak <span style="font-size:.85em;font-weight:400">(best local steak buys; no sub-$6/lb steak found)</span></h4>
     <div class="deal-card" id="deal-jewel-ribroast-dec24">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://www.jewelosco.com" target="_blank" rel="noopener">Jewel-Osco</a> (Algonquin area) — USDA Choice bone-in beef rib roast $7.99/lb, limit 1 with $25 purchase, thru Thu Dec 24 — best local steak buy right now (no sub-$6/lb steak found); slice into ribeyes. <a class="food-place" href="https://www.marianos.com" target="_blank" rel="noopener">Mariano's</a> (Crystal Lake) Black Angus ribeye roast also $7.99/lb thru Dec 25. In-store, no code. <span class="badge method">In-store · Carryout</span>
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.jewelosco.com" target="_blank" rel="noopener">Jewel-Osco</a> (Algonquin / Crystal Lake) — USDA Choice bone-in beef rib roast $7.99/lb, <strong>LAST DAY today Dec 24</strong>. Slice into ribeyes and freeze. In-store. <span class="badge method">In-store · Carryout</span>
     </div>
     <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://www.aldi.us" target="_blank" rel="noopener">Aldi</a> (Algonquin) — Family-pack chicken breast $1.99/lb; USDA Choice bone-in short ribs $7.49/lb; 93% lean ground beef $5.99/lb (4-lb pack). Ad Dec 23–29, closed Dec 25. In-store, no code. <span class="badge method">In-store · Carryout</span>
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.marianos.com" target="_blank" rel="noopener">Mariano's</a> (Crystal Lake) — Black Angus ribeye roast $7.99/lb thru Dec 25, but buy Thu (holiday closure likely Fri). In-store. <span class="badge method">In-store · Carryout</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.aldi.us" target="_blank" rel="noopener">Aldi</a> (Algonquin) — Family-pack chicken breast $1.99/lb; USDA Choice bone-in short ribs $7.49/lb; 93% lean ground beef $5.99/lb. Ad Dec 23–29. Thu hours roughly 9am–4pm; CLOSED Dec 25. <span class="badge method">In-store · Carryout</span>
     </div>
   </div>
   <div class="category-block">
-    <h4>Burgers &amp; Fast Food</h4>
-    <div class="deal-card" id="deal-bk-2sticks-dec23">
-      <span class="badge wed">WED ONLY</span>
-      <a class="food-place" href="https://www.bk.com" target="_blank" rel="noopener">Burger King</a> (Crystal Lake/Algonquin) — $2 5pc French Toast Sticks or large hash browns. Royal Perks app/bk.com, <strong>app only — no code</strong>. <span class="badge method">App/online · Carryout</span>
+    <h4>Wings &amp; Chicken</h4>
+    <div class="deal-card">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.wingsnob.com/" target="_blank" rel="noopener">Wing Snob</a> (Algonquin) — <strong>TODAY ONLY:</strong> free 6 wings with 10-piece purchase, in-restaurant or online, participating locations. <span class="badge unverified">UNVERIFIED — aggregator listing, check participation and Eve hours</span> <span class="badge method">In-restaurant/online · Carryout</span>
     </div>
-    <div class="deal-card" id="deal-whitecastle-20-dec23">
-      <span class="badge wed">WED ONLY</span>
-      <a class="food-place" href="https://www.whitecastle.com" target="_blank" rel="noopener">White Castle</a> (Algonquin) — 20% off mobile order. Craver Nation app, <strong>app only — no code</strong>. <span class="badge method">App · Carryout</span>
+    <div class="deal-card" id="deal-kfc-bogo-bowl">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/" target="_blank" rel="noopener">KFC</a> (Algonquin) — BOGO Famous Bowl or Mac &amp; Cheese Bowl combo, Rewards app/KFC.com, Dec 17–Jan 3, no code. Plus $10 Bucket of the Day Thu: 8 tenders + 4 sauces (check Algonquin participation in app). <span class="badge method">App/online · Carryout</span>
     </div>
     <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> (Crystal Lake/Algonquin) — $9.99 Dave's Double combo (small fries + small drink), limited time. In-store/drive-thru/app, no code. <span class="badge method">Carryout</span>
-    </div>
-    <div class="deal-card">
-      <span class="badge wed">WED LAST DAY</span>
-      <a class="food-place" href="https://www.culvers.com" target="_blank" rel="noopener">Culver's</a> (Crystal Lake/Algonquin) — BOGO medium Concrete Mixers thru Wed Dec 23. Delicious Rewards app, <strong>app only — no code</strong> [UNVERIFIED]. <span class="badge method">App · Carryout</span>
-    </div>
-  </div>
-  <div class="category-block">
-    <h4>Chicken &amp; Wings</h4>
-    <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/" target="_blank" rel="noopener">KFC</a> (Algonquin) — BOGO Famous Bowl or Mac &amp; Cheese Bowl combo, Rewards app/KFC.com, no code. WED: $10 bucket, 10 wings + 2 sauces — check Algonquin participation in app. <span class="badge method">App/online · Carryout</span>
-    </div>
-    <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> (Crystal Lake) — $16.99 Boneless Meal Deal: 20 boneless wings + large fries + 2 dips. Carryout/delivery, app/online/in-store, no code. <span class="badge method">Carryout/delivery</span>
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.popeyes.com" target="_blank" rel="noopener">Popeyes</a> (Crystal Lake) — $20 Family Style Meal Deal, app/online/in-store, no code. <span class="badge method">App/online/in-store · Carryout</span>
     </div>
   </div>
   <div class="category-block">
     <h4>Pizza</h4>
-    <div class="deal-card">
-      <span class="badge wed">WED</span>
-      <a class="food-place" href="https://www.taylorstreetpizzaofalgonquin.com/" target="_blank" rel="noopener">Taylor Street Pizza</a> (Algonquin) — Pasta Night: second pasta $0.99. Also Mon–Thu Big Game: two 18" 1-topping pizzas $39.99, 3–8:45pm carryout. No code. <span class="badge method">Carryout</span>
+    <div class="deal-card" id="deal-rosatis-12off-dec24">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.rosatispizza.com" target="_blank" rel="noopener">Rosati's Pizza</a> (Crystal Lake / Algonquin / Cary) — 12% off any pizza, online/app, discount auto-applies at checkout, <strong>LAST DAY Dec 24</strong>, no code. <span class="badge method">Online/app · Carryout/delivery</span>
+    </div>
+    <div class="deal-card" id="deal-pizzahut-tripletreat">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.pizzahut.com" target="_blank" rel="noopener">Pizza Hut</a> (Crystal Lake) — Triple Treat Box Holiday Edition from $21.99: 2 medium 1-topping pizzas + 5 breadsticks + 10 cinnamon sticks, thru Dec 27, carryout/delivery, no code. Closed Dec 25, reduced Eve hours. <span class="badge method">Carryout/delivery</span>
     </div>
     <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://www.dominos.com" target="_blank" rel="noopener">Domino's</a> (Crystal Lake/Algonquin) — Code <code>1253</code>: buy any large pizza at menu price, get a large free, carryout/delivery [UNVERIFIED]. <span class="badge method">Carryout/delivery · Online/app</span>
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.dominos.com" target="_blank" rel="noopener">Domino's</a> (Crystal Lake / Algonquin) — Buy large menu-price pizza, get large free, code <code>1253</code>, carryout/delivery. <span class="badge unverified">UNVERIFIED — not checkout-tested</span> <span class="badge method">Carryout/delivery · Online/app</span>
     </div>
     <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://littlecaesars.com" target="_blank" rel="noopener">Little Caesars</a> (Crystal Lake) — Code <code>TOUCHDOWN</code> 15% off $15+; code <code>DELIVERY20</code> 20% off delivery $25+. App/online. <span class="badge method">App/online · Carryout/delivery</span>
-    </div>
-  </div>
-  <div class="category-block">
-    <h4>Sandwiches &amp; More</h4>
-    <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://www.subway.com" target="_blank" rel="noopener">Subway</a> (Crystal Lake/Algonquin) — Code <code>FL699</code> $6.99 Footlong; code <code>FLMEAL899</code> $8.99 Footlong meal; code <code>FL1299</code> two Footlongs $12.99. Sub Club app/online. <span class="badge method">App/online · Carryout</span>
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://littlecaesars.com" target="_blank" rel="noopener">Little Caesars</a> (Crystal Lake) — 15% off $15+ code <code>TOUCHDOWN</code>, or 20% off delivery $25+ code <code>DELIVERY20</code>, app/online. <span class="badge method">App/online · Carryout/delivery</span>
     </div>
     <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="https://www.jimmyjohns.com" target="_blank" rel="noopener">Jimmy John's</a> (Crystal Lake/Algonquin) — $5 off $20+ Rewards app/online, <strong>app only — no code</strong> [UNVERIFIED]. <span class="badge method">App/online · Carryout</span>
-    </div>
-    <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="http://www.atbangkokthaisushi.com/" target="_blank" rel="noopener">Bangkok Thai &amp; Sushi</a> (Algonquin) — Weekday lunch specials $14; Thai/sushi lunch combos $13–18, 11:30am–2:30pm. Carryout/dine-in, no code. Christmas Eve hours — check before going. <span class="badge method">Carryout/dine-in</span>
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://dabaffonecucinaitaliana.com" target="_blank" rel="noopener">da Baffone Cucina Italiana</a> (Crystal Lake) — Family takeout Tue–Thu: pasta $45 / chicken $65, serves 4–6. Check Christmas Eve hours. <span class="badge method">Takeout</span>
     </div>
   </div>
   <div class="category-block">
-    <h4>Pub &amp; Daily Specials</h4>
-    <div class="deal-card" id="deal-dennys-25-dec23">
-      <span class="badge wed">WED ONLY · LAST DAY</span>
-      <a class="food-place" href="https://www.dennys.com" target="_blank" rel="noopener">Denny's</a> (Crystal Lake area) — 25% off $8+ purchase, max $10 off. Rewards, dine-in or direct online, no code. <span class="badge method">Dine-in/online</span>
+    <h4>Burgers, Subs &amp; Fast Food</h4>
+    <div class="deal-card" id="deal-bk-cookies-dec24">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.bk.com" target="_blank" rel="noopener">Burger King</a> (Crystal Lake / Algonquin) — <strong>TODAY ONLY Dec 24:</strong> 2 cookies for $1, Royal Perks, BK app or bk.com order-ahead, no code. Winter Whopper-land finale. <span class="badge method">App/online · Carryout</span>
     </div>
     <div class="deal-card">
-      <span class="badge wed">WED</span>
-      <a class="food-place" href="https://www.thedukeabides.com/" target="_blank" rel="noopener">Duke's Alehouse</a> (Crystal Lake) — Beer Can Chicken 4–9pm, half/whole with two sides, price not published. Dine-in, no code. <span class="badge method">Dine-in</span>
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.subway.com" target="_blank" rel="noopener">Subway</a> (Crystal Lake / Algonquin) — $6.99 Footlong code <code>FL699</code>; $8.99 Footlong meal code <code>FLMEAL899</code>; 2 Footlongs $12.99 code <code>FL1299</code>. Sub Club app/online, thru Dec 31. <span class="badge method">App/online · Carryout</span>
     </div>
     <div class="deal-card">
-      <span class="badge wed">WED+THU</span>
-      <a class="food-place" href="http://www.littlekingcrab.com/" target="_blank" rel="noopener">Little King Crab</a> (Crystal Lake) — Groupon $30 food credit $18 with code <code>GIFT</code> thru Dec 27, dine-in, buy on Groupon [UNVERIFIED]. <span class="badge method">Dine-in</span>
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> (Crystal Lake / Algonquin) — $9.99 Dave's Double combo (small fries + drink), in-store/drive-thru/app, no code. <span class="badge method">Carryout</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.mcdonalds.com" target="_blank" rel="noopener">McDonald's</a> (Crystal Lake / Algonquin) — $5 McChicken Meal Deal; free medium fries with $1+ app order 1x/week thru Dec 31, Rewards, no code. Most locations open Eve and Christmas Day, hours vary. <span class="badge method">App/in-store · Carryout</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.tacobell.com" target="_blank" rel="noopener">Taco Bell</a> (Crystal Lake / Algonquin) — $5 Classic Luxe Box, app/in-store, no code. Closed Dec 25. <span class="badge method">App/in-store · Carryout</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.jimmyjohns.com" target="_blank" rel="noopener">Jimmy John's</a> (Crystal Lake / Algonquin) — $5 off $20+ Rewards app/online. <span class="badge unverified">UNVERIFIED — aggregator</span> <span class="badge method">App/online · Carryout</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://www.tropicalsmoothiecafe.com" target="_blank" rel="noopener">Tropical Smoothie Cafe</a> (Crystal Lake) — $5 any 24oz smoothie code <code>CHEER26</code>, app/online Dec 21–27, not in-cafe. <span class="badge method">App/online · Carryout</span>
+    </div>
+  </div>
+  <div class="category-block">
+    <h4>Local &amp; Sit-Down</h4>
+    <div class="deal-card">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="https://boldamericanfare.com/" target="_blank" rel="noopener">Bold American Fare</a> (Algonquin) — Thu $18 NY strip steak and $18 bone-in pork chop, dine-in; early bird 20% off before 5:30pm. Check Christmas Eve hours. <span class="badge method">Dine-in</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge thu">THU</span>
+      <a class="food-place" href="http://www.littlekingcrab.com/" target="_blank" rel="noopener">Little King Crab</a> (Crystal Lake) — Groupon: $30 food credit for $18 with code <code>GIFT</code> thru Dec 27 (enter code manually at checkout; dine-in, redeem later). Buy Thu, use after the holiday. <span class="badge method">Dine-in</span>
     </div>
   </div>
 
-<h3 class="day-header">Thursday, Dec 24, 2026 — Christmas Eve <span style="font-size:.62em;font-weight:400;letter-spacing:0">(early holiday hours vary — check before going)</span></h3>
-  <div class="category-block">
-    <h4>Wings</h4>
-    <div class="deal-card" id="deal-wingsnob-free6-dec24">
-      <span class="badge thu">THU ONLY</span>
-      <a class="food-place" href="https://www.wingsnob.com/" target="_blank" rel="noopener">Wing Snob</a> (Algonquin) — TOMORROW Thu Dec 24 only: free 6 wings with a 10-piece wing purchase, in-restaurant/online at participating locations, no code [UNVERIFIED] — check Christmas Eve hours and Algonquin participation before going. <span class="badge method">In-restaurant/online · Carryout</span>
-    </div>
-  </div>
-  <div class="category-block">
-    <h4>Chicken</h4>
-    <div class="deal-card">
-      <span class="badge thu">THU</span>
-      <a class="food-place" href="https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/" target="_blank" rel="noopener">KFC</a> (Algonquin) — $10 bucket: 10 double crispy hot wings — check Algonquin participation in app, no code. <span class="badge method">App/online · Carryout</span>
-    </div>
-  </div>
+<h3 class="day-header">Friday, Dec 25, 2026 — Christmas Day <span style="font-size:.62em;font-weight:400;letter-spacing:0">(most places CLOSED; these are reported open, check local hours in app first)</span></h3>
   <div class="category-block">
     <h4>Burgers &amp; Fast Food</h4>
     <div class="deal-card">
-      <span class="badge thu">THU ONLY</span>
-      <a class="food-place" href="https://www.bk.com" target="_blank" rel="noopener">Burger King</a> (Crystal Lake/Algonquin) — 2 cookies for $1. Royal Perks app/bk.com, <strong>app only — no code</strong>. <span class="badge method">App/online · Carryout</span>
+      <span class="badge fri">FRI</span>
+      <a class="food-place" href="https://www.mcdonalds.com" target="_blank" rel="noopener">McDonald's</a> (Crystal Lake / Algonquin) — Most locations open Christmas Day. $5 McChicken Meal Deal; free medium fries with $1+ app order, Rewards, no code. <span class="badge method">App/in-store · Carryout</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> (Crystal Lake / Algonquin) — Many locations open. $9.99 Dave's Double combo, no code. (Fri free fries w/$5+ app is in the Weekly Specials grid below.) <span class="badge method">Carryout</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a class="food-place" href="https://www.bk.com" target="_blank" rel="noopener">Burger King</a> (Crystal Lake / Algonquin) — Some locations open Christmas Day; check app for hours before going. <span class="badge method">Carryout</span>
     </div>
   </div>
-  <p style="margin:0;padding:10px 20px 2px;font-size:12px;color:var(--muted)">WED+THU deals above also run Thu Dec 24, subject to Christmas Eve hours.</p>
+  <div class="category-block">
+    <h4>Breakfast &amp; Seafood</h4>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a class="food-place" href="https://www.ihop.com" target="_blank" rel="noopener">IHOP</a> (Crystal Lake) — Many locations open Christmas Day. 20% off first online order code <code>IHOP20</code> thru Dec 31. <span class="badge method">Dine-in/online</span>
+    </div>
+    <div class="deal-card">
+      <span class="badge fri">FRI</span>
+      <a class="food-place" href="https://www.redlobster.com" target="_blank" rel="noopener">Red Lobster</a> (West Dundee) — Open Christmas Day 11am–10pm at most locations. Fri Fish &amp; Chips $15.99, dine-in/carryout. <span class="badge method">Dine-in/carryout</span>
+    </div>
+  </div>
+  <p style="margin:0;padding:10px 20px;font-size:12px;line-height:1.6;color:var(--muted)"><strong style="color:var(--ink)">Closed Dec 25 (don't drive over):</strong> <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a>, <a class="food-place" href="https://www.chick-fil-a.com" target="_blank" rel="noopener">Chick-fil-A</a>, <a class="food-place" href="https://www.tacobell.com" target="_blank" rel="noopener">Taco Bell</a>, <a class="food-place" href="https://www.chipotle.com" target="_blank" rel="noopener">Chipotle</a>, <a class="food-place" href="https://www.panerabread.com" target="_blank" rel="noopener">Panera</a>, <a class="food-place" href="https://www.pizzahut.com" target="_blank" rel="noopener">Pizza Hut</a>, <a class="food-place" href="https://www.aldi.us" target="_blank" rel="noopener">Aldi</a>, and most local independents.</p>
 
   <div class="weekly-specials-section">
     <h3>Weekly Specials</h3>
+    <p style="margin:0;padding:8px 20px 2px;font-size:11px;color:var(--muted)">Holiday hours may change Dec 24–25.</p>
     <ul class="weekly-grid">
-      <li><strong>MON:</strong> Moretti's (Lake in the Hills) — half-price burger w/beverage dine-in + $14.99 16" 1-topping takeout pizza <span class="badge method">DINE-IN/TAKEOUT</span></li>
-      <li><strong>MON:</strong> The Chick &amp; The Pig (Algonquin) — $9 pulled pork sandwich meal takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>MON:</strong> Tommy's Red Hots (Crystal Lake) — 8" Italian beef + double sausage, fries &amp; drink $13.97 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>MON:</strong> Buona (Algonquin) — $7.99 burger &amp; fries Rewards takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>MON:</strong> Outback (Crystal Lake) — free kids Joey meal w/adult entrée, code <code>JOEYFREE</code> [UNVERIFIED] <span class="badge method">DINE-IN/TAKEOUT</span></li>
-      <li><strong>MON:</strong> Texas Roadhouse (Crystal Lake) — kids eat free 4pm–close dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>MON:</strong> <a class="food-place" href="https://www.popeyes.com" target="_blank" rel="noopener">Popeyes</a> (Crystal Lake) — free 6pc wings w/$10+ digital order thru Jan 4 app <span class="badge method">TAKEOUT</span></li>
-      <li><strong>MON:</strong> <a class="food-place" href="https://www.rosatispizza.com" target="_blank" rel="noopener">Rosati's</a> (Algonquin) — $25 Monday Night Football bundle, code <code>FBMNF2026</code> takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>MON:</strong> The Annex (Lake in the Hills) — $10 cheeseburger w/fries dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>MON:</strong> <a class="food-place" href="https://www.taylorstreetpizzaofalgonquin.com/" target="_blank" rel="noopener">Taylor Street Pizza</a> (Algonquin) — Big Game two 18" 1-topping $39.99 3–8:45pm takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>TUE:</strong> Iron Horse (Algonquin) — $2 tacos + $5 chips &amp; guac dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>TUE:</strong> Labemi's (Crystal Lake) — German Night $23–24 dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>TUE:</strong> Moretti's (Lake in the Hills) — half-price pizza dine-in/takeout <span class="badge method">DINE-IN/TAKEOUT</span></li>
-      <li><strong>TUE:</strong> The Chick &amp; The Pig (Algonquin) — $7 fried chicken sandwich meal takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>TUE:</strong> Tommy's Red Hots (Crystal Lake) — footlong Polish, fries &amp; drink $14.49 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>TUE:</strong> <a class="food-place" href="https://www.pizzahut.com" target="_blank" rel="noopener">Pizza Hut</a> (Crystal Lake) — $3 Personal Pan pizzas, limit 4, carryout/delivery <span class="badge method">TAKEOUT</span></li>
-      <li><strong>TUE:</strong> Sonic (Algonquin) — 50% off cheeseburgers after 5pm app <span class="badge method">TAKEOUT</span></li>
-      <li><strong>TUE:</strong> Buffalo Wild Wings (Crystal Lake) — BOGO 50% off traditional wings dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>TUE:</strong> Wings and Rings (Crystal Lake) — 40% off boneless/traditional wings <span class="badge method">DINE-IN/TAKEOUT</span></li>
-      <li><strong>TUE:</strong> <a class="food-place" href="https://www.taylorstreetpizzaofalgonquin.com/" target="_blank" rel="noopener">Taylor Street Pizza</a> (Algonquin) — half-price thin-crust after 3pm takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>TUE:</strong> <a class="food-place" href="https://dabaffonecucinaitaliana.com" target="_blank" rel="noopener">da Baffone</a> (Crystal Lake) — family pasta $45 / chicken $65 serves 4–6 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>WED:</strong> Iron Horse (Algonquin) — $9.99 jumbo wings dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>WED:</strong> Labemi's (Crystal Lake) — German Night $23–24 dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>WED:</strong> Moretti's (Lake in the Hills) — pasta special $14.99 dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>WED:</strong> The Chick &amp; The Pig (Algonquin) — $10 burger meal takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>WED:</strong> Tommy's Red Hots (Crystal Lake) — 8" Italian sausage meal $11.39 + pasta dinner $10.35 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>WED:</strong> Wings and Rings (Crystal Lake) — $8.49 3pc tender basket <span class="badge method">DINE-IN/TAKEOUT</span></li>
-      <li><strong>WED:</strong> <a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> (Crystal Lake/Algonquin) — free 6pc nuggets w/$5+ app <span class="badge method">TAKEOUT</span></li>
-      <li><strong>WED:</strong> <a class="food-place" href="https://dabaffonecucinaitaliana.com" target="_blank" rel="noopener">da Baffone</a> (Crystal Lake) — family pasta $45 / chicken $65 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>THU:</strong> Iron Horse (Algonquin) — $10.99 nachos dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>THU:</strong> Moretti's (Lake in the Hills) — half-price deep dish dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>THU:</strong> The Chick &amp; The Pig (Algonquin) — $7 two char dogs meal takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>THU:</strong> Tommy's Red Hots (Crystal Lake) — 12" sub, fries &amp; drink $14.49 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>THU:</strong> <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> (Crystal Lake) — 30 wings for $30 thru Jan 3 carryout/delivery <span class="badge method">TAKEOUT</span></li>
-      <li><strong>THU:</strong> Wings and Rings (Crystal Lake) — 40% off smoked/cauliflower/Southern fried wings <span class="badge method">DINE-IN/TAKEOUT</span></li>
-      <li><strong>THU:</strong> <a class="food-place" href="https://dabaffonecucinaitaliana.com" target="_blank" rel="noopener">da Baffone</a> (Crystal Lake) — family pasta $45 / chicken $65 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>THU:</strong> <a class="food-place" href="https://www.taylorstreetpizzaofalgonquin.com/" target="_blank" rel="noopener">Taylor Street Pizza</a> (Algonquin) — Big Game $39.99 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>FRI:</strong> Iron Horse (Algonquin) — $19.99 AYCE fish fry dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>FRI:</strong> Moretti's (Lake in the Hills) — happy hour 3–6pm $8 10" pizza + half-price apps dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>FRI:</strong> The Chick &amp; The Pig (Algonquin) — $10 chopped brisket sandwich meal takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>FRI:</strong> Tommy's Red Hots (Crystal Lake) — jumbo shrimp dinner $14.49 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>FRI:</strong> <a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> (Crystal Lake/Algonquin) — free any-size fries w/$5+ app <span class="badge method">TAKEOUT</span></li>
-      <li><strong>FRI:</strong> Wings and Rings (Crystal Lake) — kids eat free dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>SAT:</strong> Tommy's Red Hots (Crystal Lake) — full-slab BBQ baby back ribs $20.70 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>SAT:</strong> The Chick &amp; The Pig (Algonquin) — $8 6pc jumbo wings meal takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>SAT:</strong> <a class="food-place" href="https://www.caseys.com" target="_blank" rel="noopener">Casey's</a> (Crystal Lake) — 40% off any pizza code <code>TOUCHDOWN</code> app thru Jan 2 <span class="badge method">TAKEOUT</span></li>
-      <li><strong>SUN:</strong> Iron Horse (Algonquin) — $7 build-your-own burger dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>SUN:</strong> Moretti's (Lake in the Hills) — 99¢ wings + $10 cheeseburger dine-in <span class="badge method">DINE-IN</span></li>
-      <li><strong>SUN:</strong> The Chick &amp; The Pig (Algonquin) — $18 half-slab ribs meal takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>SUN:</strong> Tommy's Red Hots (Crystal Lake) — gyros platter $13.19 takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>SUN:</strong> <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> (Crystal Lake) — 30 wings for $30 thru Jan 3 <span class="badge method">TAKEOUT</span></li>
-      <li><strong>SUN:</strong> <a class="food-place" href="https://orders.modpizza.com/" target="_blank" rel="noopener">MOD Pizza</a> (Algonquin) — free kids meal w/MOD pizza/salad code <code>KEF2026</code> thru Dec 27 <span class="badge method">TAKEOUT/DINE-IN</span></li>
-      <li><strong>SUN:</strong> <a class="food-place" href="https://www.rosatispizza.com" target="_blank" rel="noopener">Rosati's</a> (Algonquin) — $35 Sunday Gameday bundle code <code>FBMVP35</code> takeout <span class="badge method">TAKEOUT</span></li>
-      <li><strong>ANY DAY:</strong> <a class="food-place" href="https://www.rosatispizza.com" target="_blank" rel="noopener">Rosati's</a> (Cary) — code <code>10OFF</code> 10% off, <code>3OFF</code> $3 off 18", <code>2OFF</code> $2 off 16", <code>1OFF</code> $1 off 14" carryout/delivery <span class="badge method">TAKEOUT</span></li>
-      <li><strong>ANY DAY:</strong> <a class="food-place" href="https://www.mcdonalds.com" target="_blank" rel="noopener">McDonald's</a> (Crystal Lake/Algonquin) — free medium fries w/$1+ app 1x/week + $2 breakfast sandwich 1x/week thru Dec 31 app <span class="badge method">TAKEOUT</span></li>
-      <li><strong>ANY DAY:</strong> Minnie Bird (Crystal Lake) — free soft serve with combos/wraps/sandwiches dine-in <span class="badge method">DINE-IN</span></li>
+      <li><strong>MON:</strong> <a class="food-place" href="https://www.tommysredhots.com/" target="_blank" rel="noopener">Tommy's Red Hots</a> (Crystal Lake) 8" Italian beef + double sausage, fries &amp; drink $13.97 · <a class="food-place" href="http://www.ironhorsebar.com/" target="_blank" rel="noopener">Iron Horse</a> (Algonquin) $5 off pizza · <a class="food-place" href="http://www.labemis.com/" target="_blank" rel="noopener">Labemi's</a> (Crystal Lake) burger baskets $9 · <a class="food-place" href="https://www.morettisrestaurants.com/lake-in-the-hills" target="_blank" rel="noopener">Moretti's</a> (Lake in the Hills) half-price burger dine-in + $14.99 16" 1-topping takeout pizza · <a class="food-place" href="https://www.wingsandrings.com/locations/carlemont-drive-60014" target="_blank" rel="noopener">Wings and Rings</a> (Crystal Lake) kids eat free dine-in · <a class="food-place" href="https://www.thechickandthepig.com/" target="_blank" rel="noopener">The Chick &amp; The Pig</a> (Algonquin) $9 pulled pork meal · <a class="food-place" href="https://www.buonabeef.com" target="_blank" rel="noopener">Buona</a> (Algonquin) $7.99 burger &amp; fries Rewards · <a class="food-place" href="https://www.outback.com" target="_blank" rel="noopener">Outback</a> (Crystal Lake) free kids Joey meal w/adult entrée, code <code>JOEYFREE</code> <span class="badge unverified">UNVERIFIED</span> · <a class="food-place" href="https://www.texasroadhouse.com" target="_blank" rel="noopener">Texas Roadhouse</a> (Crystal Lake) kids eat free 4pm–close · <a class="food-place" href="https://www.popeyes.com" target="_blank" rel="noopener">Popeyes</a> (Crystal Lake) free 6pc wings w/$10+ app thru Jan 4 · <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> (Crystal Lake) 70¢ boneless wings Club members · <a class="food-place" href="https://www.rosatispizza.com" target="_blank" rel="noopener">Rosati's</a> (Algonquin) $25 Monday Night Football bundle code <code>FBMNF2026</code> · <a class="food-place" href="https://www.annexrestaurant.com/" target="_blank" rel="noopener">The Annex</a> (Lake in the Hills) $10 cheeseburgers w/fries · <a class="food-place" href="https://www.taylorstreetpizzaofalgonquin.com/" target="_blank" rel="noopener">Taylor Street Pizza</a> (Algonquin) Big Game two 18" 1-topping $39.99 Mon–Thu 3–8:45pm</li>
+      <li><strong>TUE:</strong> <a class="food-place" href="https://www.tommysredhots.com/" target="_blank" rel="noopener">Tommy's</a> footlong Polish meal $14.49 · <a class="food-place" href="http://www.ironhorsebar.com/" target="_blank" rel="noopener">Iron Horse</a> $2 tacos + $5 chips &amp; guac · <a class="food-place" href="http://www.labemis.com/" target="_blank" rel="noopener">Labemi's</a> German Night $23–24 · <a class="food-place" href="https://www.nickspizzapub.com" target="_blank" rel="noopener">Nick's Pizza &amp; Pub</a> (Crystal Lake) BOGO pizza carryout + $8 burger/chicken sandwich &amp; fries dine-in · <a class="food-place" href="https://www.morettisrestaurants.com/lake-in-the-hills" target="_blank" rel="noopener">Moretti's</a> half-price pizza · <a class="food-place" href="https://www.wingsandrings.com/locations/carlemont-drive-60014" target="_blank" rel="noopener">Wings and Rings</a> 40% off wings · <a class="food-place" href="https://www.thechickandthepig.com/" target="_blank" rel="noopener">Chick &amp; Pig</a> $7 fried chicken sandwich meal · <a class="food-place" href="https://www.pizzahut.com" target="_blank" rel="noopener">Pizza Hut</a> $3 Personal Pan, limit 4 · <a class="food-place" href="https://www.sonicdrivein.com" target="_blank" rel="noopener">Sonic</a> (Algonquin) 50% off cheeseburgers after 5pm app · <a class="food-place" href="https://www.buffalowildwings.com" target="_blank" rel="noopener">Buffalo Wild Wings</a> (Crystal Lake) BOGO 50% off traditional wings · <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> 70¢ boneless · <a class="food-place" href="https://www.taylorstreetpizzaofalgonquin.com/" target="_blank" rel="noopener">Taylor Street</a> half-price thin-crust after 3pm</li>
+      <li><strong>WED:</strong> <a class="food-place" href="https://www.tommysredhots.com/" target="_blank" rel="noopener">Tommy's</a> Italian sausage meal $11.39 + pasta dinner $10.35 · <a class="food-place" href="http://www.ironhorsebar.com/" target="_blank" rel="noopener">Iron Horse</a> $9.99 jumbo wings · <a class="food-place" href="http://www.labemis.com/" target="_blank" rel="noopener">Labemi's</a> German Night $23–24 · <a class="food-place" href="https://www.nickspizzapub.com" target="_blank" rel="noopener">Nick's</a> $8 Italian beef &amp; fries dine-in · <a class="food-place" href="https://www.morettisrestaurants.com/lake-in-the-hills" target="_blank" rel="noopener">Moretti's</a> pasta special $14.99 · <a class="food-place" href="https://www.wingsandrings.com/locations/carlemont-drive-60014" target="_blank" rel="noopener">Wings and Rings</a> $8.49 tender basket · <a class="food-place" href="https://www.thechickandthepig.com/" target="_blank" rel="noopener">Chick &amp; Pig</a> $10 burger meal · <a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> free 6pc nuggets w/$5+ app</li>
+      <li><strong>THU:</strong> <a class="food-place" href="https://www.tommysredhots.com/" target="_blank" rel="noopener">Tommy's</a> 12" submarine meal $14.49 · <a class="food-place" href="http://www.ironhorsebar.com/" target="_blank" rel="noopener">Iron Horse</a> $10.99 nachos · <a class="food-place" href="https://www.nickspizzapub.com" target="_blank" rel="noopener">Nick's</a> any wrap &amp; fries $8 dine-in · <a class="food-place" href="https://www.morettisrestaurants.com/lake-in-the-hills" target="_blank" rel="noopener">Moretti's</a> half-price deep dish dine-in · <a class="food-place" href="https://www.wingsandrings.com/locations/carlemont-drive-60014" target="_blank" rel="noopener">Wings and Rings</a> 40% off smoked/cauliflower/Southern fried wings · <a class="food-place" href="https://www.thechickandthepig.com/" target="_blank" rel="noopener">Chick &amp; Pig</a> $7 two char dogs meal · <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> 30 wings for $30 thru Jan 3 (closes 11pm Dec 24, closed Dec 25) · <a class="food-place" href="https://www.buffalowildwings.com" target="_blank" rel="noopener">Buffalo Wild Wings</a> BOGO free boneless wings takeout/delivery app · <a class="food-place" href="https://www.taylorstreetpizzaofalgonquin.com/" target="_blank" rel="noopener">Taylor Street</a> Pasta Night second pasta $0.99</li>
+      <li><strong>FRI:</strong> <a class="food-place" href="https://www.tommysredhots.com/" target="_blank" rel="noopener">Tommy's</a> jumbo shrimp dinner $14.49 / meatball sub meal $13.46 · <a class="food-place" href="http://www.ironhorsebar.com/" target="_blank" rel="noopener">Iron Horse</a> $19.99 AYCE fish fry · <a class="food-place" href="http://www.labemis.com/" target="_blank" rel="noopener">Labemi's</a> beer-batter fish fry $20, combo $22 · <a class="food-place" href="https://www.thechickandthepig.com/" target="_blank" rel="noopener">Chick &amp; Pig</a> $10 brisket sandwich meal · <a class="food-place" href="https://www.wendys.com" target="_blank" rel="noopener">Wendy's</a> free any-size fries w/$5+ app · <a class="food-place" href="https://www.wingsandrings.com/locations/carlemont-drive-60014" target="_blank" rel="noopener">Wings and Rings</a> kids eat free dine-in · <a class="food-place" href="https://www.morettisrestaurants.com/lake-in-the-hills" target="_blank" rel="noopener">Moretti's</a> Mon–Fri 3–6pm $8 10" pizza + half-price apps</li>
+      <li><strong>SAT:</strong> <a class="food-place" href="https://www.tommysredhots.com/" target="_blank" rel="noopener">Tommy's</a> full-slab ribs $20.70 · <a class="food-place" href="https://www.thechickandthepig.com/" target="_blank" rel="noopener">Chick &amp; Pig</a> $8 6pc jumbo wings meal · <a class="food-place" href="https://www.caseys.com" target="_blank" rel="noopener">Casey's</a> (Crystal Lake) 40% off any pizza code <code>TOUCHDOWN</code> app thru Jan 2 · <a class="food-place" href="https://thecarytracks.com/menu" target="_blank" rel="noopener">The Cary Tracks</a> broasted chicken all day</li>
+      <li><strong>SUN:</strong> <a class="food-place" href="https://www.tommysredhots.com/" target="_blank" rel="noopener">Tommy's</a> gyros platter $13.19 · <a class="food-place" href="http://www.ironhorsebar.com/" target="_blank" rel="noopener">Iron Horse</a> $7 build-your-own burger · <a class="food-place" href="https://www.thechickandthepig.com/" target="_blank" rel="noopener">Chick &amp; Pig</a> $18 half-slab ribs meal · <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> 30 wings for $30 thru Jan 3 · <a class="food-place" href="https://orders.modpizza.com/" target="_blank" rel="noopener">MOD Pizza</a> (Algonquin) free kids meal w/MOD pizza or salad code <code>KEF2026</code> thru Dec 27 · <a class="food-place" href="https://www.morettisrestaurants.com/lake-in-the-hills" target="_blank" rel="noopener">Moretti's</a> 99¢ wings dine-in · <a class="food-place" href="https://www.rosatispizza.com" target="_blank" rel="noopener">Rosati's</a> (Algonquin) $35 Sunday Gameday bundle code <code>FBMVP35</code></li>
+      <li><strong>ANY DAY:</strong> <a class="food-place" href="https://www.rosatispizza.com" target="_blank" rel="noopener">Rosati's</a> (Cary) codes <code>10OFF</code> / <code>3OFF</code> / <code>2OFF</code> / <code>1OFF</code> online · <a class="food-place" href="https://www.mcdonalds.com" target="_blank" rel="noopener">McDonald's</a> free medium fries w/$1+ app 1x/week + $2 breakfast sandwich 1x/week thru Dec 31 · <a class="food-place" href="https://locations.wingstop.com" target="_blank" rel="noopener">Wingstop</a> $16.99 Boneless Meal Deal (20 boneless + large fries + 2 dips)</li>
     </ul>
   </div>
 </section>
@@ -2155,15 +2124,15 @@
         </article>
         <article class="card">
           <div class="media">
-            <div class="badge-row"><span class="card-badge status">UPCOMING · DEC 24, 2026 · 10AM ET · REEBOK.COM ONLY</span></div>
+            <div class="badge-row"><span class="card-badge status">LIVE NOW · DROPPED DEC 24, 2026 · REEBOK.COM</span></div>
             <img loading="lazy" decoding="async" src="assets/img_5ab55a17e4f74b18.jpg" alt="Reebok x G-Unit G6 Holiday Edition 100308936 in white leather with grey suede toe, red stripes, red G Unit heel script and red outsole, side profile">
             <span class="media-label">DEC 24, 2026</span>
           </div>
           <div class="card-body">
             <h3 class="name">Reebok × G-Unit G6 ‘Holiday Edition’ — 100308936</h3>
-            <div class="prices"><span class="dupe">Retail: $130</span><span class="retail">Reebok.com exclusive</span></div>
-            <p class="note">White / Grey / Red. 50 Cent's G6 closes its comeback year on Christmas Eve: premium white leather and suede, both side stripes flipped red, red outsole. Drops Dec 24, 2026 at 10am ET, Reebok.com only, unisex sizes 3.5–14. NEW.</p>
-            <div class="card-foot"><a class="listing" href="https://www.nicekicks.com/shoes/g-unit-reebok-g6-holiday-edition-100308936/" target="_blank" rel="noopener noreferrer nofollow">View release details ↗</a><span class="verified">Drops Dec 24, 10am ET</span></div>
+            <div class="prices"><span class="dupe">Retail: $130</span><span class="retail">Reebok.com</span></div>
+            <p class="note">White / Grey / Red. 50 Cent's G6 closes its comeback year on Christmas Eve: premium white leather and suede, both side stripes flipped red, red outsole. LIVE Dec 24, 2026 on Reebok.com at $130, full unisex sizes 3.5–14 in stock at staging. NEW.</p>
+            <div class="card-foot"><a class="listing" href="https://www.reebok.com/products/reebok-reebok-x-g-unit-g6-shoes-white-red-189186" target="_blank" rel="noopener noreferrer nofollow">Shop on Reebok ↗</a><span class="verified">Live Dec 24, 2026 · $130 · sizes 3.5–14</span></div>
           </div>
         </article>
         
@@ -2997,7 +2966,7 @@
     </section>
   </main>
   <div class="lightbox" id="bud-lunch-lightbox" role="dialog" aria-modal="true" aria-label="Bud's Lunch cartoon, full size" hidden>
-    <img src="assets/img_27fe7daf88914599.webp" alt="Dec 23 — Operation: Two Days — Brain's 3-panel strip feasting on the SOUNDCORE SPACE ONE, JBL TUNE 245NC and NIKE AVA ROVER cards, with a Zoe callout and Pinky tangled in Christmas lights" draggable="false">
+    <img src="assets/img_fc8b19c0ee7cd160.webp" alt="Dec 24 — Operation: Silent Night — Brain's Christmas Eve scheme over the Echo Link, Seiko SRPJ37K1, and Ridge Wallet ahead of tomorrow's Bears vs Packers game" draggable="false">
     <p class="lightbox-hint">Pinch or double-tap to zoom &middot; drag to pan</p>
     <button type="button" class="lightbox-close" aria-label="Close full-size view"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </div>
@@ -12494,7 +12463,7 @@
         dupe:'$169.99',priceLabel:'Deal',retail:'$299.99',comparisonLabel:'Comp. Value',
         promo:'43% OFF · BEST BUY CYBER WEEK ENDS DEC 6 · SKU 6623808',
         note:'NEW · Sold by Best Buy. The compact Marshall home speaker in Brown at $169.99 (comp. value $299.99) for Cyber Week, ending Dec 6 — amp-style brass volume, bass and treble controls, Bluetooth 5.2 plus a 3.5mm input. Model 1006078. Verified live Dec 2, 2026 on the Best Buy product page. Single-unit price.',
-        imgLocal:'assets/img_f593c219bb207d1a.webp',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Marshall Acton III Bluetooth home speaker in brown with woven grille, gold Marshall script logo and brass top controls',
+        imgLocal:'assets/hunt-20261202-marshall-acton-iii.webp',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Marshall Acton III Bluetooth home speaker in brown with woven grille, gold Marshall script logo and brass top controls',
         url:'https://www.bestbuy.com/product/marshall-acton-iii-bluetooth-home-speaker-with-bass-treble-volume-controls-and-3-5-mm-auxiliary-input-brown/CFCR4HKK9K/sku/6623808',urlLabel:'Shop on Best Buy ↗',
         new:true,forceNewBadge:true,stagedDate:'2026-12-02',verified:'Dec 2, 2026',dealBadge:'43% OFF',availabilityBadge:'NEW · CYBER WEEK'
       });
@@ -12633,7 +12602,7 @@
       removed:['Home Audio (correction A): hunt-20261121-energy-esw-c10 · Energy ESW-C10 10″ Powered Subwoofer · $149 with code JHCE9926 — removed per the brief: live price is now $400 (was $139 when carded Dec 1); dead price — photo deleted','Chicago Bears (correction B): hunt-20261201-bears-pro-player-track-jacket · Pro Player Helmet Full-Zip Hooded Track Jacket · $48.00 with code ADVENT — removed: code ADVENT does not exist on Fanatics; the live PDP (Dec 2) shows the $119.99 list with code GO2ATT (up to 50% off, which cannot produce $48) and no clearance price, so the $48 was entirely code-dependent on a nonexistent code and no live price holds — photo deleted'],
       retired:['Sneaker Deals (7b turnover): hunt-20261008-foamposite-ib2219-001 · Nike Air Foamposite One ‘Black and Varsity Red’ $119.98 — stalest live Sneaker Deals card (stagedDate inferred 2026-10-08, 55 days old) — photo deleted','Home Audio (7b turnover): hunt-20261115-shokz-openfit-2-plus · Shokz OpenFit 2+ $99.99 — stalest live Home Audio card (staged 2026-11-15, first-logged of the Nov 15 batch, 17 days old) — photo deleted','Authentic Designer Deals (7b turnover): hunt-20261019-rick-owens-jera-hood · Rick Owens ‘Hollywood Jera’ Hood $81 — stalest live designer card (stagedDate inferred 2026-10-19, 44 days old; clears the over-14-days designer guard) — photo deleted'],
       turnoverSkipped:['Coffee: no retirement — the section is created by this run; no prior card exists and a section is never emptied','EDC & Gear: no retirement — no new card staged (the Leatherman deduped to an in-place disclosure update)'],
-      imagesAdded:['assets/img_f593c219bb207d1a.webp','assets/img_3f568e7136bb2b57.webp','assets/img_23907a84801f219f.jpg','assets/img_4f59cf02e46356f6.jpg','assets/img_28df99e62e75aa24.jpg','assets/img_342499a05cfac886.jpg','assets/img_73be1a796696313c.webp','assets/hunt-20261202-starbucks-nespresso-colombia.jpg','assets/hunt-20261202-keenan-allen-bears-jersey.jpg'],
+      imagesAdded:['assets/hunt-20261202-marshall-acton-iii.webp','assets/img_3f568e7136bb2b57.webp','assets/img_23907a84801f219f.jpg','assets/img_4f59cf02e46356f6.jpg','assets/img_28df99e62e75aa24.jpg','assets/img_342499a05cfac886.jpg','assets/img_73be1a796696313c.webp','assets/hunt-20261202-starbucks-nespresso-colombia.jpg','assets/hunt-20261202-keenan-allen-bears-jersey.jpg'],
       imagesDeleted:['assets/hunt-20261121-energy-esw-c10.webp','assets/hunt-20261201-bears-pro-player-track-jacket.jpg','assets/hunt-20261008-foamposite.webp','assets/hunt-20261115-shokz-openfit-2-plus.jpg','assets/hunt-20261019-rick-owens-jera-hood.webp'],
       fileCount:'assets 284 -> 288 (9 photos added, 5 removed/retired-card photos deleted; net +4, under the 300 cap)'
     };
@@ -12897,7 +12866,7 @@
       imagesAdded:['assets/img_2c94838ae0c8f66f.jpg','assets/img_36d18c412b631135.jpg','assets/img_fc9b0fb40f67c4e5.webp','assets/img_d6dafadba82cc8b8.webp','assets/img_cd760b43391f1165.jpg','assets/img_f4cfcee6926fb59f.webp','assets/img_44708d095f369afb.webp'],
       imagesDeleted:['assets/hunt-20261106-citizen-aw1760-14x.jpg','assets/hunt-20261008-aspinall-badger.jpg','assets/hunt-20261115-jbl-tour-pro-3.webp','assets/hunt-20261110-entire-studios-heavy-hoodie.webp','assets/hunt-20261111-sam-edelman-bailee.jpg'],
       fileCount:'assets 286 -> 288 (7 photos added, 5 retired-card photos deleted; net +2, under the 300 cap)',
-      budLunch:'Dec 6 swap: assets/img_27fe7daf88914599.webp replaced in place with Bears Game Day: The Jaguars Fetch Lunch (3-panel comic strip; sha256 132ef8ac14ca7ebb1f7884a206b2270c6d27b9bb331bc2842cca58537e456b1a — matches the supplied source file); meta line, caption and both alt texts (spot + lightbox, same src) updated to Dec 6 — Bears Game Day: The Jaguars Fetch Lunch'
+      budLunch:'Dec 6 swap: assets/img_fc8b19c0ee7cd160.webp replaced in place with Bears Game Day: The Jaguars Fetch Lunch (3-panel comic strip; sha256 132ef8ac14ca7ebb1f7884a206b2270c6d27b9bb331bc2842cca58537e456b1a — matches the supplied source file); meta line, caption and both alt texts (spot + lightbox, same src) updated to Dec 6 — Bears Game Day: The Jaguars Fetch Lunch'
     };
 
     // === Morning hunt staging — Fri Dec 4, 2026 (staged only, not published — the 9:45am auto-publish owns release) ===
@@ -13904,7 +13873,7 @@
       retired:['Chicago Bears (7b turnover): backfill-20261022-bears-champion-fullzip · Champion Powerblend Fleece Full-Zip Hoodie $59.99 (verified Oct 22, 2026, stalest live Bears card; the brief’s Caleb Williams Nike Game Jersey was already absent) — photo deleted, vest backfills'],
       removedAlreadyAbsent:['Sneaker Deals: AJ1 Retro Low OG Banned IW6276-001 $89.98 DTLR — already retired in an earlier pass (resale median below card price), photo already deleted; safeguard retire kept','EDC & Gear: Leatherman Charge+ TTI $99.98 — already retired in an earlier pass (leatherman.com $199.95, out of stock, discontinued), photo already deleted; safeguard retire kept'],
       verifyTawny:'Nike Dunk Low Tawny IM4415-200 left unchanged — no $91.97 shelf found for the exact colorway; recent Tawny listings still show $65.97 shelf (GIFTS note already on card)',
-      budLunch:'Dec 9 swap: assets/img_27fe7daf88914599.webp replaced in place (3-panel strip; sha256 dd512ebc24a2df43009f7d60fa948e848d96a74a4c12886398c3da5604a70f98 — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated',
+      budLunch:'Dec 9 swap: assets/img_fc8b19c0ee7cd160.webp replaced in place (3-panel strip; sha256 dd512ebc24a2df43009f7d60fa948e848d96a74a4c12886398c3da5604a70f98 — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated',
       imagesAdded:['assets/hunt-20261209-bears-caleb-puffer-vest.jpg','assets/hunt-20261209-nvx-qb10spa.webp'],
       imagesDeleted:['assets/backfill-20261022-bears-hoodie.jpg'],
       fileCount:'assets 289 -> 290 (2 photos added, 1 retirement photo deleted; Banned/TTi/jersey photos were already absent; Bud’s Lunch replaced in place; under the 300 cap)'
@@ -15779,7 +15748,7 @@
       removed:['Cool Tech: hunt-20261219-blink-outdoor4-5cam-woot · SECURITY ended Dec 19 and live Woot offer Dec 20 is sold out (quantity 0) at $104.99 shelf — card and photo removed'],
       retired:['Sneaker Deals (freshness turnover): hunt-20261120-nike-am90-hypervenom · Nike Air Max 90 Hypervenom — stalest card in the section, carded Nov 20, 2026 (30 days); photo deleted','Watches (freshness turnover): hunt-20261117-apple-watch-s11-46mm · Apple Watch Series 11 GPS 46mm Jet Black — stalest card in the section, carded Nov 17, 2026 (33 days); photo deleted'],
       leftAsIs:['Fanatics HOLIDAY-code cards (Bears J. Palmer Sweater $32, Blackhawks hoodie $24.69, Bears Starter Assist $36, Bulls Columbia Shotgun $34.19) untouched per brief — code expires Dec 20 11:59pm ET, prices verified Dec 19'],
-      budLunch:'Dec 20 swap: assets/img_27fe7daf88914599.webp replaced in place (sha256 56f1923419d6cd1914ec7c9b89936f04b4b6dae8373596b8885b1f9d115914d7 — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated to the Dec 20 comic',
+      budLunch:'Dec 20 swap: assets/img_fc8b19c0ee7cd160.webp replaced in place (sha256 56f1923419d6cd1914ec7c9b89936f04b4b6dae8373596b8885b1f9d115914d7 — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated to the Dec 20 comic',
       imagesAdded:['assets/img_2c48b712a9009c98.webp','assets/img_75ae0b5045c2d29a.webp','assets/img_10ccbfa880f60915.webp','assets/img_b20b2261810633c7.webp','assets/img_a41869381e8b2a9a.webp','assets/img_3de3b9cec95647d6.webp','assets/hunt-20261220-addiesdive-quartz-diver.webp','assets/img_00391cd91a99e1f0.webp'],
       imagesDeleted:['assets/hunt-20261219-blink-outdoor4-5cam-woot.webp','assets/hunt-20261120-nike-am90-hypervenom.jpg','assets/hunt-20261117-apple-watch-s11-46mm.webp'],
       imageCheck:'All eight new photos bundled-local and visually verified as the exact product/colorway (NB 2010 grey/blue; Shai 001 white/Dream Yellow; Griffey royal/white 24 strap; Essentials gray knit polo; Tissot T-Race black/red; black cowhide flap bag silver buckle; ADDIESDIVE black-dial steel diver; blue-camo M416 gel blaster)',
@@ -16039,7 +16008,7 @@
       added:['Sneaker Deals: hunt-20261222-nike-am90-premium-ix8056 · Nike Air Max 90 Premium White/Grey IX8056-104 · $68.98 with code FINISH at Nike.com (shelf $91.97, was $145; FINISH extra 25% displayed on PDP Dec 22, code expiry not shown — disclosed; sizes M6-12, 13, 14, 15, 12.5 out) · NEW — exact Nike PDP hero photo','Home Audio: hunt-20261222-jbl-flip-7-purple · JBL Flip 7 Purple JBLFLIP7PURAM · $69.97 at Woot Sellout (ref $99.95, new condition, 4 days left shown Dec 22; no live Flip 7 card existed — Oct cards retired Oct 28-29 — staged fresh, not duplicated) · NEW — exact purple PDP photo','Novelty Tech: hunt-20261222-jlab-go-party · JLab Go Party Bluetooth Speaker Black SKU 6642349 · $19.99 at Best Buy (was $39.99) · NEW — exact Best Buy product photo','Authentic Designer Deals: hunt-20261222-amiri-ma-crest-trucker · AMIRI Black MA Crest Trucker Hat · $147 at SSENSE (was $350, one size) · NEW — supplied image URL 404d; exact SSENSE photo for style 262886M139018 bundled instead, visually verified','Limited Collabs (static HTML): JJJJound x Solovair 3 Eye Gibson Natural Suede · $220 retail at JJJJound (final sale, no markdown, not presented as a price deal; no drop date claimed; sizes UK4/US5-UK9.5/US10.5 mostly live, UK5/US6 + UK10/US11 + UK11/US12 out) · NEW badge — exact product photo; section count stays 46 drops'],
       updatedInPlace:['Chicago Bears: hunt-20261221-bears-nike-club-hoodie-cream · $30.39 with code GO2ATT claim removed (GO2ATT expired Dec 21, 11:59pm ET; Fanatics bot-blocked Dec 22); price marked [UNVERIFIED — code expired Dec 21, re-check pending], reg $79.99 clearance reference kept, no new price invented, card not duplicated'],
       retired:['Sneaker Deals (7b turnover): hunt-20261120-foamposite-pro-black · Nike Air Foamposite Pro Black/Voltage Yellow HF0794-002 — stalest card in the section, carded Nov 20, 2026 (32 days, first-logged of the Nov 20 tie with the Tatum 4 China Rose); photo deleted','Home Audio (7b turnover): hunt-20261121-bose-lifestyle-ultra · Bose Lifestyle Ultra Home Speaker Black — stalest card in the section, carded Nov 21, 2026 (31 days); photo deleted','Novelty Tech (7b turnover): hunt-20261204-nest-wifi-pro-6e · Google Nest Wifi Pro 6E Mesh Router Snow — stalest card in the section, carded Dec 4, 2026 (18 days); photo deleted','Authentic Designer Deals (7b designer rotation): hunt-20261130-vetements-graffiti-hoodie · Vetements Black Graffiti Zip Up Hoodie — stalest card in the section, carded Nov 30, 2026 (22 days); photo deleted','Limited Collabs (7b turnover, static HTML): Reebok x Avatar: The Last Airbender Engine A 26 Avatar State — stalest card in the section, live since Oct 7, 2026; card removed, photo deleted; count stays 46 drops with the Solovair add'],
-      budLunch:'Dec 22 swap: assets/img_27fe7daf88914599.webp replaced in place with Dec 22 — Operation: Three Days (776626 bytes, sha256 dbb713eab4b3653bfddf67461028b64962fc916ff83adb76dcd3b6e6ab5197c0 — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated; yesterdays Operation: Winter Break references removed',
+      budLunch:'Dec 22 swap: assets/img_fc8b19c0ee7cd160.webp replaced in place with Dec 22 — Operation: Three Days (776626 bytes, sha256 dbb713eab4b3653bfddf67461028b64962fc916ff83adb76dcd3b6e6ab5197c0 — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated; yesterdays Operation: Winter Break references removed',
       imagesAdded:['assets/img_91540bfe444c7082.jpg','assets/img_0b677950c167af9f.jpg','assets/img_c552d500cdcc35d6.jpg','assets/img_af0296ada93edaa2.webp','assets/img_c89b4e5501cdd3ca.jpg'],
       imagesDeleted:['assets/hunt-20261120-foamposite-pro.jpg','assets/hunt-20261121-bose-lifestyle-ultra.webp','assets/hunt-20261204-nest-wifi-pro-6e.jpg','assets/hunt-20261130-vetements-graffiti-hoodie.webp','assets/hunt-20261008-limited-collabs-sprite.jpg'],
       imageCheck:'All five new photos bundled-local and visually verified exact product/colorway (AM90 Premium white/grey-beige side profile; Flip 7 purple front; JLab Go Party black with RGB ring; AMIRI black crest trucker worn front view; Solovair natural suede pair from above with JJJJound tongue and Solovair insoles); AMIRI supplied image URL served 404 and was not used',
@@ -16244,12 +16213,72 @@
       dropped:[],
       retired:['Watches (7b turnover): hunt-20261118-garmin-forerunner-265 · Garmin Forerunner 265 GPS Running Watch 46mm Black/Powder Gray — stalest rendered Watches card, carded Nov 18, 2026 (35 days); photo deleted','EDC & Gear (7b turnover): hunt-20261027-leatherman-free-k4x · Leatherman FREE K4X Silver — stalest EDC & Gear card, carded Oct 27, 2026 (57 days); photo deleted','Chicago Teams (7b turnover): fresh-20261117-bears-odunze-limited · Rome Odunze Chicago Bears Nike Limited Jersey 2026 Rivalries Navy — stalest rendered Chicago Teams card, carded Nov 17, 2026 (36 days, first-logged of the Nov 17 tie with the Payton jersey); photo deleted'],
       sweep:'Touched sections swept: no rendered homage watches, flashlights, watch accessories, refurb/open-box, White Sox, drinkware dupes or other standing-ban violators found in Watches / EDC & Gear / Chicago Teams beyond the turnover retirements above',
-      budLunch:'Dec 23 swap: assets/img_27fe7daf88914599.webp replaced in place with Dec 23 — Operation: Two Days (903904 bytes, sha256 2145c7f31aea3097f478ec52fb6f81c9db0504e55b9e6457418706a650a46b3e — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated; rendered Operation: Three Days references removed (Dec 22 log note in script only)',
+      budLunch:'Dec 23 swap: assets/img_fc8b19c0ee7cd160.webp replaced in place with Dec 23 — Operation: Two Days (903904 bytes, sha256 2145c7f31aea3097f478ec52fb6f81c9db0504e55b9e6457418706a650a46b3e — matches the supplied source file); meta, caption and both alt texts (spot + lightbox, same src) updated; rendered Operation: Three Days references removed (Dec 22 log note in script only)',
       wingSnob:'Local Food Deals Thu Dec 24 Wings: Wing Snob free 6 wings with 10-piece purchase card was already present — given id deal-wingsnob-free6-dec24, TOMORROW wording and Christmas Eve hours/participation caveat added, [UNVERIFIED] kept, not in Dont Miss strip',
       imagesAdded:['assets/img_6ae2dc535370d791.jpg','assets/img_56ea522e78a22ebd.jpg','assets/img_26e8c50ff258c85e.jpg','assets/img_9cdb8389bfb17c63.jpg','assets/img_f8a69dfb9c8f9345.jpg','assets/img_34af72b199ff6114.jpg'],
       imagesDeleted:['assets/hunt-20261118-garmin-forerunner-265.jpg','assets/hunt-20261027-leatherman-free-k4x.jpg','assets/fresh-20261117-bears-odunze-limited.jpg'],
       imageCheck:'All six new photos bundled-local and visually verified exact product/colorway (Seiko green camo dial black PVD; Tissot PRX Digital black dial steel bracelet; Ridge stonewashed titanium front; Cubs natural/tan Hitch rope script; Blackhawks black Clean Up crest; Bulls black/white Day One snapback); bud-lunch.webp replaced in place, hash verified',
       fileCount:'assets 282 -> 285 (6 photos added, 3 turnover photos deleted, bud-lunch.webp replaced in place; under the 289 watch cap)'
+    };
+
+
+    // === Dec 24, 2026 morning hunt staging (staged only, not published
+    // — the publish step owns release) ===
+    // One new Home Audio card verified live Dec 24: Amazon Echo Link
+    // $99.99 NEW at Woot Sellout (ref $199.99; next new-sealed offer found $124). Three DTLR sneakers
+    // were already live, so they are refreshed in place, not
+    // duplicated: LeBron XXIII Chosen One $79.98 (sizes now 8/8.5/9/9.5),
+    // AJ1 Self-Expression $89.98 (sizes 8-11), NB 2002R Protection Pack
+    // Brown $79.98 (sizes now 8/8.5/9/9.5/10/13). Kicker CWCS124
+    // $119.96 at Sonic Electronix DROPPED: Crutchfield and Walmart
+    // both sit at $119.96 (Walmart from $113.96), so it does not beat
+    // street; the #1KICKER code price was not cart-verified and is not
+    // carded. Klipsch RP-600M Ebony pair $349.99 at Crutchfield was
+    // REMOVED in the Dec 24 correction: Amazon also $349.99, a tied
+    // floor does not beat the cheapest reputable seller, so it fails
+    // the deal-honesty gate; its photo was deleted too. Reebok x G-Unit
+    // G6 collab card flipped to LIVE in the
+    // static HTML above. Freshness: Home Audio stalest card (Marshall
+    // Acton III, carded Dec 2) retires; Sneaker Deals received updates
+    // only, no new card, so no retirement there.
+    retireCardById('hunt-20261202-marshall-acton-iii');
+    if(!DATA.categories.some(cat=>cat.items.some(item=>item.id==='hunt-20261224-amazon-echo-link'||/echo link/i.test(item.name)))){
+      addStagedCard('Home Audio',{
+        id:'hunt-20261224-amazon-echo-link',name:'Amazon Echo Link Hi-Fi Streamer — for an Existing Amp / Receiver',
+        dupe:'$99.99',priceLabel:'Deal',retail:'$199.99',comparisonLabel:'Ref',
+        promo:'50% OFF REF · WOOT SELLOUT · NEW · LIMIT 1',
+        note:'NEW · Sold by Woot Sellout, condition new, 90-day Woot limited warranty, limit 1 per customer. The cheap way to put hi-fi streaming (Amazon Music HD, Spotify, Tidal) into the receiver you already own — RCA, optical and coax in and out, subwoofer out, headphone amp up front. $99.99 (ref $199.99), verified live Dec 24, 2026; estimated delivery Jan 7–11, free standard shipping for Prime members. Heads-up: Amazon lists Echo Link security updates through Dec 31, 2025, so this is a clearance-era streamer, not a current-gen one. Single-unit price.',
+        imgLocal:'assets/img_ef32c48c0dfda652.jpg',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Black Amazon Echo Link hi-fi streamer with a front volume knob, indicator lights and headphone jack, front view',
+        url:'https://sellout.woot.com/offers/new-amazon-echo-link-6',urlLabel:'Shop on Woot ↗',
+        new:true,forceNewBadge:true,stagedDate:'2026-12-24',verified:'Dec 24, 2026',dealBadge:'50% OFF REF',availabilityBadge:'NEW · LIMIT 1 · DELIVERY JAN 7–11'
+      });
+    }
+    updateEveryCard(item=>item.id==='hunt-20261208-nike-lebron-xxiii-chosen-one',{
+      dupe:'$79.98',retail:'$210',comparisonLabel:'Was',verified:'Dec 24, 2026',dealBadge:'62% OFF',availabilityBadge:'NEW · SIZES 8, 8.5, 9, 9.5 ONLY',
+      promo:'62% OFF · DTLR · SIZES 8, 8.5, 9, 9.5 ONLY',
+      note:'NEW · Sold by DTLR. Why-buy TREND/QUALITY: LeBron’s full-length ZoomX signature at fire-sale depth — $79.98 (was $210, 62% off), re-verified live on dtlr.com Dec 24, 2026. Sizes 8, 8.5, 9, 9.5 only; 10 and up sold out. Single-unit price.'
+    });
+    updateEveryCard(item=>item.id==='hunt-20261121-aj1-self-expression',{
+      dupe:'$89.98',retail:'$185',comparisonLabel:'Was',verified:'Dec 24, 2026',dealBadge:'51% OFF',availabilityBadge:'NEW · SIZES 8–11',
+      promo:'51% OFF · DTLR · SIZES 8–11 IN STOCK',
+      note:'NEW · Sold by DTLR. Why-buy SCARCITY/QUALITY: the wear-away leather AJ1 Retro High OG ‘Self-Expression’ (DZ5485-002) at $89.98 (was $185, 51% off), re-verified live Dec 24, 2026 — sizes 8–11 in stock, 11.5 and up sold out. Single-unit price.'
+    });
+    updateEveryCard(item=>item.id==='hunt-20261212-nb-2002r-protection-brown',{
+      dupe:'$79.98',retail:'$160',comparisonLabel:'Was',verified:'Dec 24, 2026',dealBadge:'50% OFF',availabilityBadge:'NEW · SIZES 8, 8.5, 9, 9.5, 10, 13',
+      promo:'50% OFF · DTLR · SIZES 8, 8.5, 9, 9.5, 10, 13',
+      note:'NEW · Sold by DTLR. Why-buy QUALITY/TREND: the Protection Pack’s deconstructed suede-and-mesh treatment on the 2002R (M20024J7, brown) at $79.98 (was $160, 50% off), re-verified live Dec 24, 2026. Sizes 8, 8.5, 9, 9.5, 10 and 13 only; 10.5–12 sold out. N-ergy foam midsole. Single-unit price.'
+    });
+    DATA.categories=DATA.categories.filter(cat=>cat.items.length>0);
+    window.__dec24MorningHunt={
+      staged:'Dec 24, 2026 — morning hunt staging (staged only, not published — the publish step owns release)',
+      added:['Home Audio: hunt-20261224-amazon-echo-link · Amazon Echo Link hi-fi streamer · $99.99 at Woot Sellout NEW (ref $199.99, limit 1, 90-day Woot warranty, delivery Jan 7-11, security-updates-through-Dec-31-2025 disclosed) · NEW — exact Woot PDP photo'],
+      updatedInPlace:['Sneaker Deals (dedupe): hunt-20261208-nike-lebron-xxiii-chosen-one · Nike LeBron XXIII Chosen One IF0694-001 held at $79.98 at DTLR (was $210, 62% off) — already live since Dec 8, sizes refreshed 8/8.5/9.5 -> 8/8.5/9/9.5, verified Dec 24; Hibbett street $118.98','Sneaker Deals (dedupe): hunt-20261121-aj1-self-expression · AJ1 Retro High OG Self-Expression DZ5485-002 held at $89.98 at DTLR (was $185, 51% off) — already live, sizes 8-11 confirmed, verified Dec 24','Sneaker Deals (dedupe): hunt-20261212-nb-2002r-protection-brown · NB 2002R Protection Pack Brown M20024J7 held at $79.98 at DTLR (was $160, 50% off) — already live since Dec 12, sizes refreshed 8-13 -> 8/8.5/9/9.5/10/13, verified Dec 24','Limited Collabs (static HTML): Reebok x G-Unit G6 Holiday Edition 100308936 flipped UPCOMING -> LIVE NOW Dec 24 at $130 on Reebok.com, full sizes 3.5-14 verified live; link re-pointed from Nice Kicks to the Reebok PDP; no duplicate'],
+      dropped:['CORRECTION Dec 24: Klipsch Reference Premiere RP-600M Ebony pair $349.99 at Crutchfield REMOVED — Amazon also $349.99, tied floor does not beat the cheapest reputable seller, fails deal-honesty gate; card and bundled photo deleted','Kicker CWCS124 (50CWCS124) 12-inch CompC $119.96 at Sonic Electronix — DROPPED per the conditional gate: Crutchfield lists the exact 50CWCS124 at $119.96 and Walmart at $119.96 (from $113.96), Best Buy $119.99, so $119.96 does not beat street; #1KICKER code displayed on the PDP but stacking not cart-verified, no after-code price carded','Per brief DO NOT STAGE list — nothing from it was carded (WiiM Ultra, Powerbeats Pro 2, Tissot Chemin grey, Represent Dobermans, Nike V5 RNR Costco, Fanatics SANTA hats — existing hat cards untouched, cologne, ladies sections)'],
+      retired:['Home Audio (freshness turnover): hunt-20261202-marshall-acton-iii · Marshall Acton III Bluetooth Home Speaker Brown $169.99 — stalest rendered Home Audio card, carded Dec 2, 2026 (22 days, first-logged of the Dec 2 tie with the Bose SoundLink Max SE); photo deleted','Sneaker Deals: no retirement — Dec 24 touched the section with in-place updates only, no new card added'],
+      imagesAdded:['assets/img_ef32c48c0dfda652.jpg'],
+      imagesDeleted:['assets/hunt-20261202-marshall-acton-iii.webp'],
+      imageCheck:'Echo Link photo bundled-local and visually verified exact product (black box, front volume knob); Klipsch card and photo removed in Dec 24 correction; sneaker and collab cards keep their existing verified photos',
+      fileCount:'assets 285 -> 285 (1 photo added, 1 turnover photo deleted, Klipsch card+photo removed in Dec 24 correction; under the 300 cap)'
     };
 
     const freshRotation=document.getElementById('fresh-rotation');
