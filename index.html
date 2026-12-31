@@ -9930,7 +9930,7 @@
         dupe:'$77.95',priceLabel:'Deal',retail:'$129.95 list',comparisonLabel:'Was',
         promo:'40% OFF · THIS VARIANT ONLY AT THIS PRICE · BLACK / USB-C VARIANT IS $89.95',
         note:'NEW · Sold by shokz.com. OpenRun in Grey (Standard size, Magnetic Induction charging) verified live Nov 20 at $77.95 (list $129.95, 40% off) — in stock in this variant only at this price; the Black / USB-C variant is $89.95. The classic IP67 bone-conduction runner at 40% off. Single-unit price.',
-        imgLocal:'assets/img_448ed6d09a18a5c7.webp',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Shokz OpenRun bone conduction open-ear headphones in grey with wraparound band and SHOKZ logo',
+        imgLocal:'assets/hunt-20261120-shokz-openrun.webp',imgLabel:'REAL PRODUCT PHOTO',imgAlt:'Shokz OpenRun bone conduction open-ear headphones in grey with wraparound band and SHOKZ logo',
         url:'https://shokz.com/products/openrun',urlLabel:'Shop on Shokz ↗',
         new:true,forceNewBadge:true,stagedDate:'2026-11-20',verified:'Nov 20, 2026',dealBadge:'40% OFF',availabilityBadge:'NEW · GREY VARIANT $77.95'
       });
@@ -10042,7 +10042,7 @@
       retired:['Sneaker Deals: hunt-20261029-nike-precision-7 · Nike Precision 7 $36.97 — stalest in section (carded Oct 29, 2026; 22 days old; logged first of the two Oct 29 cards in price-history.md); photo deleted','DHgate Finds: morning-2026-09-24-medusa-sunglasses · Versace Medusa/Baroque-Style Polarized Sunglasses — stalest dated card in section (carded Sep 24, 2026; 57 days old); photo deleted'],
       retirementsSkipped:['Headphones: oldest live card (Bose QuietComfort Earbuds) carded Nov 8 — 12 days old, under the 14-day rule-7b threshold','Home Audio: oldest live card (Bose SoundLink Flex 2nd Gen) carded Nov 13 — 7 days old, under the threshold','Car Audio: no live cards to retire (section was empty)'],
       notStaged:['Per brief DO NOT STAGE list — nothing from it was carded (Shokz OpenRun Pro 2 / OpenMove / OpenFit Air 2, Sennheiser HD 650 / HD 660S2, Galaxy Buds 4 Pro intl + Buds Core dup, LeBron XXIII Hurt Feelings, Kicker CompRT 10″, Fanatics Bears hoodie, Apple Watch Series 12 / Series 11 46mm, JLab JBuds Lux ANC, Bose SoundLink Flex $89 Amazon unverified — live $99 card stands, Seiko 5 Sports, DHgate dart blasters). Ladies’ rotation: no swap this run. Designer rotation: none. Corteiz × Nike Shox R419 collab card left as-is per brief.'],
-      imagesAdded:['assets/hunt-20261120-sennheiser-hd600.webp','assets/img_448ed6d09a18a5c7.webp','assets/hunt-20261120-jbl-partybox-stage-320.jpg','assets/hunt-20261120-aj1-mid-se-green.jpg','assets/hunt-20261120-nike-am90-hypervenom.jpg','assets/hunt-20261120-foamposite-pro.jpg','assets/hunt-20261120-tatum-4-china-rose.webp','assets/hunt-20261120-steeldive-sd1970.jpg','assets/hunt-20261120-jl-audio-10w1v3.jpg'],
+      imagesAdded:['assets/hunt-20261120-sennheiser-hd600.webp','assets/hunt-20261120-shokz-openrun.webp','assets/hunt-20261120-jbl-partybox-stage-320.jpg','assets/hunt-20261120-aj1-mid-se-green.jpg','assets/hunt-20261120-nike-am90-hypervenom.jpg','assets/hunt-20261120-foamposite-pro.jpg','assets/hunt-20261120-tatum-4-china-rose.webp','assets/hunt-20261120-steeldive-sd1970.jpg','assets/hunt-20261120-jl-audio-10w1v3.jpg'],
       imagesDeleted:['assets/hunt-20261029-nike-precision-7.jpg','assets/morning-2026-09-24-medusa-sunglasses.webp'],
       fileCount:'assets 281 → 288 (9 photos added, 2 retired-card photos deleted; under the ~300 cap)'
     };
@@ -17520,6 +17520,30 @@
       imagesDeleted:['assets/hunt-20261123-nike-am95-og.jpg','assets/hunt-20261129-milwaukee-packout-flood.jpg'],
       imageCheck:'All four new photos bundled-local (imgLocal, no hotlinks) and visually verified exact product/colorway (Giannis Freak 7 gray upper, neon green laces, pink collar, fuzzy tongue; Hyperion 3 black mesh, white logo/midsole; Activator teal soft-shell, chest zip, REI logo; Sahara Shade Deep Marine Heather blue sun hoodie)',
       fileCount:'assets 283 -> 285 (4 photos added, 2 freshness-retirement photos deleted; the 2 TAKE25 PUMA photos were already deleted by the Dec 31 maintenance pass; under the 300 cap)'
+    };
+
+    // === Dec 31, 2026 weekly Gemini price audit corrections ===
+    // (1) Maui Jim Hookipa MJ0407S-001 at Ashford: $99.99 shelf ->
+    //     $85.00 with code SUN15 (shelf $99.99, list $229.00; SUN15
+    //     cart-tested accepted Dec 31, cart total $85.00).
+    updateEveryCard(item=>item.id==='hunt-20261209-maui-jim-hookipa',{
+      dupe:'$85.00 with code SUN15',retail:'$229.00',comparisonLabel:'List',verified:'Dec 31, 2026',
+      promo:'63% OFF LIST W/ CODE SUN15 · ASHFORD · SHELF $99.99 · FREE US SHIPPING',
+      note:'NEW · Sold by Ashford, in stock, free standard US shipping. The Hookipa (MJ0407S-001) in black with Neutral Grey polarized lenses at $85.00 with code SUN15 (shelf $99.99, list $229.00) — code SUN15 cart-tested and accepted Dec 31, 2026, cart total $85.00. Single-unit price.',
+      dealBadge:'63% OFF LIST',availabilityBadge:'NEW · CODE SUN15'
+    });
+    // (2) Shokz OpenRun Grey / Standard / Magnetic Induction at
+    //     shokz.com: REMOVED. Carded $64.95 with code SDopenrun;
+    //     live cart test Dec 31 shows the code expired ("This
+    //     discount is not valid anymore") and current price $99.95,
+    //     so the carded deal no longer exists. Photo deleted.
+    retireCardById('hunt-20261120-shokz-openrun');
+    DATA.categories=DATA.categories.filter(cat=>cat.items.length>0);
+    window.__dec31GeminiAudit={
+      staged:'Dec 31, 2026 — weekly Gemini price audit corrections (verified live Dec 31, 2026)',
+      repriced:['Sunglasses: hunt-20261209-maui-jim-hookipa · Maui Jim Hookipa MJ0407S-001 $99.99 shelf -> $85.00 with code SUN15 at Ashford (shelf $99.99, list $229.00; SUN15 cart-tested accepted Dec 31, cart total $85.00)'],
+      removed:['Headphones: hunt-20261120-shokz-openrun · Shokz OpenRun Grey / Standard / Magnetic Induction $64.95 w/SDopenrun at shokz.com — code expired Dec 31 ("This discount is not valid anymore"), current price $99.95; card removed, photo deleted'],
+      imagesDeleted:['assets/hunt-20261120-shokz-openrun.webp']
     };
 
     const freshRotation=document.getElementById('fresh-rotation');
